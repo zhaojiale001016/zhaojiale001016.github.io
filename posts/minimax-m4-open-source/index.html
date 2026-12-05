@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 3 日深夜，MiniMax 发布原生多模态旗舰模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿、支持百万 Token 上下文，多项真实软件工程与后训练评测居开源第一。M4 已在华为昇腾 950DT 与阿里平头哥真武 M890 超节点完成推理部署，100 TPS/用户下单芯片解码吞吐 1589 token/s，比英伟达 GB300 上跑的 Kimi K3.1 高 3 倍，而 950DT 的 HBM 容量与算力只有 GB300 的 50% 和 13%。国内 API 每百万 token 输入 5 元、输出 20 元。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/minimax-m4-open-source/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上 · 豆芽的技术博客"><meta property="og:description" content="12 月 3 日深夜，MiniMax 发布原生多模态旗舰模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿、支持百万 Token 上下文，多项真实软件工程与后训练评测居开源第一。M4 已在华为昇腾 950DT 与阿里平头哥真武 M890 超节点完成推理部署，100 TPS/用户下单芯片解码吞吐 1589 token/s，比英伟达 GB300 上跑的 Kimi K3.1 高 3 倍，而 950DT 的 HBM 容量与算力只有 GB300 的 50% 和 13%。国内 API 每百万 token 输入 5 元、输出 20 元。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/minimax-m4-open-source/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/minimax-m4-open-source-1.webp"><meta name="twitter:card" content="summary_large_image"><title>MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上","description":"12 月 3 日深夜，MiniMax 发布原生多模态旗舰模型 M4，总参数 2.74 万亿、单 Token 激活 660 亿、支持百万 Token 上下文，多项真实软件工程与后训练评测居开源第一。M4 已在华为昇腾 950DT 与阿里平头哥真武 M890 超节点完成推理部署，100 TPS/用户下单芯片解码吞吐 1589 token/s，比英伟达 GB300 上跑的 Kimi K3.1 高 3 倍，而 950DT 的 HBM 容量与算力只有 GB300 的 50% 和 13%。国内 API 每百万 token 输入 5 元、输出 20 元。","image":"https://zhaojiale001016.github.io/img/inline/minimax-m4-open-source-1.webp","datePublished":"2026-12-04T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>MiniMax M4 发布：2.74 万…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./minimax-m4-open-source.md</span> <h1 data-astro-cid-egg7nqdx>MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-04</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/minimax-m4-open-source-1.webp" alt="MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 3 日深夜，MiniMax 在”伙伴日”正式开场前先甩了一张牌：新模型 M4。总参数 2.74 万亿，单 Token 激活 660 亿，支持百万 Token 上下文，原生多模态。听着像又一轮参数竞赛，但真正让我停下来看的不是参数量，而是它在国产芯片上的那组数字。</p>
+<p>先说结论：这次发布里最值钱的不是榜单第一，而是”MiniMax 不再需要英伟达才能跑前沿模型”这件事被量化出来了。</p>
+<p><img src="/img/inline/minimax-m4-open-source-1.webp" alt="MiniMax M4 官方宣传图：2.74T 总参数、66B 激活、1M 上下文">
+<em>图源：MiniMax 官方宣传图（新民晚报《高端算力受限，国产模型如何逼近海外前沿？》）</em></p>
+<h2 id="参数是门面榜单是里子">参数是门面，榜单是里子</h2>
+<p>按官方的说法，M4 在编程、计算机操作（Computer Use）、金融、芯片设计等方向进入旗舰模型梯队，在真实软件工程、端到端 Web 开发、模型后训练这几类更”脏”的评测榜单上，位居开源模型第一。</p>
+<p>这几个评测方向的选择是有讲究的。刷 benchmark 容易，刷”真实软件工程”和”后训练”很难——前者要模型在陌生代码库里定位问题、跨文件改动、跑通验证，后者要模型在几万条环境反馈里学会收敛。MiniMax 把宣传重点压在这两处，等于直接把竞争拉到了工程落地层面，而不是跑分榜单层面。</p>
+<p>另一个值得记下的数字：M4 的强化学习投入相当于预训练的 20%。这个比例在业界属于相当激进的一档。预训练是”读书”，强化学习是”做题”，20% 的算力砸在后者身上，说明团队要的是模型在真实任务里的泛化能力，而不只是把知识压缩进权重。</p>
+<h2 id="真正的重头戏跑在昇腾上">真正的重头戏：跑在昇腾上</h2>
+<p>这是我认为整场发布里含金量最高的部分。</p>
+<p>M4 已经在<strong>华为昇腾 950DT</strong> 和<strong>阿里平头哥真武 M890 超节点</strong>上完成推理部署与优化。官方给出的测试是：在每位用户生成速度 100 token/秒的条件下，M4 在昇腾 950DT 上的单芯片解码吞吐量达到 <strong>1589 token/秒</strong>；同样 100 TPS 的输出速度下，部署在 950DT 上的 M4，吞吐比部署在英伟达 GB300 上的 Kimi K3.1 <strong>大 3 倍</strong>（测试数据援引 SemiAnalysis）。</p>
+<p>看清楚这个对比的前提条件：950DT 的 HBM 容量和算力，分别只有 GB300 的 <strong>50% 和 13%</strong>。</p>
+<p>用三分之一的算力打出更高的吞吐，这不是靠更聪明的解码策略就能解释的，它背后是模型架构本身在往硬件方向做过设计——稀疏化激活、更规整的算子形态、对特定芯片内存与互联特性的针对性利用。</p>
+<p><img src="/img/inline/minimax-m4-open-source-2.webp" alt="昇腾 950DT 与英伟达 GB300 的单芯片解码吞吐对比">
+<em>图源：SemiAnalysis 数据图表（经新民晚报、上观新闻转载）</em></p>
+<p>对开发者来说，这意味着什么？意味着”国产芯片只能跑小模型”这个判断在 2026 年底已经过期了一部分。你在昇腾集群上部署一个 2.74 万亿参数的多模态模型，让它写代码、调工具、跑长任务，不再是一个需要向老板解释为什么不能做的需求。</p>
+<h2 id="msa2-与-mflashkv把-kv-cache-从显存里请出去">MSA2 与 MFlashKV：把 KV cache 从显存里请出去</h2>
+<p>M4 的两个技术组件是配套的。</p>
+<p><strong>MSA2</strong> 是新一代稀疏注意力机制，模型全部 68 个注意力层都换成了它，每个 Token 所需的 KV 缓存容量降到上一代 MSA 的约四分之一。在 FP8 注意力内核测试里，预填充和解码吞吐量分别达到 MSA 的 4.48 倍和 8 倍。</p>
+<p><strong>MFlashKV</strong> 是配套的缓存管理技术：让 SSD 分担历史 KV 缓存的存储，HBM 里只留索引和热数据，系统一边计算一边从 SSD 读取需要的缓存。</p>
+<p>这套组合解决的是一个非常具体的痛点——长上下文推理时，显存不是被模型权重吃光的，是被 KV cache 吃光的。百万 Token 上下文的模型如果老老实实把缓存全塞进 HBM，机器很快就见底。M4 的做法是”分级存储”：热数据留显存，冷数据落盘，读取与计算并行。这不是什么炫技，它直接决定了你能不能在一台昇腾机器上把上下文拉满。</p>
+<h2 id="价格与开源这次卷的是成本">价格与开源：这次卷的是成本</h2>
+<p>M4 国内 API 按每百万 token 计，输入 5 元、输出 20 元、缓存读取 0.3 元；海外对应 0.8 美元、3.1 美元和 0.05 美元。</p>
+<p>缓存读取只要 0.3 元这个数字很关键。推理账单里，读缓存通常是长文本场景的大头，MiniMax 把这块打到几乎可以忽略，等于在鼓励开发者把系统设计成”可复用前缀”的结构——这恰好是 Agent 场景里最常见的形态。</p>
+<p>完成内部和第三方安全评测后，权重有望在几周内开放。开发者已经可以在 Vercel AI Gateway 上直接调用，模型名 <code>minimax/minimax-m4</code>，支持工具调用、文本与图像输入、百万上下文，Claude Code、Codex、Cursor 里都能挂。</p>
+<p><img src="/img/inline/minimax-m4-open-source-3.webp" alt="MiniMax M4 与主流模型的混合单价对比">
+<em>图源：MiniMax M4 价格对比图（上观新闻转载）</em></p>
+<h2 id="我的判断">我的判断</h2>
+<p>国内大模型这两年一直被质疑：榜单排名下滑、技术路径独立性存疑、透明度不足、高负载时”降智”。这些问题不会因为一次发布会消失，但 M4 至少在两个维度上给出了可验证的答案——一是国产硬件上的推理效率，二是价格曲线。</p>
+<p>真正需要观察的还有两点：一是百万 Token 上下文在实际长程 Agent 任务里的稳定性，二是有多少企业愿意在生产环境里把底座压到国产芯片上。前者要等真实负载跑几个月，后者要等生态成熟度。</p>
+<p>对开发者来说，现在最实际的动作是：把它当成一个可以免费试错的选项，先在 Claude Code 或者 Cursor 里挂上去跑一天自己的重复性工作，看它到底能不能替代你原来用贵模型的那部分。</p>
+<h2 id="同类快讯">同类快讯</h2>
+<ul>
+<li>阿里云在”码上 2027”大会上明确表态：AI Coding 要变成企业生产力，还需要”模型＋工程化＋Agent infra＋企业转型路径”这个放大器（<a href="http://www.cnfin.com/gs-lb/detail/20261202/4503328_1.html" rel="noopener noreferrer" target="_blank">中国金融信息网</a>）。</li>
+<li>Anthropic 12 月 2 日发布关于迁移到后量子密码学的联合声明，同日宣布 IPO 定价完成（<a href="https://www.anthropic.com/news" rel="noopener noreferrer" target="_blank">Anthropic Newsroom</a>）。</li>
+<li>《新周刊》12 月 4 日刊文《一大批程序员，正在被 AI 挤下牌桌》，引用脉脉调研：54% 的受访程序员所在企业经历过岗位优化（<a href="https://k.sina.cn/article_1653689003_62914aab01901zdm9.html" rel="noopener noreferrer" target="_blank">新浪新闻</a>）。</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li>中国新闻网《MiniMax 发布 3T 级开源旗舰 M4，推动国产模型智能前沿》（<a href="http://www.chinanews.com.cn/cj/2026/12-04/10742522.shtml%EF%BC%89" rel="noopener noreferrer" target="_blank">http://www.chinanews.com.cn/cj/2026/12-04/10742522.shtml）</a></li>
+<li>科技日报《MiniMax 发布原生多模态旗舰模型 M4》（<a href="http://www.stdaily.com/web/gdxw/2026-12/04/content_624516.html%EF%BC%89" rel="noopener noreferrer" target="_blank">http://www.stdaily.com/web/gdxw/2026-12/04/content_624516.html）</a></li>
+<li>上观新闻/新民晚报《高端算力受限，国产模型如何逼近海外前沿？MiniMax 发布开源旗舰 M4》（<a href="https://www.jfdaily.com.cn/wx/detail.do?id=1224991%EF%BC%89" rel="noopener noreferrer" target="_blank">https://www.jfdaily.com.cn/wx/detail.do?id=1224991）</a></li>
+<li>Vercel Changelog《MiniMax M4 now available on AI Gateway》（<a href="https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway%EF%BC%89" rel="noopener noreferrer" target="_blank">https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway）</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/MiniMax" data-astro-cid-egg7nqdx>MiniMax</a><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>大模型</a><a href="/tags/%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>开源模型</a><a href="/tags/%E6%98%87%E8%85%BE" data-astro-cid-egg7nqdx>昇腾</a><a href="/tags/%E7%A8%80%E7%96%8F%E6%B3%A8%E6%84%8F%E5%8A%9B" data-astro-cid-egg7nqdx>稀疏注意力</a><a href="/tags/AI%E7%BC%96%E7%A8%8B" data-astro-cid-egg7nqdx>AI编程</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=MiniMax%20M4%20%E5%8F%91%E5%B8%83%EF%BC%9A2.74%20%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E3%80%81%E7%99%BE%E4%B8%87%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%8C%E5%AE%83%E6%8A%8A%E6%9C%80%E7%8B%A0%E7%9A%84%E7%89%8C%E6%8A%BC%E5%9C%A8%E4%BA%86%E6%98%87%E8%85%BE%E4%B8%8A&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fminimax-m4-open-source" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=MiniMax%20M4%20%E5%8F%91%E5%B8%83%EF%BC%9A2.74%20%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E3%80%81%E7%99%BE%E4%B8%87%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%8C%E5%AE%83%E6%8A%8A%E6%9C%80%E7%8B%A0%E7%9A%84%E7%89%8C%E6%8A%BC%E5%9C%A8%E4%BA%86%E6%98%87%E8%85%BE%E4%B8%8A&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fminimax-m4-open-source" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/minimax-m4-open-source" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/minimax-m4-open-source.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/minimax-m4-open-source.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nba-kings-fire-coach" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>国王炒掉克里斯蒂：2 胜 19 负垫底，拉文、萨博尼斯、蒙克被摆上货架</span> </a> <a class="pn right" href="/posts/dec-new-cars-2026" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>12 月新车扎堆上市：领克 900L 12 月 12 日、智己 LS9 三激光、全新 ET5T 12 月 19 日</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/kimi-k26-code-preview" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Kimi K2.6-code-preview 上线：万亿参数模型挤进 39 元/月，AI 编程的价格战打到第二回合</span> <time data-astro-cid-egg7nqdx>2026-11-11</time> </a><a class="rel" href="/posts/amazon-ergo-open-model" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>亚马逊憋了四个月突然放大招：1.1 万亿参数开放权重模型 Ergo 登场，还搭了个自研芯片</span> <time data-astro-cid-egg7nqdx>2026-12-05</time> </a><a class="rel" href="/posts/ai-frontier-brakes" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们</span> <time data-astro-cid-egg7nqdx>2026-12-01</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#参数是门面榜单是里子" class data-slug="参数是门面榜单是里子" data-astro-cid-egg7nqdx>参数是门面，榜单是里子</a><a href="#真正的重头戏跑在昇腾上" class data-slug="真正的重头戏跑在昇腾上" data-astro-cid-egg7nqdx>真正的重头戏：跑在昇腾上</a><a href="#msa2-与-mflashkv把-kv-cache-从显存里请出去" class data-slug="msa2-与-mflashkv把-kv-cache-从显存里请出去" data-astro-cid-egg7nqdx>MSA2 与 MFlashKV：把 KV cache 从显存里请出去</a><a href="#价格与开源这次卷的是成本" class data-slug="价格与开源这次卷的是成本" data-astro-cid-egg7nqdx>价格与开源：这次卷的是成本</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#同类快讯" class data-slug="同类快讯" data-astro-cid-egg7nqdx>同类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

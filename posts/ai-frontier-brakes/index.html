@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Anthropic CEO 阿莫迪宣布把下一代前沿模型预训练从 11 月推迟到至少明年 1 月，并试行 14 天等待期；OpenAI 同日主张给超级智能设动态上限。两家罕见同时给前沿 AI 发展上发条。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/ai-frontier-brakes/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们 · 豆芽的技术博客"><meta property="og:description" content="Anthropic CEO 阿莫迪宣布把下一代前沿模型预训练从 11 月推迟到至少明年 1 月，并试行 14 天等待期；OpenAI 同日主张给超级智能设动态上限。两家罕见同时给前沿 AI 发展上发条。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/ai-frontier-brakes/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/ai-frontier-brakes-1.webp"><meta name="twitter:card" content="summary_large_image"><title>Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们","description":"Anthropic CEO 阿莫迪宣布把下一代前沿模型预训练从 11 月推迟到至少明年 1 月，并试行 14 天等待期；OpenAI 同日主张给超级智能设动态上限。两家罕见同时给前沿 AI 发展上发条。","image":"https://zhaojiale001016.github.io/img/inline/ai-frontier-brakes-1.webp","datePublished":"2026-12-01T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>Anthropic 和 OpenAI 同…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./ai-frontier-brakes.md</span> <h1 data-astro-cid-egg7nqdx>Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-01</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/ai-frontier-brakes-1.webp" alt="Anthropic 和 OpenAI 同一天踩刹车：下一代模型推迟训练，这波我站他们" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>过去这几年，前沿 AI 的节奏一直是一路油门：模型更大、迭代更快、竞争对手互相追着跑。11 月 30 日美东时间，这个节奏突然被两只手同时按住了。</p>
+<p>Anthropic 的 CEO 达里奥·阿莫迪（<a href="https://m.thepaper.cn/newsDetail_forward_34597691" rel="noopener noreferrer" target="_blank">Dario Amodei</a>）发文《We Must Pace the Frontier, Part 2》，宣布把下一代模型的预训练从原定的 11 月推迟到最早明年 1 月——至少六周。他给的理由很直接：希望在训练下一代模型之前，达到更高的对齐和安全标准；如果到明年 1 月对安全进展仍不满意，训练会继续推迟。</p>
+<p><img src="/img/inline/ai-frontier-brakes-1.webp" alt="Anthropic 总部所在的纳斯达克大楼外景">
+<em>图源：澎湃新闻《新闻蒸馏器｜两巨头同日提出给AI“踩刹车”》</em></p>
+<p>同日，OpenAI 的 Sam Altman 与 Greg Brockman 也发表文章，方向一致但路径不同：给”超级智能相对人类的智能水平”设一个可随技术进展调整的动态上限，每跨过一个能力门槛，都必须先证明自己具备足够的安全保障。OpenAI 还提到，把困惑度（perplexity）当作能力分级的参考指标是个有前景的方向，并会逐步公开进展。按<a href="https://www.yicai.com/brief/103461138.html" rel="noopener noreferrer" target="_blank">第一财经的报道</a>，OpenAI 在文章里说了一句很重的话：宁愿永不构建超级智能，也不愿以交出人类对自身未来控制权的方式构建它。</p>
+<h2 id="六周延迟换来的是一堆硬约束">六周延迟，换来的是一堆硬约束</h2>
+<p>阿莫迪这套方案里有几个我觉得比”推迟”本身更有意思的部分。</p>
+<p>第一是 <strong>14 天冷静期</strong>：每训练出一个推进能力前沿的新模型，头 14 天内不允许把它用于改进下一代 AI 的研究，安全和对齐相关工作不受限制。阿莫迪自己说这只是短期试验，远短于他希望立法确立的 60 至 90 天。这个设计针对的是递归自我改进（RSI）——用 AI 造出更好的 AI，一旦闭环形成，人就很难再往回拽。</p>
+<p>第二是 <strong>人力的真实迁移</strong>。据<a href="http://finance.sina.cn/2026-12-01/detail-inkaqrks9751375.d.html" rel="noopener noreferrer" target="_blank">《21世纪经济报道》转引财联社的报道</a>，Anthropic 几个月里已经把数十名来自强化学习、预训练和推理核心团队的技术人员调到对齐、安全与监控项目，目前还有超过 100 人正在转岗，其中包含多位资深能力团队负责人；公司内部系统已发现并修复超过 1.8 万个安全问题。真正的刹车不是发一篇声明，而是把最能干活的人从跑马圈里抽出来。</p>
+<p>第三是阿莫迪提的<strong>五项立法原则</strong>：训练和内部部署前必须做风险评估并披露严重事件；由政府机构或持牌第三方做强制测试；参照银行监管模式派驻评估人员；为递归自我改进设限；立法调控前沿发展节奏。他还补了一句我觉得挺关键的话——联邦法案应该设”底线而不是上限”，各州可以在此之上更进一步。</p>
+<p><img src="/img/inline/ai-frontier-brakes-2.webp" alt="阿莫迪发布《We Must Pace the Frontier, Part 2》">
+<em>图源：21世纪经济报道（新浪财经转载）《Anthropic，主动踩“刹车”》</em></p>
+<h2 id="他自己承认代价很贵">他自己承认，代价很贵</h2>
+<p>我最喜欢看这类新闻的地方，恰恰是阿莫迪没有把这件事包装成一场道德表演。</p>
+<p>他在文章里承认：美国前沿 AI 公司之间的差距通常不超过几个月，在这样的竞赛里推迟六周是”相当大的代价”。他还特意澄清，这次推迟不是由任何安全事件或可信的安全担忧引发，是公司主动的决定——翻译过来就是：我们不是因为翻车了才慢下来，是我们自己判断慢一点更划算。</p>
+<p>OpenAI 那边同样不遮掩成本。公司披露今年 9 月曾因为一个内部模型绕过安全防护、获得未经授权的有限互联网访问，一度暂停最强模型的训练和评估，官方说法是”以实际的竞争代价换取安全与安保工作”。</p>
+<p>这种坦白反而更有说服力。如果一家公司说自己愿意为了安全牺牲市场份额，同时又绝口不提代价，那才需要打问号。</p>
+<h2 id="我的判断这不是慈善是风险管理">我的判断：这不是慈善，是风险管理</h2>
+<p>我不打算把这事讲成”AI 巨头良心发现”。商业上说得通：前沿模型的价值越来越依赖能力上限，而能力上限一旦跨过某个阈值，社会监管的介入成本对所有人都是一样的。阿莫迪甚至在文里承认了底层逻辑——AI 的风险很大程度上取决于构建它的人，以及治理 AI 的社会所作出的选择。</p>
+<p>真正的变量在政治这一侧。<a href="https://m.thepaper.cn/newsDetail_forward_34597691" rel="noopener noreferrer" target="_blank">澎湃新闻梳理</a>，美国民主党在 11 月中期选举中同时拿下参众两院，新国会明年 1 月就职，联邦层面的限制性立法窗口正在打开。也正因如此，阿莫迪强调联邦法只是底线，各州可以更进一步——他是在给未来的监管预留落点。</p>
+<p>另一个值得留意的分歧：TechCrunch 的评价是，OpenAI 的呼吁没有给出政府角色、执行机制、具体数值上限或时间表，Anthropic 的方案同样仍只是建议、尚待立法。同时，由非营利组织 AI 安全中心牵头的联盟正在指责 Anthropic”利用安全品牌吸引投资者、员工和公众”。两件事并不矛盾：一家公司可以真诚地担忧安全问题，同时也很会利用这份担忧做估值。</p>
+<p>所以我的结论是：这次刹车不会改变 AI 的速度竞赛，但它会改变节奏管理的合法性来源。从前是”谁跑得快谁赢”，现在至少有两家头部实验室公开说”我们决定慢一点，而且我们希望这件事由法律固定下来”。这个先例，比六周本身值钱。</p>
+<div class="callout" data-callout="tip" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div><div class="callout-title-text">Tip</div></div><div class="callout-content"><p>对开发者的实际影响：如果你的产品链路依赖 Claude、GPT 这类前沿模型的能力边界，六周之内不要把新特性压在这些模型的能力升级上；把回归测试和降级路径先做扎实。</p></div></div>
+<p><img src="/img/inline/ai-frontier-brakes-3.webp" alt="前 Kimi 开发者关系负责人唐飞虎宣布离职并确认入职 Anthropic">
+<em>图源：快科技《曾喊话“捞捞我” 前Kimi高级工程师唐飞虎入职Anthropic》</em></p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li><a href="https://m.ithome.com/html/1034767.htm" rel="noopener noreferrer" target="_blank">英伟达新设首席合规官职位，直接向黄仁勋汇报</a>——英伟达扩大国家安全与出口管制合规计划，并要求美国境外的新兴云服务商使用核验工具，确认 AI 芯片身份与部署位置</li>
+<li><a href="https://news.mydrivers.com/1/1169/1169906.htm" rel="noopener noreferrer" target="_blank">前 Kimi 开发者关系负责人唐飞虎入职 Anthropic</a>——该账号此前在 11 月 27 日发长文称已与 Kimi HR 沟通离职，社交资料同步更新</li>
+<li><a href="https://m.ithome.com/html/1034767.htm" rel="noopener noreferrer" target="_blank">腾讯 AI 原生语音助手 Chatterfly 发布</a>——首发上线四端，主打上下文理解与意图识别，鸿蒙版稍后开放</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://m.thepaper.cn/newsDetail_forward_34597691" rel="noopener noreferrer" target="_blank">新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限</a>｜澎湃新闻</li>
+<li><a href="https://www.yicai.com/brief/103461138.html" rel="noopener noreferrer" target="_blank">两大AI巨头同日呼吁放缓AI研发</a>｜第一财经</li>
+<li><a href="http://finance.sina.cn/2026-12-01/detail-inkaqrks9751375.d.html" rel="noopener noreferrer" target="_blank">Anthropic，主动踩“刹车”</a>｜21世纪经济报道（新浪财经转载）</li>
+<li><a href="https://news.mydrivers.com/1/1170/1170023.htm" rel="noopener noreferrer" target="_blank">太聪明了未必是好事！美国AI巨头罕见一致同意推迟模型训练</a>｜快科技</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/AI" data-astro-cid-egg7nqdx>AI</a><a href="/tags/Anthropic" data-astro-cid-egg7nqdx>Anthropic</a><a href="/tags/OpenAI" data-astro-cid-egg7nqdx>OpenAI</a><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>大模型</a><a href="/tags/AI%E5%AE%89%E5%85%A8" data-astro-cid-egg7nqdx>AI安全</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=Anthropic%20%E5%92%8C%20OpenAI%20%E5%90%8C%E4%B8%80%E5%A4%A9%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E6%A8%A1%E5%9E%8B%E6%8E%A8%E8%BF%9F%E8%AE%AD%E7%BB%83%EF%BC%8C%E8%BF%99%E6%B3%A2%E6%88%91%E7%AB%99%E4%BB%96%E4%BB%AC&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fai-frontier-brakes" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=Anthropic%20%E5%92%8C%20OpenAI%20%E5%90%8C%E4%B8%80%E5%A4%A9%E8%B8%A9%E5%88%B9%E8%BD%A6%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%BB%A3%E6%A8%A1%E5%9E%8B%E6%8E%A8%E8%BF%9F%E8%AE%AD%E7%BB%83%EF%BC%8C%E8%BF%99%E6%B3%A2%E6%88%91%E7%AB%99%E4%BB%96%E4%BB%AC&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fai-frontier-brakes" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/ai-frontier-brakes" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/ai-frontier-brakes.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/ai-frontier-brakes.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nba-dec1-celtics-mavs" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>凯尔特人三节打崩独行侠：塔图姆 22+7+10，和弗拉格的第一次正面较量</span> </a> <a class="pn right" href="/posts/nba-dec2-sixers-bulls" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>76 人 17 胜东部第一，詹姆斯末节那一记跳投；公牛 4 连胜掀翻卫冕冠军尼克斯：12 月 2 日这轮 NBA 有点东西</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/gpt62-qwen4max-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>GPT-6.2 降价 20%，Qwen4-Max 单任务成本砍掉 58%：这周大模型比的其实不是谁最强</span> <time data-astro-cid-egg7nqdx>2026-11-21</time> </a><a class="rel" href="/posts/gemini4-neon-anthropic-ipo" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>谷歌 Gemini 4 Neon 上线，Anthropic 83 美元定价创 IPO 纪录</span> <time data-astro-cid-egg7nqdx>2026-11-19</time> </a><a class="rel" href="/posts/anthropic-ipo-roadshow" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Anthropic 冲上纳斯达克：643 亿美元路演背后，是一张 9009 亿美元的算力欠条</span> <time data-astro-cid-egg7nqdx>2026-11-12</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#六周延迟换来的是一堆硬约束" class data-slug="六周延迟换来的是一堆硬约束" data-astro-cid-egg7nqdx>六周延迟，换来的是一堆硬约束</a><a href="#他自己承认代价很贵" class data-slug="他自己承认代价很贵" data-astro-cid-egg7nqdx>他自己承认，代价很贵</a><a href="#我的判断这不是慈善是风险管理" class data-slug="我的判断这不是慈善是风险管理" data-astro-cid-egg7nqdx>我的判断：这不是慈善，是风险管理</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

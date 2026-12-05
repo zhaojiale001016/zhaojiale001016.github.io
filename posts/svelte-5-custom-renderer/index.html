@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 1 日 Svelte 官方博客一次放出了 11 月和 12 月的更新日志：实验性自定义渲染器 API 让你把 Svelte 组件渲染到终端、PDF 甚至原生应用；官方新增 Bun 适配器；Cloudflare Pages 支持被移除，adapter-auto 改构建 Workers；实验性 async 模式下 getAbortSignal() 必须在 await 之前调用。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/svelte-5-custom-renderer/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看 · 豆芽的技术博客"><meta property="og:description" content="12 月 1 日 Svelte 官方博客一次放出了 11 月和 12 月的更新日志：实验性自定义渲染器 API 让你把 Svelte 组件渲染到终端、PDF 甚至原生应用；官方新增 Bun 适配器；Cloudflare Pages 支持被移除，adapter-auto 改构建 Workers；实验性 async 模式下 getAbortSignal() 必须在 await 之前调用。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/svelte-5-custom-renderer/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/svelte-5-custom-renderer-1.webp"><meta name="twitter:card" content="summary_large_image"><title>Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看","description":"12 月 1 日 Svelte 官方博客一次放出了 11 月和 12 月的更新日志：实验性自定义渲染器 API 让你把 Svelte 组件渲染到终端、PDF 甚至原生应用；官方新增 Bun 适配器；Cloudflare Pages 支持被移除，adapter-auto 改构建 Workers；实验性 async 模式下 getAbortSignal() 必须在 await 之前调用。","image":"https://zhaojiale001016.github.io/img/inline/svelte-5-custom-renderer-1.webp","datePublished":"2026-12-03T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>Svelte 一次更新了两个月：自定义渲…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./svelte-5-custom-renderer.md</span> <h1 data-astro-cid-egg7nqdx>Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-03</time> <span data-astro-cid-egg7nqdx>约 10 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/svelte-5-custom-renderer-1.webp" alt="Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>Svelte 官方博客 12 月 1 日发了新一期更新汇总，标题很直白：What’s new in Svelte: December and November 2026。作者 Dani Sandoval 在开头认了错——“我太忙了，完全忘了写 11 月的 newsletter”，所以这一期一口气把两个月的内容都补齐了。</p>
+<p>补齐归补齐，里面藏着的信号不少。</p>
+<p><img src="/img/inline/svelte-5-custom-renderer-1.webp" alt="Svelte 官方博客 12 月与 11 月更新汇总配图">
+<em>图源：Svelte 官方博客《What’s new in Svelte: December and November 2026》</em></p>
+<h2 id="自定义渲染器一个组件框架开始管往哪儿渲染">自定义渲染器：一个组件框架开始管”往哪儿渲染”</h2>
+<p>最重磅的一条在 Svelte 5.59.0：<strong>自定义渲染器 API（custom renderer）</strong> 已经在实验性开关后面开放。官方文档写得很直白——你可以用它把 Svelte 组件渲染到原生应用、终端 UI、PDF，以及更多目标。</p>
+<p>这句话的分量比看起来大。过去几年 Svelte 的定位基本是”浏览器里的 UI 框架”，编译器把组件编译成 DOM 操作，谁也没指望它跨出浏览器。自定义渲染器等于开了一个口子：<strong>编译产物不再绑死在 DOM 上</strong>，只要目标端能实现对应的渲染接口，组件就能复用。</p>
+<p>当然现在还是实验性阶段，别急着上生产。但方向已经清楚：Svelte 想做的不是”又一个前端框架”，而是”一个能被编译到任意渲染目标的组件层”。</p>
+<p><img src="/img/inline/svelte-5-custom-renderer-2.webp" alt="Svelte Summit 现场合影，来自 Svelte 官网">
+<em>图源：Svelte 官网 Svelte Summit 配图</em></p>
+<p>这次更新也是给 Svelte 十周年（今年在卢布尔雅那办的 Svelte Summit 上过的生日）的一份礼物。Rich 那篇《Celebrating ten years of Svelte》把十周年的主线总结成几件事：自定义渲染器、async Svelte、新的 DevTools、rsvelte、Storybook，以及 mdsvex 1.0。</p>
+<h2 id="官方基础设施补位adapter-bun-来了cloudflare-pages-走了">官方基础设施补位：adapter-bun 来了，Cloudflare Pages 走了</h2>
+<p>SvelteKit 这边，一个好消息一个坏消息。</p>
+<p>好消息是新增了官方适配器 <a href="https://svelte.dev/docs/kit/adapter-bun" rel="noopener noreferrer" target="_blank">@sveltejs/adapter-bun</a>，把你的应用打包成一个独立的 Bun 服务器，支持静态文件服务和”单可执行文件”分发。同时还放出了 @sveltejs/adapter-server（0.1.0），把适配器生成独立服务器所需的公共构建块抽了出来——以后第三方适配器写起来会轻松不少。</p>
+<p>坏消息在 Cloudflare 上，adapter-cloudflare 9.0.0 是破坏性更新：<strong>Cloudflare Pages 支持被移除</strong>，adapter-auto 现在构建的是 Cloudflare Workers 而不是 Pages；新的 <code>worker</code> 选项接管了原来自动检测的行为，旧的 <code>fallback</code> 选项被 Wrangler 的 <code>assets.not_found_handling</code> 取代；<code>paths.assets</code> 直接不再被接受，因为 workerd 预览环境没法提供这些文件。</p>
+<p>如果你有项目跑在 Cloudflare Pages 上，这次升级前必须先确认迁移路径，别等 CI 红了才查。</p>
+<p>其它 SvelteKit 更新散布在各处，但都挺实用：服务端追踪会为 <code>+server</code> handler 发出 <code>sveltekit.endpoint</code> span，远程函数的 span 带上了 <code>sveltekit.remote.call.file</code> 属性；dev server 日志里的远程函数调用变成了可以直接点进源码的链接；开发时支持 Vite DevTools dock；CSP 指令新增了 <code>report-sha256</code>、<code>report-sha384</code>、<code>report-sha512</code> 三种哈希上报关键字。</p>
+<h2 id="一条容易翻车的-breaking-change">一条容易翻车的 breaking change</h2>
+<p>experimental async 模式这次修了一批可靠性问题：每个 pending batch 现在会保留自己的响应式值视图，修复了多个异步更新并发时出现的陈旧值、无限循环和更新丢失。听起来是纯 bugfix，但修复方式带来了一条不兼容：</p>
+<blockquote><p><code>getAbortSignal()</code> 必须在任何 <code>await</code> 之前调用。</p></blockquote>
+<p>这条只影响实验性 async 模式，可一旦你在用、又有团队成员升级了版本，很容易在 CI 里偶发失败。官方明确标注为 breaking（experimental async mode），建议在升级前全仓库搜一遍 <code>getAbortSignal</code> 的调用位置。</p>
+<h2 id="cli-里长出了-ai-工具的入口">CLI 里长出了 AI 工具的入口</h2>
+<p>sv CLI 的更新节奏明显加快：1.1.0 让 add-on 作者可以用 <code>defineAddonOptions&#x3C;Values>()</code> 声明类型化选项，官方 add-on 的选项也有了类型；playwright add-on 新增 <code>demo</code> 选项，<code>/demo/playwright</code> 页面只在你要的时候才生成；1.2.0 让 sveltekit-adapter add-on 可以直接配好 adapter-bun。</p>
+<p>1.3.0 这条我个人最在意：<strong>ai-tools add-on 现在支持 Pi，用的是新的 @sveltejs/pi 包</strong>。</p>
+<p>官方工具链开始把 AI 编程工具当成一等公民来支持，而不是让用户自己拼装。这件事本身在 Svelte 生态里未必显眼，但放到整个前端框架的竞争格局里看，“我们的 CLI 能一键接上 AI 编码 agent”正在变成一种默认期待。</p>
+<p><img src="/img/inline/svelte-5-custom-renderer-3.webp" alt="State of JS 2025 框架满意度排名，Svelte 连续多年居首">
+<em>图源：Svelte 官网 State of JS 图表</em></p>
+<h2 id="我的判断">我的判断</h2>
+<p>这期更新里最值得记的不是某个具体 API，而是三件事同时发生：<strong>渲染目标开放、基础设施官方兜底、工具链主动接入 AI</strong>。</p>
+<p>前两件让 Svelte 从”框架”往”平台”的方向挪，第三件则是想把自己的开发体验和新的工作方式绑在一起。十周年这个节点选得挺讲究——一个框架活过十年，通常意味着它已经不靠框架本身竞争了，而是靠生态位。Svelte 现在的生态位很清楚：编译期性能 + 极简 API + 愿意替开发者处理那些脏活。</p>
+<p>对使用者的实际建议只有两条：Cloudflare Pages 用户先规划迁移路径；用了实验性 async 模式的项目，升级前把 <code>getAbortSignal</code> 的调用点全部检查一遍。至于自定义渲染器，可以先用它做点好玩的实验，但别急着把生产链路押上去。</p>
+<h2 id="快讯">快讯</h2>
+<ul>
+<li>微软 Copilot 负责人查尔斯·拉曼纳表示，开发者正在告别”逐行写代码”，转向用自然语言描述需求、AI 生成可运行代码；数据显示 2026 年 9 月由 AI 发起的 GitHub 拉取请求占比已超过 40%（<a href="https://www.donews.com/news/detail/8/6786532.html" rel="noopener noreferrer" target="_blank">DoNews</a>）。</li>
+<li>Kimi Code 正式提供桌面端、CLI 与 IDE 插件形态，基于 Kimi K3.1 Pro，在本机运行、可以读写代码库并执行测试与构建（<a href="https://www.kimi.com/code/" rel="noopener noreferrer" target="_blank">Kimi 官网</a>）。</li>
+<li>E-Bot Day 2026 人形机器人开发者大会在北京亦庄举办，发布”2026 具身智能十大年度开发者成果”，并推出”未来机域”具身智能国际开源社区建设计划（<a href="https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261201_4961665.html" rel="noopener noreferrer" target="_blank">首都之窗</a>）。</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://svelte.dev/blog/whats-new-in-svelte-december-2026" rel="noopener noreferrer" target="_blank">What’s new in Svelte: December and November 2026 — Svelte 官方博客</a></li>
+<li><a href="https://svelte.dev/blog/celebrating-ten-years-of-svelte" rel="noopener noreferrer" target="_blank">Celebrating ten years of Svelte — Svelte 官方博客</a></li>
+<li><a href="https://www.donews.com/news/detail/8/6786532.html" rel="noopener noreferrer" target="_blank">微软称逐行写代码时代终结，AI 将主导自然语言编程 — DoNews</a></li>
+<li><a href="https://www.kimi.com/code/" rel="noopener noreferrer" target="_blank">Kimi Code — Moonshot AI</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/Svelte" data-astro-cid-egg7nqdx>Svelte</a><a href="/tags/SvelteKit" data-astro-cid-egg7nqdx>SvelteKit</a><a href="/tags/%E5%89%8D%E7%AB%AF%E6%A1%86%E6%9E%B6" data-astro-cid-egg7nqdx>前端框架</a><a href="/tags/Bun" data-astro-cid-egg7nqdx>Bun</a><a href="/tags/Cloudflare" data-astro-cid-egg7nqdx>Cloudflare</a><a href="/tags/%E5%BC%80%E6%BA%90" data-astro-cid-egg7nqdx>开源</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=Svelte%20%E4%B8%80%E6%AC%A1%E6%9B%B4%E6%96%B0%E4%BA%86%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%9A%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B8%B2%E6%9F%93%E5%99%A8%E6%88%90%E4%BA%86%E5%A4%B4%E7%AD%89%E5%A4%A7%E4%BA%8B%EF%BC%8C%E8%BF%98%E6%9C%89%E4%B8%80%E6%9D%A1%20breaking%20change%20%E5%BE%97%E8%B5%B6%E7%B4%A7%E7%9C%8B&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fsvelte-5-custom-renderer" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=Svelte%20%E4%B8%80%E6%AC%A1%E6%9B%B4%E6%96%B0%E4%BA%86%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%9A%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B8%B2%E6%9F%93%E5%99%A8%E6%88%90%E4%BA%86%E5%A4%B4%E7%AD%89%E5%A4%A7%E4%BA%8B%EF%BC%8C%E8%BF%98%E6%9C%89%E4%B8%80%E6%9D%A1%20breaking%20change%20%E5%BE%97%E8%B5%B6%E7%B4%A7%E7%9C%8B&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fsvelte-5-custom-renderer" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/svelte-5-custom-renderer" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/svelte-5-custom-renderer.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/svelte-5-custom-renderer.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/kirby-world-beyond-switch2-release" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了</span> </a> <a class="pn right" href="/posts/nba-suns-pelicans-trade" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>穆雷换格林：一笔把全明星和榜眼同时贬值的交易，太阳拿到 B，鹈鹕只拿到 C</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/nvdriver-rust-nvidia-kernel" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23%</span> <time data-astro-cid-egg7nqdx>2026-11-30</time> </a><a class="rel" href="/posts/deepseek-fullstack-api" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>DeepSeek 把自家 App 拆开卖：全家桶 API 开放，开发者可以直接 1:1 复刻官方应用</span> <time data-astro-cid-egg7nqdx>2026-11-15</time> </a><a class="rel" href="/posts/amazon-ergo-open-model" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>亚马逊憋了四个月突然放大招：1.1 万亿参数开放权重模型 Ergo 登场，还搭了个自研芯片</span> <time data-astro-cid-egg7nqdx>2026-12-05</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#自定义渲染器一个组件框架开始管往哪儿渲染" class data-slug="自定义渲染器一个组件框架开始管往哪儿渲染" data-astro-cid-egg7nqdx>自定义渲染器：一个组件框架开始管”往哪儿渲染”</a><a href="#官方基础设施补位adapter-bun-来了cloudflare-pages-走了" class data-slug="官方基础设施补位adapter-bun-来了cloudflare-pages-走了" data-astro-cid-egg7nqdx>官方基础设施补位：adapter-bun 来了，Cloudflare Pages 走了</a><a href="#一条容易翻车的-breaking-change" class data-slug="一条容易翻车的-breaking-change" data-astro-cid-egg7nqdx>一条容易翻车的 breaking change</a><a href="#cli-里长出了-ai-工具的入口" class data-slug="cli-里长出了-ai-工具的入口" data-astro-cid-egg7nqdx>CLI 里长出了 AI 工具的入口</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#快讯" class data-slug="快讯" data-astro-cid-egg7nqdx>快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

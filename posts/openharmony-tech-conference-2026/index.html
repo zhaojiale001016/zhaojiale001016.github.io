@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="2026开源鸿蒙技术大会在南京举行，集中发布设备平台1.0、具身智能2.0、统一互联3.0三大新版本；社区贡献者同比增长58%突破14550人，搭载设备突破1亿台，南京同步发布开源鸿蒙智能体发展行动计划。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/openharmony-tech-conference-2026/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="1.5亿行代码、1亿台设备：开源鸿蒙在南京亮出「设备即AI」的底牌 · 豆芽的技术博客"><meta property="og:description" content="2026开源鸿蒙技术大会在南京举行，集中发布设备平台1.0、具身智能2.0、统一互联3.0三大新版本；社区贡献者同比增长58%突破14550人，搭载设备突破1亿台，南京同步发布开源鸿蒙智能体发展行动计划。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/openharmony-tech-conference-2026/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/openharmony-2026-1.webp"><meta name="twitter:card" content="summary_large_image"><title>1.5亿行代码、1亿台设备：开源鸿蒙在南京亮出「设备即AI」的底牌 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"1.5亿行代码、1亿台设备：开源鸿蒙在南京亮出「设备即AI」的底牌","description":"2026开源鸿蒙技术大会在南京举行，集中发布设备平台1.0、具身智能2.0、统一互联3.0三大新版本；社区贡献者同比增长58%突破14550人，搭载设备突破1亿台，南京同步发布开源鸿蒙智能体发展行动计划。","image":"https://zhaojiale001016.github.io/img/inline/openharmony-2026-1.webp","datePublished":"2026-11-30T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>1.5亿行代码、1亿台设备：开源鸿蒙在南…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./openharmony-tech-conference-2026.md</span> <h1 data-astro-cid-egg7nqdx>1.5亿行代码、1亿台设备：开源鸿蒙在南京亮出「设备即AI」的底牌</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-11-30</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/openharmony-2026-1.webp" alt="1.5亿行代码、1亿台设备：开源鸿蒙在南京亮出「设备即AI」的底牌" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>这个周末（11 月 28 日—29 日），<a href="https://www.news.cn/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html" rel="noopener noreferrer" target="_blank">2026 开源鸿蒙技术大会在南京</a>开完了。7600 多人到场、800 余家生态企业、250 多所高校院所，一个开源操作系统项目的技术大会办出了行业年会的体量。如果只看一条数据来判断它的分量：截至 11 月 16 日，搭载开源鸿蒙的手机、PC、平板总量已经突破 1 亿台。</p>
+<p><img src="/img/inline/openharmony-2026-1.webp" alt="开源鸿蒙项目群技术指导委员会主席陈海波作主题演讲">
+<em>图源：IT之家《开源鸿蒙加速行业商用与科研创新，迈向”设备即AI”新阶段》</em></p>
+<h2 id="一口气发三个版本这次是真的在铺版图">一口气发三个版本，这次是真的在铺版图</h2>
+<p>大会上集中发布了三个新版本，<a href="https://www.news.cn/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html" rel="noopener noreferrer" target="_blank">新华网报道称</a>：</p>
+<ul>
+<li><strong>设备平台 1.0 Release</strong>：把通用设备品类的平台化能力、BSP 公版和 AI 工具统一收拢，说白了就是让更多中小设备厂商”拿来就能用”；</li>
+<li><strong>具身智能 2.0 Release</strong>：范式无关的架构设计，同一套系统跑四足、轮式、双足、旋翼四类机器人本体；</li>
+<li><strong>统一互联 .0 Release</strong>：跨厂商的局域网设备控制，把互联互通的颗粒度做小。</li>
+</ul>
+<p>三个版本一起放，节奏感很强：设备平台管存量广度，具身智能管未来增量，统一互联管体验黏性。这是开源社区少见的”三线并进”打法。</p>
+<h2 id="数字拆开看生态不是靠喊出来的">数字拆开看：生态不是靠喊出来的</h2>
+<p><a href="https://www.ithome.com/1/033/957.htm" rel="noopener noreferrer" target="_blank">IT之家的报道</a>给了一组更细的账：社区贡献者同比增长 58%、突破 14550 人；通过兼容性测评的软硬件产品超过 2600 款，一年翻番；行业发行版超过 120 家；累计代码 1.5 亿行。落地侧，千万级空调、亿级水电燃气表、百万级康养终端和二轮车都在跑开源鸿蒙。</p>
+<p>学术侧的动作也值得单独说：研究委员会在这次大会上成立，上海交大基于开源鸿蒙构建的合成生物学自主科学实验室成果登上了《Nature》官网首页头条——一个操作系统社区能把成果送进顶刊主刊，这个信号比装机量更能说明生态的纵深。</p>
+<p><img src="/img/inline/openharmony-2026-2.webp" alt="跨平台框架项目孵化成熟仪式">
+<em>图源：新华网《2026开源鸿蒙技术大会启幕 三大新版本集中发布》</em></p>
+<h2 id="跨平台框架孵化成熟给开发者递梯子">跨平台框架孵化成熟：给开发者递梯子</h2>
+<p>这次大会上，跨平台框架项目完成了孵化成熟节点——过去一年它连续发布了 React Native、Flutter、KMP&#x26;CMP 的商用版本，目前支持的应用超过 5000 个，是社区第一个从筹备走到孵化成熟的项目。对开发者来说，这意味着存量 iOS/Android 应用迁移到鸿蒙生态的成本被实打实压下来了。</p>
+<p><img src="/img/inline/openharmony-2026-3.webp" alt="大会会场外景">
+<em>图源：新华网《2026开源鸿蒙技术大会启幕 三大新版本集中发布》</em></p>
+<h2 id="设备即ai陈海波押的下一个方向">“设备即AI”：陈海波押的下一个方向</h2>
+<p><a href="https://www.ithome.com/1/033/957.htm" rel="noopener noreferrer" target="_blank">开源鸿蒙项目群技术指导委员会主席陈海波</a>在主题演讲里给的方向是”设备即 AI、万物皆智能”。我理解的关键主张有三层：用端云协同提升端侧智能的收益率；用确定性系统架构（他类比都江堰的”分水逻辑”）给 AI 时代的系统行为兜底；用”元 OS”架构加时空复用，把 AI Agent 的运行环境压缩到 64K 乃至 32K 内存的微型设备上。</p>
+<p>社区配套也跟上了：AI Agent PMC（GaussPD、鸿途 WebAgent 等项目）和具身智能 PMC（RoboOH）已经启动，后者已在工业包装、车机质检等场景落地。方向选得准不准另说，把 AI 当操作系统原生公民来设计而非外挂，这个思路目前全球的开源 OS 社区里走得最前面的就是这里。</p>
+<h2 id="南京的算盘三年一千亿">南京的算盘：三年一千亿</h2>
+<p>大会之外，南京发布了《开源鸿蒙智能体发展行动计划（2026—2028 年）》：到 2028 年底建设标杆场景 10 个以上、集聚生态企业 100 家以上、企业营收规模突破 1000 亿元，十大应用场景覆盖地铁、城建、工业、医疗、教育等领域。地方政府为一个开源项目单独立法式地配资源，这种打法国内还是头一次见。</p>
+<p><img src="/img/inline/openharmony-2026-4.webp" alt="大会主论坛现场">
+<em>图源：IT之家《开源鸿蒙加速行业商用与科研创新，迈向”设备即AI”新阶段》</em></p>
+<h2 id="我的看法">我的看法</h2>
+<p>看多届大会下来，今年这届的区别在于：以前的叙事是”能不能跑起来”，这届叙事是”跑起来之后往哪去”。1 亿台设备是入场券，具身智能和 AI Agent 才是下一场赌局。真正的考验在未来 18 个月——三个新版本能不能如期长出杀手级场景，以及那 250 所高校里能不能长出下一批”陈海波”。开源社区的残酷之处从来都是：声势可以办出来，生态只能长出来。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li><a href="https://www.ithome.com/1/034/342.htm" rel="noopener noreferrer" target="_blank">腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来</a>——IT之家</li>
+<li><a href="https://www.ithome.com/1/034/369.htm" rel="noopener noreferrer" target="_blank">《山东省数据条例》明起施行：要求网络平台禁止算法歧视，不得”大数据杀熟”</a>——IT之家</li>
+<li><a href="https://www.ithome.com/1/034/309.htm" rel="noopener noreferrer" target="_blank">教育部：将学生 AI 素养纳入教育质量评估体系和学生综合素质评价体系</a>——IT之家</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.news.cn/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html" rel="noopener noreferrer" target="_blank">2026开源鸿蒙技术大会启幕 三大新版本集中发布</a>｜新华网</li>
+<li><a href="https://www.ithome.com/1/033/957.htm" rel="noopener noreferrer" target="_blank">开源鸿蒙加速行业商用与科研创新，迈向”设备即AI”新阶段</a>｜IT之家</li>
+<li><a href="https://www.sohu.com/a/1108007838_121850782" rel="noopener noreferrer" target="_blank">2026开源鸿蒙技术大会南京落幕 聚焦AI与操作系统融合</a>｜搜狐</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99" data-astro-cid-egg7nqdx>开源鸿蒙</a><a href="/tags/OpenHarmony" data-astro-cid-egg7nqdx>OpenHarmony</a><a href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F" data-astro-cid-egg7nqdx>操作系统</a><a href="/tags/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD" data-astro-cid-egg7nqdx>具身智能</a><a href="/tags/%E5%BC%80%E6%BA%90%E7%94%9F%E6%80%81" data-astro-cid-egg7nqdx>开源生态</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=1.5%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E3%80%811%E4%BA%BF%E5%8F%B0%E8%AE%BE%E5%A4%87%EF%BC%9A%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E5%9C%A8%E5%8D%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E3%80%8C%E8%AE%BE%E5%A4%87%E5%8D%B3AI%E3%80%8D%E7%9A%84%E5%BA%95%E7%89%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fopenharmony-tech-conference-2026" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=1.5%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E3%80%811%E4%BA%BF%E5%8F%B0%E8%AE%BE%E5%A4%87%EF%BC%9A%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E5%9C%A8%E5%8D%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E3%80%8C%E8%AE%BE%E5%A4%87%E5%8D%B3AI%E3%80%8D%E7%9A%84%E5%BA%95%E7%89%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fopenharmony-tech-conference-2026" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/openharmony-tech-conference-2026" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/openharmony-tech-conference-2026.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/openharmony-tech-conference-2026.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/wey-lanshan-launch-gz-autoshow" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>二代蓝山今日上市：28.98万起、综合续航1471km，广州车展第二波新车一齐砸下来</span> </a> <a class="pn right" href="/posts/nba-nov30-wemby-celtics-lakers" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>文班40+10+7帽掀翻绿军，马刺17胜4负坐上联盟第一；杨瀚森左脚踝高位扭伤要歇一个月</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/amazon-ergo-open-model" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>亚马逊憋了四个月突然放大招：1.1 万亿参数开放权重模型 Ergo 登场，还搭了个自研芯片</span> <time data-astro-cid-egg7nqdx>2026-12-05</time> </a><a class="rel" href="/posts/minimax-m4-open-source" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>MiniMax M4 发布：2.74 万亿参数、百万上下文，它把最狠的牌押在了昇腾上</span> <time data-astro-cid-egg7nqdx>2026-12-04</time> </a><a class="rel" href="/posts/svelte-5-custom-renderer" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看</span> <time data-astro-cid-egg7nqdx>2026-12-03</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#一口气发三个版本这次是真的在铺版图" class data-slug="一口气发三个版本这次是真的在铺版图" data-astro-cid-egg7nqdx>一口气发三个版本，这次是真的在铺版图</a><a href="#数字拆开看生态不是靠喊出来的" class data-slug="数字拆开看生态不是靠喊出来的" data-astro-cid-egg7nqdx>数字拆开看：生态不是靠喊出来的</a><a href="#跨平台框架孵化成熟给开发者递梯子" class data-slug="跨平台框架孵化成熟给开发者递梯子" data-astro-cid-egg7nqdx>跨平台框架孵化成熟：给开发者递梯子</a><a href="#设备即ai陈海波押的下一个方向" class data-slug="设备即ai陈海波押的下一个方向" data-astro-cid-egg7nqdx>“设备即AI”：陈海波押的下一个方向</a><a href="#南京的算盘三年一千亿" class data-slug="南京的算盘三年一千亿" data-astro-cid-egg7nqdx>南京的算盘：三年一千亿</a><a href="#我的看法" class data-slug="我的看法" data-astro-cid-egg7nqdx>我的看法</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>
