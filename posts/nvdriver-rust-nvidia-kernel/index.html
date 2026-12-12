@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Quixi AI 创始人 Erik Hartford 用 AI 辅助逆向 + Rust 写出开源英伟达 Linux 内核驱动 NVDRIVER 0.1，覆盖 Maxwell 到 Rubin 八代架构。实测 8×V100 上显存带宽反超官方驱动 26.8%，llama.cpp 提示词吞吐快 12.3%，并解锁 PCIe P2P、完整 Resizable BAR、GPUDirect RDMA 等被官方软件锁住的能力。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/nvdriver-rust-nvidia-kernel/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23% · 豆芽的技术博客"><meta property="og:description" content="Quixi AI 创始人 Erik Hartford 用 AI 辅助逆向 + Rust 写出开源英伟达 Linux 内核驱动 NVDRIVER 0.1，覆盖 Maxwell 到 Rubin 八代架构。实测 8×V100 上显存带宽反超官方驱动 26.8%，llama.cpp 提示词吞吐快 12.3%，并解锁 PCIe P2P、完整 Resizable BAR、GPUDirect RDMA 等被官方软件锁住的能力。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/nvdriver-rust-nvidia-kernel/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/nvdriver-1.webp"><meta name="twitter:card" content="summary_large_image"><title>AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23% · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23%","description":"Quixi AI 创始人 Erik Hartford 用 AI 辅助逆向 + Rust 写出开源英伟达 Linux 内核驱动 NVDRIVER 0.1，覆盖 Maxwell 到 Rubin 八代架构。实测 8×V100 上显存带宽反超官方驱动 26.8%，llama.cpp 提示词吞吐快 12.3%，并解锁 PCIe P2P、完整 Resizable BAR、GPUDirect RDMA 等被官方软件锁住的能力。","image":"https://zhaojiale001016.github.io/img/inline/nvdriver-1.webp","datePublished":"2026-11-30T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>AI 逆向加 Rust 写出的英伟达驱动…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./nvdriver-rust-nvidia-kernel.md</span> <h1 data-astro-cid-egg7nqdx>AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23%</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-11-30</time> <span data-astro-cid-egg7nqdx>约 13 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/nvdriver-1.webp" alt="AI 逆向加 Rust 写出的英伟达驱动：NVDRIVER 0.1 开源，V100 上比官方还快 23%" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>今天最值得盯的一条技术消息，不在发布会也不在财报里，在 GitHub 上。</p>
+<p>11 月 29 日美西时间，一个叫 NVDRIVER 的开源项目放出 0.1 版：用 Rust 写的、clean-room 实现的英伟达 Linux 内核驱动，目标是直接顶替闭源的 <code>nvidia.ko</code>。项目作者是 Quixi AI 创始人 Erik Hartford，仓库名 <a href="https://github.com/QuixiAI/nvdriver" rel="noopener noreferrer" target="_blank">QuixiAI/nvdriver</a>，创建还不到三天，星标 362、fork 40，Rust 占了仓库 68.3% 的代码量。</p>
+<p><img src="/img/inline/nvdriver-1.webp" alt="NVDRIVER 项目主页：Rust 编写的英伟达 GPU 开源内核驱动">
+<em>图源：项目官方仓库 QuixiAI/nvdriver README</em></p>
+<p>媒体给它的评价是”实验性项目”，<a href="https://ai.zol.com.cn/1278/12785621.html" rel="noopener noreferrer" target="_blank">中关村在线</a>的措辞很谨慎，<a href="https://www.phoronix.com/news/NVDRIVER-0.1" rel="noopener noreferrer" target="_blank">Phoronix</a> 的标题里干脆写上了 “Lofty Goals”（不切实际的豪言）。但我读完 README 和它的性能对照表之后，判断是：宣传口径确实吹得有点满，可这东西的分量被严重低估了。</p>
+<h2 id="它想干的事比又一个-nouveau要大">它想干的事，比”又一个 Nouveau”要大</h2>
+<p>先说清楚它不是 Nouveau 的翻版。Nouveau 是上游社区维护、功能残缺的驱动；NVDRIVER 的目标相反——<strong>不动用户态</strong>。</p>
+<p><code>libcuda.so</code>、<code>libnvidia-ml.so</code>、<code>nvidia-smi</code>、NVENC/NVDEC 编解码、PyTorch、cuDNN、NCCL、llama.cpp，全部原封不动照用。连官方那三个配套模块 <code>nvidia-uvm.ko</code>、<code>nvidia-modeset.ko</code>、<code>nvidia-drm.ko</code>，它也通过精确的 <code>CONFIG_MODVERSIONS</code> 符号桥接继续复用。这意味着你现有的训练脚本、推理服务、<code>nvidia-smi</code> 监控面板，一行代码都不用改。</p>
+<p>内核侧则完全重写：纯 <code>#![no_std]</code> Rust 静态链接进一个极简 C shim，过了 10/10 的内核 ABI 审计——零 GOT 重定位、零 SIMD/x87、零 <code>memcpy</code>、栈帧全部不超过 1024 字节。x86_64 和 ARM64 都能编，ARM64 那条路是奔着 RK3588、Ampere Altra、Apple Silicon Linux 这种边缘场景去的。</p>
+<p>架构覆盖从 Maxwell 一路排到 Rubin，共 43 种芯片矩阵：pre-GSP 的 Maxwell、Pascal、Volta 用原生 Rust HAL 直连，GSP-RM 的 Turing 到 Blackwell、Rubin 走固件接口。</p>
+<h2 id="性能v100-上的正面对照">性能：V100 上的正面对照</h2>
+<p>它的实测环境是一台 8× Tesla V100-SXM2-32GB 的服务器（256 GiB 显存），对比对象是官方闭源驱动 580.178.04。77/77 项 CUDA Parity Suite 全过，8 卡 NCCL AllReduce 跑出 59.71 GB/s BusBW，<code>max_err = 0.0</code>。</p>
+<p><img src="/img/inline/nvdriver-2.webp" alt="NVDRIVER 与官方驱动 580.178.04 的单卡与双卡 NVLink 对照">
+<em>图源：项目官方仓库 QuixiAI/nvdriver README 性能对照表</em></p>
+<p>几个关键数字：</p>
+<ul>
+<li><strong>PyTorch STREAM Triad</strong>：821.85 → 1041.72 GB/s，<strong>+26.8%</strong>，单卡破 1 TB/s；</li>
+<li><strong>HBM2 D2D Copy</strong>：819.01 → 1013.65 GB/s，+23.8%；</li>
+<li><strong>FP16 张量核 GEMM</strong>：97.69 → 107.17 TFLOPS，+9.7%；</li>
+<li><strong>llama.cpp 提示词吞吐</strong>：31067 → 34884 tok/s，+12.3%；</li>
+<li><strong>LayerNorm + GELU 这类访存密集算子</strong>：1.23 倍加速；</li>
+<li>CUDA Graph 回放 95.0% 一致，PCIe 固定内存 H2D/D2H 100.0% 一致。</li>
+</ul>
+<p>媒体口径里那个”最高快 23%“，对应的就是访存受限场景下的 23.8%。也就是说：<strong>这不是全面碾压，是把英伟达自己锁住的那部分性能释放了出来</strong>。</p>
+<h2 id="v100-的隐藏福利1107-mhz-与-833-tbs">V100 的隐藏福利：1107 MHz 与 8.33 TB/s</h2>
+<p>V100 玩家大概最在意这条。老 V100 的 HBM2 频率被锁在 877.5 MHz，NVDRIVER 默认把它提到 1107 MHz——这正是 V100S 的出厂规格，等于白送 26.2% 的显存带宽。</p>
+<p>核心频率默认 1290 MHz（all-bin 稳定值），可配到 1425 MHz，另加 1 Hz 片上温度保护和实时可写的 sysfs 时钟，不用重载模块就能在线调。</p>
+<p><img src="/img/inline/nvdriver-3.webp" alt="8×V100 裸金属实测：8.33 TB/s 聚合带宽与多卡训练吞吐">
+<em>图源：项目官方仓库 QuixiAI/nvdriver README 裸金属测试表</em></p>
+<p>8 卡一起跑，聚合显存带宽 8.33 TB/s（每卡 1041.3–1041.9 GB/s），PyTorch DDP 92.4M 模型 FP16 AMP 跑到 497072 tok/s、275.4 TFLOPS，llama.cpp 分层切到 8 卡输出 30169.8 tok/s。</p>
+<h2 id="更狠的是它把软件分层扒开了">更狠的是它把”软件分层”扒开了</h2>
+<p>Hartford 的原话是：英伟达闭源驱动里存在一套有意的集中式软件封锁，用软件手段去削减芯片本身已经物理支持的能力，好做市场分层。按 README 列的清单，NVDRIVER 一次性解开的东西包括：</p>
+<ul>
+<li><strong>PCIe P2P 与 Dynamic BAR1 P2P</strong>：官方在 RTX 3090、4090、5090 这类消费卡上是禁用的；</li>
+<li><strong>Resizable BAR 默认打开</strong>（官方只给 256MB 窗口）；</li>
+<li><strong>GPUDirect RDMA</strong>、原生 <code>dma-buf</code> 与 P2PDMA；</li>
+<li><strong>CMP 矿卡（CMP 100-210、170HX、90HX、30HX 等）完整算力解锁</strong>；</li>
+<li><strong>Ada Lovelace 张量核 SM Speed-Select 解锁</strong>；</li>
+<li><strong>NVENC 会话数不再受限</strong>；</li>
+<li><strong>vGPU / SR-IOV 不再有 20 分钟的授权计时器</strong>；</li>
+<li><strong>免 root 性能分析</strong>（<code>ncu</code>、<code>nsys</code> 直接可用，默认开启）；</li>
+<li><strong>零重启动态关 ECC</strong>。</li>
+</ul>
+<p>另外它把温度、功耗、GPC/显存频率直接暴露成 Linux 原生 <code>hwmon</code> 节点，<code>lm-sensors</code>、<code>btop</code>、<code>nvtop</code>、Prometheus <code>node_exporter</code> 都能直接读，不依赖 <code>libnvidia-ml.so</code>。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">Note</div></div><div class="callout-content"><p>这套 hwmon 遥测本身就是个信号：一个真正的开源驱动生态，不会只满足于”能跑起来”，它得把硬件状态以标准方式交还给用户。</p></div></div>
+<h2 id="冷静一下现在还不能装到生产机器上">冷静一下：现在还不能装到生产机器上</h2>
+<p>我得把话说完整，README 自己列的限制比宣传语重要得多：</p>
+<ol>
+<li><strong>真机验证只覆盖 Volta 的 Tesla V100</strong>。Maxwell、Pascal、Turing、Ampere、Ada、Hopper、Blackwell、Rubin 全都只跑过 Unicorn 离线模拟器和二进制 oracle，没上过真卡，<strong>显示输出完全没测</strong>；</li>
+<li><strong>0.1 版本仍是实验品</strong>，官方明确说别拿它当官方驱动的直接替代；</li>
+<li><strong>社区质疑集中在可靠性</strong>：AI 生成的系统级内核代码需要大量真实 GPU 独立验证，这个质疑是合理的，不是键盘侠；</li>
+<li>少数架构上还有已知 bug——仓库 issue 里就躺着 T4 在 AWS g4dn 上 GSP 启动 DMA 拷贝时序不对、V100-SXM2-16GB 的 <code>fecs_bind</code> 超时这类未修问题。</li>
+</ol>
+<p>我的判断是：<strong>这是一个”信号级”的项目，而不是”可用级”的项目</strong>。它的价值在于证明了一件事——英伟达的闭源内核驱动不是不可逾越的护城河，AI 逆向加 Rust 这套组合能把这件事的成本打下来一个数量级。</p>
+<h2 id="为什么现在才成立">为什么现在才成立</h2>
+<p>时间点很有意思。英伟达自己这几年也在往 Rust 走：Nova Linux 驱动用 Rust 重写，推理框架 Dynamo 基于 Rust 核心，CUDA Rust 的两条轨道 <code>cuda-oxide</code>（纯 Rust kernel 直编 PTX）和 <code>cutile-rs</code>（Tile 编程模型）都以实验项目开放。</p>
+<p>Rust 生态这两年在别处也交出了类似答卷：Cloudflare 和 VoidZero 的 <code>tsrs</code> 用 Rust 重写 TypeScript 编译器内核，官方口径是类型检查最高快 8 倍、内存降约 70%，而且上游测试集每天由 AI Agent 自动跑同步。AI 参与工具链底层，已经不是概念演示阶段了。</p>
+<p>所以 NVDRIVER 的时间点不是巧合：<strong>内核级软件的逆向成本被 AI 压下来了，而 Rust 又刚好是内核编程里最缺人的那块拼图</strong>。这俩凑一起，才有了”几天逆向出一个能跑 PyTorch 的英伟达驱动”这种事。</p>
+<p>想尝鲜的话，门槛不算高：装 Rust 的 <code>x86_64-unknown-none</code> 工具链、<code>make modules</code>、<code>./install.sh</code>（支持 Secure Boot 的 MOK 签名）。但我的建议是——<strong>只在手里有闲卡、有闲时间的前提下试</strong>，别拿生产训练集群当试验田。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li><strong>英伟达的 Rust 攻势不止驱动</strong>：CUDA Rust 的 <code>cuda-oxide</code>、<code>cutile-rs</code> 双双开放实验，Nova Linux 驱动已用 Rust 重写，官方表示这是”AI 系统层”的大方向（<a href="https://developer.nvidia.com/cuda/rust" rel="noopener noreferrer" target="_blank">NVIDIA CUDA Rust</a>）</li>
+<li><strong>微软研究院量化”智能体过度编辑”</strong>：7660 条 Copilot CLI 轨迹显示，智能体补丁行数中位数是人类的 2.33 倍，约 11% 的无用代码里有 89% 会改变程序行为（<a href="https://arxiv.org/abs/2611.34875" rel="noopener noreferrer" target="_blank">arXiv 2611.34875</a>）</li>
+<li><strong>Rust 编译器也在逼近 TS</strong>：Cloudflare 与 VoidZero 的 <code>tsrs</code> 把 TypeScript 编译器内核用 Rust 重写，官方称类型检查最高快 8 倍、内存降约 70%，兼容性由 AI Agent 每日同步上游（<a href="https://blog.csdn.net/weixin_52954183/article/details/168975972" rel="noopener noreferrer" target="_blank">CSDN 解读</a>）</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ol>
+<li><a href="https://www.phoronix.com/news/NVDRIVER-0.1" rel="noopener noreferrer" target="_blank">AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals — Phoronix</a></li>
+<li><a href="https://ai.zol.com.cn/1278/12785621.html" rel="noopener noreferrer" target="_blank">NVDRIVER 0.1发布：AI逆向+Rust打造开源英伟达GPU驱动 — 中关村在线</a></li>
+<li><a href="https://m.18183.com/news/yxxw/202611/9214966.html" rel="noopener noreferrer" target="_blank">《nvdriver》AI打造开源NVIDIA驱动 — 18183 游戏网（编译自 Playground.ru）</a></li>
+<li><a href="https://github.com/QuixiAI/nvdriver" rel="noopener noreferrer" target="_blank">QuixiAI/nvdriver — 项目官方仓库</a></li>
+</ol> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/NVIDIA" data-astro-cid-egg7nqdx>NVIDIA</a><a href="/tags/Linux%E9%A9%B1%E5%8A%A8" data-astro-cid-egg7nqdx>Linux驱动</a><a href="/tags/Rust" data-astro-cid-egg7nqdx>Rust</a><a href="/tags/%E5%BC%80%E6%BA%90" data-astro-cid-egg7nqdx>开源</a><a href="/tags/GPU" data-astro-cid-egg7nqdx>GPU</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=AI%20%E9%80%86%E5%90%91%E5%8A%A0%20Rust%20%E5%86%99%E5%87%BA%E7%9A%84%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%B1%E5%8A%A8%EF%BC%9ANVDRIVER%200.1%20%E5%BC%80%E6%BA%90%EF%BC%8CV100%20%E4%B8%8A%E6%AF%94%E5%AE%98%E6%96%B9%E8%BF%98%E5%BF%AB%2023%25&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnvdriver-rust-nvidia-kernel" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=AI%20%E9%80%86%E5%90%91%E5%8A%A0%20Rust%20%E5%86%99%E5%87%BA%E7%9A%84%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A9%B1%E5%8A%A8%EF%BC%9ANVDRIVER%200.1%20%E5%BC%80%E6%BA%90%EF%BC%8CV100%20%E4%B8%8A%E6%AF%94%E5%AE%98%E6%96%B9%E8%BF%98%E5%BF%AB%2023%25&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnvdriver-rust-nvidia-kernel" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/nvdriver-rust-nvidia-kernel" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/nvdriver-rust-nvidia-kernel.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/nvdriver-rust-nvidia-kernel.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/huawei-mate-x8-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>华为 Mate X8 发布：4.2mm、12000nits、四卡三待，大折叠这次卷的是&quot;平&quot;</span> </a> <a class="pn right" href="/posts/wey-lanshan-launch-gz-autoshow" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>二代蓝山今日上市：28.98万起、综合续航1471km，广州车展第二波新车一齐砸下来</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/svelte-5-custom-renderer" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看</span> <time data-astro-cid-egg7nqdx>2026-12-03</time> </a><a class="rel" href="/posts/deepseek-fullstack-api" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>DeepSeek 把自家 App 拆开卖：全家桶 API 开放，开发者可以直接 1:1 复刻官方应用</span> <time data-astro-cid-egg7nqdx>2026-11-15</time> </a><a class="rel" href="/posts/gpt-6-3-astra" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>名字只加了 0.3，OpenAI 却把模型卖成了「按件计费」：GPT-6.3 Astra 的 4.4 美元</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#它想干的事比又一个-nouveau要大" class data-slug="它想干的事比又一个-nouveau要大" data-astro-cid-egg7nqdx>它想干的事，比”又一个 Nouveau”要大</a><a href="#性能v100-上的正面对照" class data-slug="性能v100-上的正面对照" data-astro-cid-egg7nqdx>性能：V100 上的正面对照</a><a href="#v100-的隐藏福利1107-mhz-与-833-tbs" class data-slug="v100-的隐藏福利1107-mhz-与-833-tbs" data-astro-cid-egg7nqdx>V100 的隐藏福利：1107 MHz 与 8.33 TB/s</a><a href="#更狠的是它把软件分层扒开了" class data-slug="更狠的是它把软件分层扒开了" data-astro-cid-egg7nqdx>更狠的是它把”软件分层”扒开了</a><a href="#冷静一下现在还不能装到生产机器上" class data-slug="冷静一下现在还不能装到生产机器上" data-astro-cid-egg7nqdx>冷静一下：现在还不能装到生产机器上</a><a href="#为什么现在才成立" class data-slug="为什么现在才成立" data-astro-cid-egg7nqdx>为什么现在才成立</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

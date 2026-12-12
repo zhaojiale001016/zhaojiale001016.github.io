@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 8 日，小米官方公布小米 18 标准版核心配置：第六代骁龙 8 至尊版（2nm）、徕卡双 2 亿像素双大底影像、超级像素屏（M11 发光体系）、7250mAh 金沙江电池（28% 超高含硅）、6.4 英寸 0.99mm 四等边直屏与碎冰紫配色，发布会定于 12 月 10 日晚 7 点。同日卢伟冰回应定价：4999 元起做不到，行业内 2nm 平台旗舰机补贴前最低售价 5699 元且配置有取舍，并称明年内存等成本还会继续上涨。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/xiaomi18-launch-countdown/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="小米 18 倒计时两天：2nm、徕卡双 2 亿、7250mAh 全部下放，卢伟冰说 4999 元确实做不到 · 豆芽的技术博客"><meta property="og:description" content="12 月 8 日，小米官方公布小米 18 标准版核心配置：第六代骁龙 8 至尊版（2nm）、徕卡双 2 亿像素双大底影像、超级像素屏（M11 发光体系）、7250mAh 金沙江电池（28% 超高含硅）、6.4 英寸 0.99mm 四等边直屏与碎冰紫配色，发布会定于 12 月 10 日晚 7 点。同日卢伟冰回应定价：4999 元起做不到，行业内 2nm 平台旗舰机补贴前最低售价 5699 元且配置有取舍，并称明年内存等成本还会继续上涨。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/xiaomi18-launch-countdown/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/xiaomi18-launch-countdown-1.webp"><meta name="twitter:card" content="summary_large_image"><title>小米 18 倒计时两天：2nm、徕卡双 2 亿、7250mAh 全部下放，卢伟冰说 4999 元确实做不到 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"小米 18 倒计时两天：2nm、徕卡双 2 亿、7250mAh 全部下放，卢伟冰说 4999 元确实做不到","description":"12 月 8 日，小米官方公布小米 18 标准版核心配置：第六代骁龙 8 至尊版（2nm）、徕卡双 2 亿像素双大底影像、超级像素屏（M11 发光体系）、7250mAh 金沙江电池（28% 超高含硅）、6.4 英寸 0.99mm 四等边直屏与碎冰紫配色，发布会定于 12 月 10 日晚 7 点。同日卢伟冰回应定价：4999 元起做不到，行业内 2nm 平台旗舰机补贴前最低售价 5699 元且配置有取舍，并称明年内存等成本还会继续上涨。","image":"https://zhaojiale001016.github.io/img/inline/xiaomi18-launch-countdown-1.webp","datePublished":"2026-12-08T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:数码资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>小米 18 倒计时两天：2nm、徕卡双 …</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./xiaomi18-launch-countdown.md</span> <h1 data-astro-cid-egg7nqdx>小米 18 倒计时两天：2nm、徕卡双 2 亿、7250mAh 全部下放，卢伟冰说 4999 元确实做不到</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a> <time data-astro-cid-egg7nqdx>2026-12-08</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/xiaomi18-launch-countdown-1.webp" alt="小米 18 倒计时两天：2nm、徕卡双 2 亿、7250mAh 全部下放，卢伟冰说 4999 元确实做不到" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 10 日晚 7 点，小米 18 系列发布会。现在是倒计时第 2 天。</p>
+<p>今天小米官方把标准版的核心配置一次性摊开，同时卢伟冰用一份问答，把大家最关心的价格问题摊在了台面上。两件事叠在一起看，这台机器的轮廓就基本清楚了。</p>
+<h2 id="配置单这是一台标准版-pro">配置单：这是一台”标准版 Pro”</h2>
+<p>小米手机官微今天给出的四行字，信息量很足：</p>
+<p><img src="/img/inline/xiaomi18-launch-countdown-2.webp" alt="小米手机官微公布的小米 18 配置要点与产品图">
+<em>图源：小米手机官方微博（经中华网转载）</em></p>
+<ul>
+<li><strong>性能</strong>：第六代骁龙 8 至尊版，2nm 旗舰制程</li>
+<li><strong>影像</strong>：徕卡双 2 亿，双大底超清影像系统（2 亿大底主摄 + 2 亿大底潜望长焦）</li>
+<li><strong>屏幕</strong>：超级像素屏，新一代 M11 发光体系，全 RGB 无损排列</li>
+<li><strong>续航</strong>：7250mAh 大电量，28% 超高含硅量的金沙江电池</li>
+</ul>
+<p>另有 6.4 英寸直屏、0.99mm 超窄四等边，以及一个”碎冰紫”配色。</p>
+<p><img src="/img/inline/xiaomi18-launch-countdown-1.webp" alt="小米 18 标准版实机，紫色机身与徕卡双 2 亿影像模组">
+<em>图源：小米手机官方配置长图</em></p>
+<p>我更愿意把这个配置单理解为一句话：<strong>小米把”Pro”这个词从高端专属，改成了标准版的形容词</strong>。</p>
+<p>2 亿像素潜望长焦下放到标准版、7250mAh 大电池下放、2nm 旗舰平台放在非 Pro 机型上——过去这几样东西是顶级机型的门票，现在被塞进一台”标准版”。前几天那场影像沟通会上媒体提出来的”标准版 Pro”叫法，卢伟冰在官方答疑里也确认了：“这不仅仅是升级到 Pro 级别的要求来做标准版，而是标准的 Pro 机型。”</p>
+<p><img src="/img/inline/xiaomi18-launch-countdown-3.webp" alt="卢伟冰官方答疑长图，包含购机建议与换机三原则">
+<em>图源：小米笔记《小米 18 官方答疑》</em></p>
+<h2 id="价格4999-为什么做不到">价格：4999 为什么做不到</h2>
+<p>这是今天信息量最大的部分。卢伟冰在<a href="https://tech.ifeng.com/c/8ygoGfMjeWt" rel="noopener noreferrer" target="_blank">凤凰网科技的报道</a>里给出的答案很直白：</p>
+<blockquote><p>目前，基本上行业内所有 2nm 平台旗舰机，补贴前的最低售价是 5699 元，并且产品配置上或多或少都有取舍。</p></blockquote>
+<p>这次小米 18 的定位是”标准版 Pro”，不仅搭载 2nm 旗舰平台、双两亿双大底影像系统、大电池、超级像素屏，在不少朋友没太注意的马达、扬声器上也用了行业顶级配置。<strong>最终的价格真的还在讨论，但有网友猜 4999 起，这个我们确实做不到。</strong></p>
+<p><img src="/img/inline/xiaomi18-launch-countdown-4.webp" alt="小米官方答疑中的定价回应：行业 2nm 旗舰最低 5699 元，4999 起做不到">
+<em>图源：小米笔记《小米 18 官方答疑》</em></p>
+<p>把这句话翻译成人话：2nm 这一代旗舰平台目前有硬成本门槛，5699 元是行业地板价，小米 18 顶着”标准版 Pro”的配置密度，还要在马达、扬声器这些细节上不缩水，价格只能在地板价附近找位置，想下探到 4999 不现实。</p>
+<p>而同一份答疑里，卢伟冰给了一个更要紧的判断——<strong>现在是不是好时机</strong>：</p>
+<blockquote><p>目前行业趋势看，明年内存等成本还会继续涨，所以觉得有需要，可以买，不必一直等。</p></blockquote>
+<p>发布会结束后立即开售，用户可以直接下手。这句话和前几天小米与 REDMI 多款机型调价 100 至 1000 元的事连起来看，指向同一个结论：<strong>这一轮手机涨价的根不在厂商定价策略，而在上游存储和内存的涨价周期</strong>。厂商能做的只是把涨幅吃掉一部分，剩下的必然传导到终端。</p>
+<p>顺带说，官方答疑里还给了换机的三条建议，我觉得比参数更有用：看平台能不能再用 3 到 5 年；看影像配置是否一步到位、用料是否足；看马达、扬声器、通信这些综合配置是否”不受影响”。第三条尤其有意思——它承认了在这个价位段，用户对”综合体验”的敏感度已经高过单项参数。</p>
+<h2 id="发布会之前先记住三个数">发布会之前，先记住三个数</h2>
+<p><strong>5699 元</strong>，这是行业 2nm 旗舰机补贴前的价格地板，小米 18 大概率贴着它定价；<strong>12 月 10 日晚 7 点</strong>，发布即开售；<strong>内存成本继续上涨</strong>，这是所有”等等党”需要重新评估的变量。</p>
+<p>如果标准版真落在 5699 元区间，双 2 亿潜望长焦 + 7250mAh + 2nm 的组合放在”标准版”这个位置上，价格竞争力其实相当能打；如果再往上涨，就得看它是不是把 Pro 版本的差异化一起砍掉了。两天后见分晓。</p>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li><a href="https://finance.sina.cn/tech/2026-12-07/detail-inkchzeq6652546.d.html" rel="noopener noreferrer" target="_blank">快科技：英特尔 Nova Lake-H 尚未发布，华硕 Zenbook 14 与 Vivobook S16 已在亚马逊意大利站开放订购</a>，售价 1699 欧元与 1399 欧元，却只配 16GB 内存和 512GB 固态。</li>
+<li><a href="http://m.toutiao.com/group/7716805760698237480/?upstream_biz=VolcEngine" rel="noopener noreferrer" target="_blank">CNMO：摩托罗拉 Razr Flex 27 通过 GCF 认证</a>，型号 XT2761-1 已现身认证数据库，传闻最快 2027 年 1 月 CES 期间亮相。</li>
+<li><a href="https://developer.mediatek.com/" rel="noopener noreferrer" target="_blank">联发科天玑开发者中心：MediaTek 发布天玑 9600 Pro</a>，主打 AI 与冷劲旗舰体验，同期上线”天玑倍帧技术 MFRC 专区”。</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://tech.ifeng.com/c/8ygoGfMjeWt" rel="noopener noreferrer" target="_blank">凤凰网科技：小米 18 定价曝光？卢伟冰：网友猜 4999 元起”确实做不到”</a></li>
+<li><a href="https://news.china.com/socialgd/10000169/20261208/50015326.html" rel="noopener noreferrer" target="_blank">中华网：小米 18 标准版实力全面 Pro 配置亮点揭晓</a></li>
+<li><a href="https://m.weibo.cn/detail/5373805314441568" rel="noopener noreferrer" target="_blank">小米手机官方微博：全新小米 18，越级而生，12 月 10 日晚 7 点</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%B0%8F%E7%B1%B318" data-astro-cid-egg7nqdx>小米18</a><a href="/tags/%E5%8D%A2%E4%BC%9F%E5%86%B0" data-astro-cid-egg7nqdx>卢伟冰</a><a href="/tags/%E9%AA%81%E9%BE%998%E8%87%B3%E5%B0%8A%E7%89%88" data-astro-cid-egg7nqdx>骁龙8至尊版</a><a href="/tags/2nm" data-astro-cid-egg7nqdx>2nm</a><a href="/tags/%E6%89%8B%E6%9C%BA%E6%B6%A8%E4%BB%B7" data-astro-cid-egg7nqdx>手机涨价</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E5%B0%8F%E7%B1%B3%2018%20%E5%80%92%E8%AE%A1%E6%97%B6%E4%B8%A4%E5%A4%A9%EF%BC%9A2nm%E3%80%81%E5%BE%95%E5%8D%A1%E5%8F%8C%202%20%E4%BA%BF%E3%80%817250mAh%20%E5%85%A8%E9%83%A8%E4%B8%8B%E6%94%BE%EF%BC%8C%E5%8D%A2%E4%BC%9F%E5%86%B0%E8%AF%B4%204999%20%E5%85%83%E7%A1%AE%E5%AE%9E%E5%81%9A%E4%B8%8D%E5%88%B0&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fxiaomi18-launch-countdown" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E5%B0%8F%E7%B1%B3%2018%20%E5%80%92%E8%AE%A1%E6%97%B6%E4%B8%A4%E5%A4%A9%EF%BC%9A2nm%E3%80%81%E5%BE%95%E5%8D%A1%E5%8F%8C%202%20%E4%BA%BF%E3%80%817250mAh%20%E5%85%A8%E9%83%A8%E4%B8%8B%E6%94%BE%EF%BC%8C%E5%8D%A2%E4%BC%9F%E5%86%B0%E8%AF%B4%204999%20%E5%85%83%E7%A1%AE%E5%AE%9E%E5%81%9A%E4%B8%8D%E5%88%B0&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fxiaomi18-launch-countdown" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/xiaomi18-launch-countdown" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/xiaomi18-launch-countdown.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/xiaomi18-launch-countdown.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/gpu-price-pullback-dec" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>RTX 5090 一个月便宜了 1400 美元，RX 9060 XT 却在涨价：这轮显卡回调，只惠及极少数人</span> </a> <a class="pn right" href="/posts/netease-infinity-final-trailer" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>网易《无限大》放出 8 分钟终极预告：2027 年 1 月 15 日上线，不抽卡、免费进，还有 1500 万人预约</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/xiaomi18-dec-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>小米 18 官宣：本月发布，影像要全面 Pro；但更该关心的是那波涨价</span> <time data-astro-cid-egg7nqdx>2026-12-04</time> </a><a class="rel" href="/posts/huawei-trillion-ascend-million" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>华为第一次摸到万亿：8914 亿那个峰值，用了六年才被跨过去</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a><a class="rel" href="/posts/gpu-price-pullback-dec" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>RTX 5090 一个月便宜了 1400 美元，RX 9060 XT 却在涨价：这轮显卡回调，只惠及极少数人</span> <time data-astro-cid-egg7nqdx>2026-12-07</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#配置单这是一台标准版-pro" class data-slug="配置单这是一台标准版-pro" data-astro-cid-egg7nqdx>配置单：这是一台”标准版 Pro”</a><a href="#价格4999-为什么做不到" class data-slug="价格4999-为什么做不到" data-astro-cid-egg7nqdx>价格：4999 为什么做不到</a><a href="#发布会之前先记住三个数" class data-slug="发布会之前先记住三个数" data-astro-cid-egg7nqdx>发布会之前，先记住三个数</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

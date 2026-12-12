@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="开发者 OatmealDome 拆解 Switch 2 固件，发现任天堂自研的 NDSR 超分技术：SMAA 加神经网络两步走，Tensor Core 加速，纯空间域、不用运动矢量，已有 10 款第一方游戏在用，还能和 DLSS 串起来跑。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/switch2-ndsr-upscaler/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了 · 豆芽的技术博客"><meta property="og:description" content="开发者 OatmealDome 拆解 Switch 2 固件，发现任天堂自研的 NDSR 超分技术：SMAA 加神经网络两步走，Tensor Core 加速，纯空间域、不用运动矢量，已有 10 款第一方游戏在用，还能和 DLSS 串起来跑。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/switch2-ndsr-upscaler/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/switch2-ndsr-upscaler-2.webp"><meta name="twitter:card" content="summary_large_image"><title>任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了","description":"开发者 OatmealDome 拆解 Switch 2 固件，发现任天堂自研的 NDSR 超分技术：SMAA 加神经网络两步走，Tensor Core 加速，纯空间域、不用运动矢量，已有 10 款第一方游戏在用，还能和 DLSS 串起来跑。","image":"https://zhaojiale001016.github.io/img/inline/switch2-ndsr-upscaler-2.webp","datePublished":"2026-12-10T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>任天堂自己撸了一套超分：Switch 2…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./switch2-ndsr-upscaler.md</span> <h1 data-astro-cid-egg7nqdx>任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-10</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/switch2-ndsr-upscaler-2.webp" alt="任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>Switch 2 上市一年多，大家默认它画质靠的是英伟达 DLSS。这周有人把固件翻了一遍，发现任天堂自己还藏了一手——一套自研的超分，代号 NDSR。</p>
+<p>发现者是开发者兼数据挖掘者 OatmealDome，他在自己的博客里把完整分析写了出来。我读完的第一反应是：这很任天堂。别人去追最强的方案，他们去做最省的那个。</p>
+<p><img src="/img/inline/switch2-ndsr-upscaler-2.webp" alt="NDSR 与原生渲染的画面对比：同一场景，前者边缘更干净但细节略软">
+<em>图源：OatmealDome 博客《NDSR: Nintendo’s In-House Upscaling Technology for Switch 2》</em></p>
+<h2 id="就两步简单到有点土">就两步，简单到有点土</h2>
+<p>按 OatmealDome 的描述，NDSR 全称 Nintendo Spatial Resolution 之类的意思，工作流程只有两步：</p>
+<ol>
+<li>先跑一遍 SMAA 抗锯齿；</li>
+<li>再用一个小神经网络按指定倍率放大画面，神经网络跑在 Switch 2 GPU 的 Tensor Core 上。</li>
+</ol>
+<p>关键在「spatial」这个词。它只处理单帧图像，不用运动矢量，不看前一帧，也不做时间域累积。也就是说，它和现代 DLSS、FSR 的思路不是一个路子，反而更接近 FSR 1、Auto SR 这类纯空间放大。</p>
+<p><img src="/img/inline/switch2-ndsr-upscaler-3.webp" alt="原生渲染的同一帧，作为对比基准">
+<em>图源：OatmealDome 博客《NDSR: Nintendo’s In-House Upscaling Technology for Switch 2》</em></p>
+<p>这听起来像是技术倒退，但放在 Switch 2 上完全合理。空间域超分开销小、延迟低、结果可预测，不需要为每个游戏准备运动矢量，也不会在快速移动时出现拖影和鬼影。代价是画质上限不高——OatmealDome 自己说，NDSR 的成像质量更接近 FSR 1，不是 DLSS 的对手。</p>
+<h2 id="十款第一方游戏已经在用">十款第一方游戏已经在用</h2>
+<p>据<a href="https://ai.zol.com.cn/1282/12820919.html" rel="noopener noreferrer" target="_blank">中关村在线的整理</a>，目前确认至少十款第一方游戏集成了 NDSR，包括《马力欧赛车 世界》《塞尔达传说：时之笛》《大金刚 Bananza》《Splatoon Raiders》《Nintendo Switch Sports Resort》《异度神剑 X》《星际火狐》《卡比 Air Riders》，以及《旷野之息》《王国之泪》的 Switch 2 版。</p>
+<p>具体用法挺有意思，每款游戏用它的方式都不一样：</p>
+<ul>
+<li>《马力欧赛车 世界》只在底座模式的拍照模式里用，把 1440p 拉到 4K，游戏过程中不用；</li>
+<li>《星际火狐》在底座模式下把动态 864p~1080p 的画面放大 2 倍，再用双线性插值补到 4K；</li>
+<li>《旷野之息》《王国之泪》则是拿它来放大预渲染的过场视频；</li>
+<li>《时之笛》用的是一个叫「VR Light」的变体，游戏只告诉它要什么输出分辨率，NDSR 自己算实际倍率，然后挑一个刚好够用的最小网络来跑。</li>
+</ul>
+<p>最后这条最能说明任天堂的思路：他们不是在堆算力，而是在抠每一个环节的性能预算。能省一个网络层就省一个。</p>
+<h2 id="dlss-和-ndsr-不是替代关系">DLSS 和 NDSR 不是替代关系</h2>
+<p>Digital Foundry 在《异度神剑 3》Switch 2 版的评测里补了一块拼图：这些游戏很可能是先用 DLSS 做时间域重建，再用 NDSR 做最后的空间放大。</p>
+<p>为什么要串两层？因为 DLSS 的开销随输出像素线性增长，直接干到 4K 很贵。先让 DLSS 把画面弄到 1080p 左右，时间稳定性有了，剩下的交给一个便宜的神经网络放大——这样 GPU 资源能留给 60fps 的目标。</p>
+<div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.s6kbu.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame"><figcaption class="header"></figcaption><pre data-language="mermaid"><code><div class="ec-line"><div class="code"><span style="--0:#BF3441">flowchart</span><span style="--0:#24292E"> </span><span style="--0:#6F42C1">LR</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#AE4B07">A</span><span style="--0:#BF3441">[</span><span style="--0:#032F62">原生渲染&#x3C;br/>约 600</span><span style="--0:#24292E">-</span><span style="--0:#032F62">900p</span><span style="--0:#BF3441">]</span><span style="--0:#24292E"> </span><span style="--0:#BF3441">--></span><span style="--0:#24292E"> </span><span style="--0:#AE4B07">B</span><span style="--0:#BF3441">[</span><span style="--0:#032F62">DLSS&#x3C;br/>时间域重建到 1080p</span><span style="--0:#BF3441">]</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#AE4B07">B </span><span style="--0:#BF3441">--></span><span style="--0:#24292E"> </span><span style="--0:#AE4B07">C</span><span style="--0:#BF3441">[</span><span style="--0:#032F62">NDSR&#x3C;br/>空间域放大到 4K</span><span style="--0:#BF3441">]</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#AE4B07">C </span><span style="--0:#BF3441">--></span><span style="--0:#24292E"> </span><span style="--0:#AE4B07">D</span><span style="--0:#BF3441">[</span><span style="--0:#032F62">4K 输出 / 60fps 目标</span><span style="--0:#BF3441">]</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="flowchart LR    A[原生渲染<br/>约 600-900p] --> B[DLSS<br/>时间域重建到 1080p]    B --> C[NDSR<br/>空间域放大到 4K]    C --> D[4K 输出 / 60fps 目标]"><div></div></button></div></figure></div>
+<p>这个混合方案不优雅，但很实用。我一直觉得主机和 PC 的差别就在这儿：PC 玩家追求跑分和参数，主机厂商只关心「在固定硬件上稳稳跑满帧」。NDSR 就是这种思维的产物。</p>
+<h2 id="一点背景">一点背景</h2>
+<p>OatmealDome 还提到，NDSR 的原理和任天堂 2020 年 3 月申请的一项机器学习图像转换专利高度吻合，技术很可能出自任天堂欧洲研发部门。也就是说，这套东西在 Switch 2 立项前后就已经在做了，不是临时补的窟窿。</p>
+<p>顺带一提，本周 Switch 和 Switch 2 都推送了 23.6.0 系统更新，官方说明只有一句「改善用户体验」。今年 Switch 2 一共推了八次固件，最大的一次是 9 月的 23.0.0，给底座模式加了 VRR。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>NDSR 不是那种能拿来吹的技术。它画质不如 DLSS，也没什么创新点，甚至可以说是在重复 FSR 1 做过的事。</p>
+<p>但它解决了一个真问题：在 Switch 2 这块功耗和散热都卡死的硬件上，怎么用最低的成本把画面推到 4K 输出。答案不是更强的模型，而是更小的模型、更短的链路、更聪明的预算分配。</p>
+<p>对玩家的实际影响？别指望第三方 3A 游戏因此突然变清晰。第三方厂商更可能继续直接用 DLSS 和 FSR。NDSR 真正的价值，是让任天堂第一方那些原本只能跑 1080p 的游戏，在底座模式下有个体面的 4K 输出，同时不牺牲帧率。</p>
+<p>这大概就是任天堂的哲学：不追最好，只追刚刚好。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2" rel="noopener noreferrer" target="_blank">Report Sheds Light On Nintendo’s ‘NDSR’ Upscaler For Switch 2 — Nintendo Life</a></li>
+<li><a href="https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/" rel="noopener noreferrer" target="_blank">NDSR: Nintendo’s In-House Upscaling Technology for Switch 2 — OatmealDome</a></li>
+<li><a href="https://ai.zol.com.cn/1282/12820919.html" rel="noopener noreferrer" target="_blank">任天堂自研NDSR AI超分技术现身Switch 2，支持多档缩放与DLSS协同 — 中关村在线</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>《Riders Republic》第 21 赛季登陆 Switch 2，底座目标 30fps，赛季内追加 40fps 性能模式，同时带来离线单人「Nomad 模式」。</li>
+<li>Switch 与 Switch 2 推送 23.6.0 固件，官方说明仅为「改善用户体验」，被外界视为 2026 年最后一次系统更新。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E4%BB%BB%E5%A4%A9%E5%A0%82" data-astro-cid-egg7nqdx>任天堂</a><a href="/tags/Switch%202" data-astro-cid-egg7nqdx>Switch 2</a><a href="/tags/%E8%B6%85%E5%88%86%E8%BE%A8%E7%8E%87" data-astro-cid-egg7nqdx>超分辨率</a><a href="/tags/DLSS" data-astro-cid-egg7nqdx>DLSS</a><a href="/tags/%E4%B8%BB%E6%9C%BA%E7%A1%AC%E4%BB%B6" data-astro-cid-egg7nqdx>主机硬件</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E4%BB%BB%E5%A4%A9%E5%A0%82%E8%87%AA%E5%B7%B1%E6%92%B8%E4%BA%86%E4%B8%80%E5%A5%97%E8%B6%85%E5%88%86%EF%BC%9ASwitch%202%20%E7%9A%84%20NDSR%20%E8%A2%AB%E6%8B%86%E5%8C%85%E6%89%92%E5%87%BA%E6%9D%A5%E4%BA%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-ndsr-upscaler" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E4%BB%BB%E5%A4%A9%E5%A0%82%E8%87%AA%E5%B7%B1%E6%92%B8%E4%BA%86%E4%B8%80%E5%A5%97%E8%B6%85%E5%88%86%EF%BC%9ASwitch%202%20%E7%9A%84%20NDSR%20%E8%A2%AB%E6%8B%86%E5%8C%85%E6%89%92%E5%87%BA%E6%9D%A5%E4%BA%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-ndsr-upscaler" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/switch2-ndsr-upscaler" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/switch2-ndsr-upscaler.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/switch2-ndsr-upscaler.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/meta-muse-ember-1-1" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>Meta 的「牛马模型」：Muse Ember 1.1 把一个任务打到 8 美分</span> </a> <a class="pn right" href="/posts/geely-galaxy-m8-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>16.98 万起的银河 M8：吉利把六项配置全塞进了入门版</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a><a class="rel" href="/posts/mh-wilds-switch2-review" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《怪物猎人：荒野》登陆 Switch 2：M 站 83 分全平台最低，但体感瞄准值回票价</span> <time data-astro-cid-egg7nqdx>2026-12-06</time> </a><a class="rel" href="/posts/mh-wilds-switch2-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>怪物猎人荒野上 Switch 2：12 月 4 日开卖，早鸟 25%，跨平台狩猎</span> <time data-astro-cid-egg7nqdx>2026-11-16</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#就两步简单到有点土" class data-slug="就两步简单到有点土" data-astro-cid-egg7nqdx>就两步，简单到有点土</a><a href="#十款第一方游戏已经在用" class data-slug="十款第一方游戏已经在用" data-astro-cid-egg7nqdx>十款第一方游戏已经在用</a><a href="#dlss-和-ndsr-不是替代关系" class data-slug="dlss-和-ndsr-不是替代关系" data-astro-cid-egg7nqdx>DLSS 和 NDSR 不是替代关系</a><a href="#一点背景" class data-slug="一点背景" data-astro-cid-egg7nqdx>一点背景</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

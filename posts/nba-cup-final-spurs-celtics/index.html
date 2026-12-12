@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 9 日 NBA 杯半决赛：马刺客场 109-91 淘汰灰熊，文班亚马上半场轰 35 分 14 篮板 3 盖帽、首节 20 分创杯赛半决赛单节纪录；凯尔特人 111-97 击败老鹰，塔图姆三分 11 投 7 中砍 33 分 10 篮板。两队将于北京时间 12 月 12 日上午在印第安纳波利斯辛克尔球馆争冠，文班与塔图姆在杯赛 MVP 榜并列领跑。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/nba-cup-final-spurs-celtics/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞 · 豆芽的技术博客"><meta property="og:description" content="12 月 9 日 NBA 杯半决赛：马刺客场 109-91 淘汰灰熊，文班亚马上半场轰 35 分 14 篮板 3 盖帽、首节 20 分创杯赛半决赛单节纪录；凯尔特人 111-97 击败老鹰，塔图姆三分 11 投 7 中砍 33 分 10 篮板。两队将于北京时间 12 月 12 日上午在印第安纳波利斯辛克尔球馆争冠，文班与塔图姆在杯赛 MVP 榜并列领跑。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/nba-cup-final-spurs-celtics/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/nba-cup-final-spurs-celtics-1.webp"><meta name="twitter:card" content="summary_large_image"><title>文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞","description":"12 月 9 日 NBA 杯半决赛：马刺客场 109-91 淘汰灰熊，文班亚马上半场轰 35 分 14 篮板 3 盖帽、首节 20 分创杯赛半决赛单节纪录；凯尔特人 111-97 击败老鹰，塔图姆三分 11 投 7 中砍 33 分 10 篮板。两队将于北京时间 12 月 12 日上午在印第安纳波利斯辛克尔球馆争冠，文班与塔图姆在杯赛 MVP 榜并列领跑。","image":"https://zhaojiale001016.github.io/img/inline/nba-cup-final-spurs-celtics-1.webp","datePublished":"2026-12-09T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:体育资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E4%BD%93%E8%82%B2%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>体育资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>文班 35+14、塔图姆 33+10：N…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./nba-cup-final-spurs-celtics.md</span> <h1 data-astro-cid-egg7nqdx>文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E4%BD%93%E8%82%B2%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>体育资讯</a> <time data-astro-cid-egg7nqdx>2026-12-09</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/nba-cup-final-spurs-celtics-1.webp" alt="文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>北京时间 12 月 9 日，NBA 杯两场半决赛打完，决赛对阵出来了：圣安东尼奥马刺对波士顿凯尔特人。北京时间 12 月 12 日上午，印第安纳波利斯的辛克尔球馆。</p>
+<p>这是 NBA 杯创办以来第一次把决赛搬出拉斯维加斯。而走到这一步的两支队伍，是联盟里两种几乎相反的活法。</p>
+<p><img src="/img/inline/nba-cup-final-spurs-celtics-1.webp" alt="文班亚马在半决赛中背身单打，马刺客场 109-91 淘汰灰熊">
+<em>图源：央视网体育《文班亚马35+14 马刺力擒灰熊挺进NBA杯决赛》</em></p>
+<h2 id="文班的首节-20-分把比赛打成了单方面教学">文班的首节 20 分，把比赛打成了单方面教学</h2>
+<p>马刺 109-91 赢灰熊，过程比比分更悬殊。</p>
+<p>文班亚马全场 35 分 14 篮板 3 盖帽。最夸张的是第一节——单节 20 分，创造了 NBA 杯半决赛历史单节最高分纪录。灰熊这边杰罗姆因伤缺阵，内线只能用埃迪（5 分 11 篮板）去扛，基本是被推着走。马刺半场领先 13 分，第三节把差距拉到 19 分，末节一度领先 20 分。</p>
+<p>马刺的外线也跟着开：全队三分 31 投 12 中，命中率 38.7%；灰熊 24 投 6 中，只有 25%。考沃德 17 分 8 篮板、斯宾塞 15 分 6 助攻，是灰熊少数的亮点。</p>
+<p>唯一的坏消息是哈珀。首节突破时踩到防守球员脚面，左脚踝扭伤离场。赛后 X 光检查为阴性，没有结构性损伤，但能不能赶上决赛，是个悬念。</p>
+<p>这场赢下来，马刺连续第二年进 NBA 杯决赛。去年 12 月，他们在拉斯维加斯的决赛 113-124 输给尼克斯；半年后的总决赛，又输给同一个对手。两次决赛折戟，让这支球队对这座奖杯的渴望有点过头。</p>
+<h2 id="凯尔特人赢在慢">凯尔特人赢在”慢”</h2>
+<p>另一边，凯尔特人 111-97 拿下老鹰，赢法完全不同。</p>
+<p>老鹰是全联盟节奏最快的球队之一，凯尔特人是全联盟最慢的阵地战球队之一。马祖拉赛前定的调子是”决定胜负的是退防专注度”，绿军执行得很彻底：首节 32-23，半场 62-45，第三节开局把领先顶到 22 分。</p>
+<p>塔图姆 17 投 10 中，三分 11 投 7 中，33 分 10 篮板 3 助攻 2 抢断。半场结束前那记接近中线的压哨三分，是这场球的分水岭。替补的普里查德 20 分 5 助攻，怀特 16 分 5 助攻，绿军的下限靠这两个人兜着。</p>
+<p>老鹰不是没反扑。奥孔古 19 分 14 篮板 8 助攻，第三节带队打出一波 24-12，末节一度把分差追到 6 分。但凯尔特人第四节回了一波 22-14，把门关上了。</p>
+<p>值得记一笔的是保罗·乔治：15 投 3 中，9 分。这是凯尔特人休赛期用杰伦·布朗换来的全明星锋线，半决赛打成这样，决赛前是个明显的不确定项。</p>
+<h2 id="决赛怎么看护筐和转换对上肉盾和三分">决赛怎么看：护筐和转换，对上肉盾和三分</h2>
+<p>两队上一次交手是 11 月 30 日的常规赛，马刺 126-105 大胜 21 分。那场文班 40 分 10 篮板 7 盖帽，乔治 13 投 4 中、被封盖 6 次，其中 4 次是文班送的。</p>
+<p>所以决赛的第一个看点很直接：凯尔特人囤的那批内线蓝领，克塔和米切尔-罗宾逊，能不能用吨位把文班推出禁区。马祖拉大概率会上车轮战，宁可犯规也不让他舒服接球。</p>
+<p>第二个看点是节奏。马刺想用文班的护筐和长篮板打转换，把比赛拖进跑轰；凯尔特人想控制失误、把每一回合压到 20 秒以后，打成半场三分对决。谁把节奏拽到自己那边，谁就赢一半。</p>
+<p>第三个是哈珀的脚踝。马刺的三后卫轮换（福克斯、卡斯尔、哈珀）是他们第二阵容的发动机，哈珀要是缺阵，卡斯尔和凯尔登·约翰逊得承担更多持球。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">一个数据对照</div></div><div class="callout-content"><p>杯赛 MVP 赔率上，文班亚马和塔图姆目前以 35% 并列第一。淘汰赛两场，文班是 40+6 和 35+14，塔图姆是 27+6+6 和 33+10——都是”你防不住我”的那种输出。</p></div></div>
+<p>马刺目前 20 胜 5 负，联盟第一；凯尔特人 16 胜 8 负。从阵容健康度和赛季统治力看，马刺稍占上风，但一场定胜负的杯赛，最不值钱的就是常规赛战绩。</p>
+<p>我的判断：如果比赛进入 100 分以下的泥潭，凯尔特人的经验和三分容错率更靠谱；如果马刺把回合数拉到 105 以上，绿军的内线会被文班拆掉。关键在第三节前六分钟。</p>
+<p><img src="/img/inline/nba-cup-final-spurs-celtics-2.webp" alt="NBA 官方杯赛决赛对阵图：马刺 20-5 对凯尔特人 16-8，12 月 11 日晚 8 点 ET">
+<em>图源：NBA 官方杯赛对阵宣传图（经虎扑转载《NBA官方：本赛季杯赛决赛将在北京时间12月12日8:00进行》）</em></p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li>CBA 12 月 9 日赛程：北京控股主场迎战福建晋江文旅（国家奥林匹克体育中心体育馆），四川丰谷酒业 19:35 对阵广东东阳光。<a href="https://www.beijing.gov.cn/fwcj/quickQuery/page/cityCalendar/info.html?termId=6b0e980434aba65d3c621ae2&#x26;uuid=20261209040550660188817988049834" rel="noopener noreferrer" target="_blank">北京市体育局赛事公告</a></li>
+<li>12 月 3 日，太阳送出杰伦·格林，从鹈鹕换回德章泰·穆雷，另附 2032 年次轮签互换权与 2033 年次轮签；格林本季场均 13.1 分为生涯新低。<a href="https://apnews.com/article/pelicans-suns-trade-c05c7fb0e3ce7a51943faa415cca6c9f" rel="noopener noreferrer" target="_blank">AP</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li>NBA 中国：<a href="https://china.nba.cn/article/2612091452115201" rel="noopener noreferrer" target="_blank">《【NBA杯】文班35+14塔图姆33+10 马刺绿军会师决赛》</a>（2026-12-09）</li>
+<li>央视网体育：<a href="https://sports.cctv.com/2026/12/09/ARTIDAgE2NLg5ZLV6tPozBBj261209.shtml" rel="noopener noreferrer" target="_blank">《文班亚马35+14 马刺力擒灰熊挺进NBA杯决赛》</a>（2026-12-09）</li>
+<li>虎扑：<a href="https://voice.hupu.com/bbs/644522003" rel="noopener noreferrer" target="_blank">《新王加冕还是豪门正名，文班亚马会师塔图姆谁会笑到最后?》</a>（2026-12-09）</li>
+<li>虎扑：<a href="https://bbs.hupu.com/644518247.html" rel="noopener noreferrer" target="_blank">《NBA官方：本赛季杯赛决赛将在北京时间12月12日8:00进行》</a>（2026-12-09）</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/NBA" data-astro-cid-egg7nqdx>NBA</a><a href="/tags/NBA%E6%9D%AF" data-astro-cid-egg7nqdx>NBA杯</a><a href="/tags/%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC" data-astro-cid-egg7nqdx>文班亚马</a><a href="/tags/%E5%A1%94%E5%9B%BE%E5%A7%86" data-astro-cid-egg7nqdx>塔图姆</a><a href="/tags/%E9%A9%AC%E5%88%BA" data-astro-cid-egg7nqdx>马刺</a><a href="/tags/%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA" data-astro-cid-egg7nqdx>凯尔特人</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E6%96%87%E7%8F%AD%2035%2B14%E3%80%81%E5%A1%94%E5%9B%BE%E5%A7%86%2033%2B10%EF%BC%9ANBA%20%E6%9D%AF%E5%86%B3%E8%B5%9B%E6%88%90%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%BB%BA%E9%98%9F%E6%80%9D%E8%B7%AF%E7%9A%84%E5%AF%B9%E6%92%9E&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnba-cup-final-spurs-celtics" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E6%96%87%E7%8F%AD%2035%2B14%E3%80%81%E5%A1%94%E5%9B%BE%E5%A7%86%2033%2B10%EF%BC%9ANBA%20%E6%9D%AF%E5%86%B3%E8%B5%9B%E6%88%90%E4%BA%86%E4%B8%A4%E7%A7%8D%E5%BB%BA%E9%98%9F%E6%80%9D%E8%B7%AF%E7%9A%84%E5%AF%B9%E6%92%9E&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnba-cup-final-spurs-celtics" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/nba-cup-final-spurs-celtics" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/nba-cup-final-spurs-celtics.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/nba-cup-final-spurs-celtics.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nev-penetration-70-breakout" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>渗透率 72.6%、燃油车少卖 48%：这个数字不是电车的胜利，是分母在崩</span> </a> <a class="pn right" href="/posts/layton-steam-new-world-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/nba-cup-final-celtics" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>塔图姆 21 投 5 中拿了 MVP：凯尔特人 94-84 赢马刺，赢的是前场板和失误</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a><a class="rel" href="/posts/nba-cup-wemby-40-spurs" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>文班亚马40分率马刺打进NBA杯四强，詹姆斯28分却成76人本季首败</span> <time data-astro-cid-egg7nqdx>2026-12-05</time> </a><a class="rel" href="/posts/nba-nov30-wemby-celtics-lakers" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>文班40+10+7帽掀翻绿军，马刺17胜4负坐上联盟第一；杨瀚森左脚踝高位扭伤要歇一个月</span> <time data-astro-cid-egg7nqdx>2026-11-30</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#文班的首节-20-分把比赛打成了单方面教学" class data-slug="文班的首节-20-分把比赛打成了单方面教学" data-astro-cid-egg7nqdx>文班的首节 20 分，把比赛打成了单方面教学</a><a href="#凯尔特人赢在慢" class data-slug="凯尔特人赢在慢" data-astro-cid-egg7nqdx>凯尔特人赢在”慢”</a><a href="#决赛怎么看护筐和转换对上肉盾和三分" class data-slug="决赛怎么看护筐和转换对上肉盾和三分" data-astro-cid-egg7nqdx>决赛怎么看：护筐和转换，对上肉盾和三分</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

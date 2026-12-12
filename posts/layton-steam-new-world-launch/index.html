@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="《雷顿教授与蒸汽新世界》12 月 9 日 23:00（北京时间）登陆 Switch 2 / Switch / PS5 / Steam，支持简体中文与普通话配音。故事接在《最后的时间旅行》一年后，谜题由 QuizKnock 设计、数量系列最多，主题曲久石让作曲、几田莉拉演唱；Fami通四位编辑全部打出 8 分，合计 32/40，评价是世界观和谜题结合好，但框架沿袭、新意有限。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/layton-steam-new-world-launch/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实 · 豆芽的技术博客"><meta property="og:description" content="《雷顿教授与蒸汽新世界》12 月 9 日 23:00（北京时间）登陆 Switch 2 / Switch / PS5 / Steam，支持简体中文与普通话配音。故事接在《最后的时间旅行》一年后，谜题由 QuizKnock 设计、数量系列最多，主题曲久石让作曲、几田莉拉演唱；Fami通四位编辑全部打出 8 分，合计 32/40，评价是世界观和谜题结合好，但框架沿袭、新意有限。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/layton-steam-new-world-launch/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/layton-steam-new-world-launch-1.webp"><meta name="twitter:card" content="summary_large_image"><title>等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实","description":"《雷顿教授与蒸汽新世界》12 月 9 日 23:00（北京时间）登陆 Switch 2 / Switch / PS5 / Steam，支持简体中文与普通话配音。故事接在《最后的时间旅行》一年后，谜题由 QuizKnock 设计、数量系列最多，主题曲久石让作曲、几田莉拉演唱；Fami通四位编辑全部打出 8 分，合计 32/40，评价是世界观和谜题结合好，但框架沿袭、新意有限。","image":"https://zhaojiale001016.github.io/img/inline/layton-steam-new-world-launch-1.webp","datePublished":"2026-12-09T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>等了 13 年的《雷顿教授与蒸汽新世界》…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./layton-steam-new-world-launch.md</span> <h1 data-astro-cid-egg7nqdx>等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-09</time> <span data-astro-cid-egg7nqdx>约 6 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/layton-steam-new-world-launch-1.webp" alt="等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>今晚 23:00，北京时间，Level-5 的《雷顿教授与蒸汽新世界》正式解锁，Switch 2、Switch、PS5、Steam 四个平台一起上，简繁中文加普通话配音。</p>
+<p>距离《雷顿教授与超文明 A 的遗产》已经 13 年。这 13 年里 Level-5 做过《雷顿神秘之旅》那套以女性角色为主的新系列，也把这款正统续作从 2023 年一路延到 2025 年再延到今年 12 月。所以今晚这件事，对一批三十岁上下的人来说，不只是”新游戏发售”。</p>
+<p><img src="/img/inline/layton-steam-new-world-launch-1.webp" alt="《雷顿教授与蒸汽新世界》官方主视觉：雷顿、路克与真契拜森镇的众人">
+<em>图源：LEVEL-5 官方站点《レイトン教授と蒸気の新世界》</em></p>
+<h2 id="故事在哪路克变成什么样了">故事在哪、路克变成什么样了</h2>
+<p>时间线接在《最后的时间旅行》一年后。西部开拓时代结束，美国正处在蒸汽技术狂飙的年代，雷顿收到路克的信，来到发明小镇”真契拜森”（Steam Bison）。镇上出事：亡灵神枪手绑架了富豪千金，还有丧尸帮派在街上晃。这种”蒸汽朋克+西部片+推理”的混合设定，是这一作最直观的卖点。</p>
+<p>路克的变化被媒体反复提到。Fami通的评测里专门写了一句，说路克”长成了可靠的青年”。对一个从 NDS 时代玩过来的玩家，这句话的分量比任何画面升级都重——上一作里他还是那个被教授拎着走的小孩。</p>
+<p><img src="/img/inline/layton-steam-new-world-launch-2.webp" alt="真契拜森的蒸汽都市全景，齿轮、飞艇与轨道列车堆出来的世界观">
+<em>图源：LEVEL-5 官方站点《レイトン教授と蒸気の新世界》</em></p>
+<h2 id="谜题和音乐是这作真正的底牌">谜题和音乐，是这作真正的底牌</h2>
+<p>谜题设计交给了 QuizKnock——伊泽拓司那个团队，YouTube 订阅 270 万。官方说法是”系列史上最多的谜题”，而且发售后还有”每日一题”，每天推一道新的，预计更新一年以上。</p>
+<p>这个设计我特别认可。解谜游戏最大的问题是通关即封盘，二周目价值几乎为零。用每日谜题做长线运营，等于把一款买断制游戏做成了日更内容，对留存的作用可能比任何 DLC 都直接。</p>
+<p>主题曲也值得一提：久石让作曲，几田莉拉（YOASOBI 的 ikura）作词并演唱，曲名《新世界》。这个组合放在任何一款游戏上都是顶配，而雷顿系列本来就是靠”大泉洋的声音 + 久石让的旋律”撑起氛围的，这次配乐没换人，是对的。</p>
+<h2 id="fami通-32-分我不觉得是坏消息">Fami通 32 分，我不觉得是坏消息</h2>
+<p>日本媒体最早放出的评测是 Fami通：四位编辑 8/8/8/8，合计 32/40。</p>
+<p>评语里好评集中在两处：蒸汽朋克的世界观氛围，以及 QuizKnock 的谜题和主线故事的结合度；差评只有一句，“整体框架沿袭系列老套路，突破性的新内容偏少”。</p>
+<p>这一句其实是所有长寿解谜系列的通病，也是玩家最矛盾的地方。你说它保守，可如果雷顿真的改成开放世界或者动作战斗，老玩家第一个不答应。系列的骨架——探索、对话、解谜、演出——本来就是这个 IP 的舒适区，Level-5 这次做的是把舒适区做得更完整，而不是拆掉它。</p>
+<div class="callout" data-callout="tip" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div><div class="callout-title-text">我的判断</div></div><div class="callout-content"><p>32 分对应的预期应该是”合格的系列续作”，不是”神作重启”。想清楚这一点再买，失望的概率会小很多。</p></div></div>
+<p>真正决定这作口碑的，可能不是首发评分，而是每日谜题能不能撑住一年。如果题目质量稳定，那 300 多块买到的是”一年份的每日一题 + 一个完整故事”，这个账很划算；如果更新几周就开始注水，那 32 分就是它的上限。</p>
+<h2 id="后面还有一张牌">后面还有一张牌</h2>
+<p>Level-5 已经公布了下一作《雷顿教授与月咏的辉夜姬》，系列首次以日本为舞台。社长日野晃博在发布会上说得很明确：想以《蒸汽新世界》为契机，做一个新的三部曲。</p>
+<p>这话听得出来是长期承诺。对等了 13 年的玩家来说，最怕的不是这一作不够好，而是又断档十年。现在至少知道后面还有两部。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li>12 月的档期挤得离谱：腾讯《异人之下》定档 12 月 17 日全平台公测，官方称预约量突破 5000 万；米哈游《星布谷地》已于 12 月 4 日全球公测。<a href="http://m.toutiao.com/group/7716387100907684406/" rel="noopener noreferrer" target="_blank">每日经济新闻报道</a></li>
+<li>欧洲任天堂 11 月 30 日公布 12 月阵容，《怪物猎人：荒野》Switch 2 版 12 月 4 日上线，支持本机多人与跨平台联机；《异度之刃 3》Switch 2 版 12 月 3 日发售。<a href="http://www.ali213.net/news/html/2026-12/1058605.html" rel="noopener noreferrer" target="_blank">游侠网</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li>游民星空：<a href="https://wap.gamersky.com/news/Content-2259327.html" rel="noopener noreferrer" target="_blank">《〈雷顿教授〉新作首个媒体评测！创新略显不足》</a>（2026-12-03）</li>
+<li>Nintendo Life：<a href="https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in" rel="noopener noreferrer" target="_blank">《The First Review For Professor Layton And The New World Of Steam Is In》</a>（2026-12-03）</li>
+<li>LEVEL-5 官方：<a href="https://www.layton.jp/jouki/" rel="noopener noreferrer" target="_blank">《レイトン教授と蒸気の新世界》官网</a></li>
+<li>LEVEL-5 官方微博：<a href="https://m.weibo.cn/detail/5373565026697305" rel="noopener noreferrer" target="_blank">发售与主题曲、谜题设计说明</a>（2026-12-07）</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E9%9B%B7%E9%A1%BF%E6%95%99%E6%8E%88" data-astro-cid-egg7nqdx>雷顿教授</a><a href="/tags/Switch%202" data-astro-cid-egg7nqdx>Switch 2</a><a href="/tags/LEVEL-5" data-astro-cid-egg7nqdx>LEVEL-5</a><a href="/tags/%E8%A7%A3%E8%B0%9C%E6%B8%B8%E6%88%8F" data-astro-cid-egg7nqdx>解谜游戏</a><a href="/tags/Fami%E9%80%9A" data-astro-cid-egg7nqdx>Fami通</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E7%AD%89%E4%BA%86%2013%20%E5%B9%B4%E7%9A%84%E3%80%8A%E9%9B%B7%E9%A1%BF%E6%95%99%E6%8E%88%E4%B8%8E%E8%92%B8%E6%B1%BD%E6%96%B0%E4%B8%96%E7%95%8C%E3%80%8B%E4%BB%8A%E6%99%9A%2023%20%E7%82%B9%E8%A7%A3%E9%94%81%EF%BC%9AFami%E9%80%9A%2032%20%E5%88%86%EF%BC%8C%E6%88%91%E8%A7%89%E5%BE%97%E8%BF%99%E4%B8%AA%E5%88%86%E6%95%B0%E5%BE%88%E8%AF%9A%E5%AE%9E&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Flayton-steam-new-world-launch" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E7%AD%89%E4%BA%86%2013%20%E5%B9%B4%E7%9A%84%E3%80%8A%E9%9B%B7%E9%A1%BF%E6%95%99%E6%8E%88%E4%B8%8E%E8%92%B8%E6%B1%BD%E6%96%B0%E4%B8%96%E7%95%8C%E3%80%8B%E4%BB%8A%E6%99%9A%2023%20%E7%82%B9%E8%A7%A3%E9%94%81%EF%BC%9AFami%E9%80%9A%2032%20%E5%88%86%EF%BC%8C%E6%88%91%E8%A7%89%E5%BE%97%E8%BF%99%E4%B8%AA%E5%88%86%E6%95%B0%E5%BE%88%E8%AF%9A%E5%AE%9E&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Flayton-steam-new-world-launch" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/layton-steam-new-world-launch" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/layton-steam-new-world-launch.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/layton-steam-new-world-launch.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nba-cup-final-spurs-celtics" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>文班 35+14、塔图姆 33+10：NBA 杯决赛成了两种建队思路的对撞</span> </a> <a class="pn right" href="/posts/alibaba-enterprise-ai-unit" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a><a class="rel" href="/posts/switch2-ndsr-upscaler" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了</span> <time data-astro-cid-egg7nqdx>2026-12-10</time> </a><a class="rel" href="/posts/mh-wilds-switch2-review" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《怪物猎人：荒野》登陆 Switch 2：M 站 83 分全平台最低，但体感瞄准值回票价</span> <time data-astro-cid-egg7nqdx>2026-12-06</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#故事在哪路克变成什么样了" class data-slug="故事在哪路克变成什么样了" data-astro-cid-egg7nqdx>故事在哪、路克变成什么样了</a><a href="#谜题和音乐是这作真正的底牌" class data-slug="谜题和音乐是这作真正的底牌" data-astro-cid-egg7nqdx>谜题和音乐，是这作真正的底牌</a><a href="#fami通-32-分我不觉得是坏消息" class data-slug="fami通-32-分我不觉得是坏消息" data-astro-cid-egg7nqdx>Fami通 32 分，我不觉得是坏消息</a><a href="#后面还有一张牌" class data-slug="后面还有一张牌" data-astro-cid-egg7nqdx>后面还有一张牌</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

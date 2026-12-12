@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="财联社统计显示，2026 年 1–11 月比亚迪累计 412.19 万辆完成度超 89%，零跑 88.5 万辆完成 88.5% 距离百万目标只差一步，长城 65.4%、长安 65.7% 垫底，小米 38.67 万辆对应 55 万辆目标仍有缺口；乘联分会预计 11 月新能源乘用车批发 185 万辆同比增 8%，但购置税减半、车船税优惠退坡让 12 月成为真正的抢跑窗口。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/carmakers-target-gap-2026/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆 · 豆芽的技术博客"><meta property="og:description" content="财联社统计显示，2026 年 1–11 月比亚迪累计 412.19 万辆完成度超 89%，零跑 88.5 万辆完成 88.5% 距离百万目标只差一步，长城 65.4%、长安 65.7% 垫底，小米 38.67 万辆对应 55 万辆目标仍有缺口；乘联分会预计 11 月新能源乘用车批发 185 万辆同比增 8%，但购置税减半、车船税优惠退坡让 12 月成为真正的抢跑窗口。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/carmakers-target-gap-2026/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/carmakers-target-gap-2026-1.webp"><meta name="twitter:card" content="summary_large_image"><title>年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆","description":"财联社统计显示，2026 年 1–11 月比亚迪累计 412.19 万辆完成度超 89%，零跑 88.5 万辆完成 88.5% 距离百万目标只差一步，长城 65.4%、长安 65.7% 垫底，小米 38.67 万辆对应 55 万辆目标仍有缺口；乘联分会预计 11 月新能源乘用车批发 185 万辆同比增 8%，但购置税减半、车船税优惠退坡让 12 月成为真正的抢跑窗口。","image":"https://zhaojiale001016.github.io/img/inline/carmakers-target-gap-2026-1.webp","datePublished":"2026-12-03T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:汽车资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>年底大考：零跑差 11.5 万辆就达标，…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./carmakers-target-gap-2026.md</span> <h1 data-astro-cid-egg7nqdx>年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a> <time data-astro-cid-egg7nqdx>2026-12-03</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/carmakers-target-gap-2026-1.webp" alt="年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>进入 12 月，车企的年度目标完成率就成了最扎人的标尺。财联社记者统计了一份表，把主流车企 1–11 月的累计销量、年度目标和完成率摆在一起，差距比想象中更分化。</p>
+<p><img src="/img/inline/carmakers-target-gap-2026-1.webp" alt="部分重点车企 2026 年销量目标完成情况，数据来源公司公告">
+<em>图源：财联社《多家车企年度销量目标完成率超 80% 小米、长城等缺口难填》</em></p>
+<h2 id="领跑的比亚迪和掉队的传统自主">领跑的比亚迪，和掉队的传统自主</h2>
+<p>比亚迪没有设硬性年度目标，若按对外预期的”全年高于 2025 年的 460.24 万辆”测算，1–11 月累计 <strong>412.19 万辆</strong>，完成度超 <strong>89%</strong>，是全场最接近收官的那一个。但要注意同比：这份累计销量是<strong>下降 1.44%</strong> 的，换句话说，它靠的是体量而不是增速。</p>
+<p>真正掉队的是传统自主阵营。<strong>长城汽车</strong> 1–11 月销量 117.68 万辆，年度目标已下调至 180 万辆，完成率只有 <strong>65.4%</strong>，全场垫底；<strong>长安汽车</strong> 216.8 万辆，完成率 65.7%，只比长城好一点。上汽集团 401.6 万辆完成 80.3%，吉利 285.8 万辆完成 82.8%，奇瑞 277.9 万辆完成 86.8%——这三家还算体面。</p>
+<p>长城和长安的共同点是：燃油车基本盘在萎缩，新能源的增量没能完全填上坑。这也解释了为什么它们的目标会被下调。</p>
+<h2 id="零跑只差一个-33">零跑：只差一个 3.3%</h2>
+<p>新势力里零跑继续领跑。1–11 月累计 <strong>88.5 万辆</strong>，完成 100 万辆目标的 <strong>88.5%</strong>，同比增长 64.98%。11 月单月全球销量 11.18 万辆，连续第五个月站上 10 万辆。</p>
+<p>按财联社的算法，零跑 12 月销量只要在 11 月基础上<strong>再涨约 3.3%</strong>，百万目标就到手了。安全边际给得很足。零跑自己也乐呵，12 月双十二”选车看零跑”给某些旗舰车型至高 4 万余元综合权益，主力车型现车综合优惠 1.6 万元左右，再叠最高 15 万元 2 年 0 息。</p>
+<p>不过零跑也别高兴太早：它的增长里海外出口贡献不小，11 月出口已超 3500 台级的新势力里这不算低基数，国内市场的真实拉动力还得看终端订单。</p>
+<h2 id="小米理想小鹏都差着一口气">小米、理想、小鹏：都差着一口气</h2>
+<p><img src="/img/inline/carmakers-target-gap-2026-2.webp" alt="比亚迪官方公布的 11 月销量：500170 辆">
+<em>图源：比亚迪汽车《比亚迪 11 月销售突破 50 万辆，创年内新高！》</em></p>
+<p>11 月比亚迪单月销量重回 <strong>500,170 辆</strong>，其中乘用车 493,087 辆，1–11 月累计 4,121,914 辆，新能源累计销量超 1920 万辆。同期上汽集团 43.9 万辆、吉利 31.22 万辆。</p>
+<p>但新势力里另外几家就没这么轻松：</p>
+<ul>
+<li><strong>小米汽车</strong>：1–11 月累计交付 38.67 万辆，目标是雷军年初定的 55 万辆，完成率 <strong>70.3%</strong>，还差 16 万多辆——一个月干不完。</li>
+<li><strong>理想汽车</strong>：36.77 万辆，目标 55 万辆，完成率 <strong>66.9%</strong>，缺口 18 万辆。</li>
+<li><strong>小鹏集团</strong>：39.46 万辆，目标 55–60 万辆，完成率 65.8%~71%。</li>
+<li><strong>蔚来</strong>：36.9 万辆，按 45.6–48.9 万辆的目标区间算，完成率 75%~80%。</li>
+<li><strong>极氪</strong>已经提前超额完成年度目标。</li>
+</ul>
+<p>蔚来创始人李斌说得很实在：“今年销量完成情况与年初设定的目标肯定会有差距。“原因是乐道销量低于预期，加上大盘萎缩——<strong>年初行业对市场的判断是下降 10%，结果大盘零售走弱已经超过 20%</strong>，收缩速度超出所有人预料。</p>
+<h2 id="真正的主变量是政策">真正的主变量是政策</h2>
+<p>12 月的冲刺固然好看，但撑起这波销量的其实是政策窗口。</p>
+<p>2026 年起，新能源汽车购置税由全额免征调整为<strong>减半征收</strong>；以旧换新补贴规则同步调整；2027 年车船税优惠还将退出。政策红利退坡或者即将到期，是 12 月”最后一波”订单集中释放的直接原因。</p>
+<p>乘联分会的判断是：“11 月车市依靠政策窗口与年末冲量形成’结构性托底’，市场整体并未迎来全面反转。“后续看点集中在广州车展新品集客效应，以及年内到期的以旧换新补贴带来的置换末班车需求。</p>
+<p>中汽协副秘书长陈士华在信息发布会上透露，正在对 2026 年全年汽车市场销量做预估，情况不乐观——年初曾初步预计全年销量 3475 万辆左右、同比增长 1%，现在他预计<strong>乘用车国内销量会低于 1900 万辆</strong>，但强调”这不是趋势”。</p>
+<p>另一边，乘联分会预计 11 月全国新能源乘用车厂商批发销量约 <strong>185 万辆，同比增长 8%、环比增长 4%</strong>，新能源零售渗透率预计达到 70.6%，有望首次突破七成。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>看这张表最容易得出的错误结论是”谁完成率高谁就赢”。实际上完成率高的那几家，很多是目标定得保守；完成率低的不代表经营恶化，长城的长城、长安的长安是产品结构问题，不是单纯的市场问题。</p>
+<p>真正值得注意的是两件事：</p>
+<p><strong>第一，量的集中度在提高。</strong> 比亚迪、零跑这两家加上吉利、奇瑞、上汽，构成了越来越清晰的头部。剩下的小玩家要么绑定一个大集团，要么就得在某个细分市场里找活法。</p>
+<p><strong>第二，12 月的销量好看不等于 2027 年好过。</strong> 购置税减半、以旧换新规则调整、2027 年车船税优惠退出，这三件事会同时落在 2027 年头上。现在冲出来的量，是把明年的部分需求提前了。</p>
+<p>对准备买车的消费者，12 月确实是窗口期；对准备入场的投资人，12 月的数据恰恰是最不该拿来外推的月份。</p>
+<h2 id="快讯">快讯</h2>
+<ul>
+<li>比亚迪 12 月 2 日官宣获批时速 120 公里 L3 自动驾驶测试牌照，多辆 L3 车型已投入批量实测，测试自 11 月 30 日开始（<a href="https://www.zhengguannews.cn/news/512005.html" rel="noopener noreferrer" target="_blank">正观新闻</a>）。</li>
+<li>智界第 20 万辆整车在超级工厂下线；鸿蒙智行在 TECH DAY 上发布新一代巨鲸电池平台，把动力电池安全评价从出厂状态拓展到运行周期，智界 RX 成为首个通过相关行业团标的车型（<a href="https://c.m.163.com/news/a/LD7GHOHT0519QIKK.html" rel="noopener noreferrer" target="_blank">金融界/第一财经</a>）。</li>
+<li>东风奕派 EP7 在广州车展全球首发，是全球首款同时搭载华为乾崑智能解决方案与宁德时代巧克力换电的轿跑，单次换电 99 秒，四驱版综合功率 405 千瓦（<a href="http://finance.sina.cn/2026-12-03/detail-inkauxhs9116892.d.html" rel="noopener noreferrer" target="_blank">新浪财经/人民日报</a>）。</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.cls.cn/detail/2552102" rel="noopener noreferrer" target="_blank">多家车企年度销量目标完成率超 80% 小米、长城等缺口难填 — 财联社</a></li>
+<li><a href="http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3318285.shtml" rel="noopener noreferrer" target="_blank">纯电车型成多家头部车企 11 月份销量增长主力 — 中国经济网（证券日报）</a></li>
+<li><a href="https://www.byd.com/cn/detail641" rel="noopener noreferrer" target="_blank">比亚迪 11 月销售突破 50 万辆，创年内新高 — 比亚迪汽车官方</a></li>
+<li><a href="http://finance.sina.cn/2026-12-03/detail-inkavcqk6468401.d.html" rel="noopener noreferrer" target="_blank">汽车早报｜比亚迪宣布获时速 120 公里 L3 测试牌照 — 界面新闻（新浪财经转载）</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E9%94%80%E9%87%8F" data-astro-cid-egg7nqdx>销量</a><a href="/tags/%E9%9B%B6%E8%B7%91" data-astro-cid-egg7nqdx>零跑</a><a href="/tags/%E6%AF%94%E4%BA%9A%E8%BF%AA" data-astro-cid-egg7nqdx>比亚迪</a><a href="/tags/%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6" data-astro-cid-egg7nqdx>长城汽车</a><a href="/tags/%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6" data-astro-cid-egg7nqdx>小米汽车</a><a href="/tags/%E6%96%B0%E8%83%BD%E6%BA%90" data-astro-cid-egg7nqdx>新能源</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E5%B9%B4%E5%BA%95%E5%A4%A7%E8%80%83%EF%BC%9A%E9%9B%B6%E8%B7%91%E5%B7%AE%2011.5%20%E4%B8%87%E8%BE%86%E5%B0%B1%E8%BE%BE%E6%A0%87%EF%BC%8C%E9%95%BF%E5%9F%8E%E5%8F%AA%E6%9C%89%2065.4%25%EF%BC%8C%E5%B0%8F%E7%B1%B3%E8%BF%98%E5%B7%AE%2016%20%E4%B8%87%E5%A4%9A%E8%BE%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fcarmakers-target-gap-2026" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E5%B9%B4%E5%BA%95%E5%A4%A7%E8%80%83%EF%BC%9A%E9%9B%B6%E8%B7%91%E5%B7%AE%2011.5%20%E4%B8%87%E8%BE%86%E5%B0%B1%E8%BE%BE%E6%A0%87%EF%BC%8C%E9%95%BF%E5%9F%8E%E5%8F%AA%E6%9C%89%2065.4%25%EF%BC%8C%E5%B0%8F%E7%B1%B3%E8%BF%98%E5%B7%AE%2016%20%E4%B8%87%E5%A4%9A%E8%BE%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fcarmakers-target-gap-2026" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/carmakers-target-gap-2026" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/carmakers-target-gap-2026.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/carmakers-target-gap-2026.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/fujifilm-xt6-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>富士 X-T6 发布了：4020 万像素 RGBW、防抖 8 档、机身 13390 元，X 系列的第六代第一台</span> </a> <a class="pn right" href="/posts/xiaomi18-dec-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>小米 18 官宣：本月发布，影像要全面 Pro；但更该关心的是那波涨价</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/byd-seal07-gen2-yunnian-m" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>磁流变悬架打进 14 万价位：第二代海豹 07 上市，比亚迪又开始卷底盘了</span> <time data-astro-cid-egg7nqdx>2026-11-06</time> </a><a class="rel" href="/posts/geely-galaxy-m8-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>16.98 万起的银河 M8：吉利把六项配置全塞进了入门版</span> <time data-astro-cid-egg7nqdx>2026-12-10</time> </a><a class="rel" href="/posts/ads-subscription-pricing-wave" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>智驾开始收费了：小鹏 2027 年二季度订阅、蔚来 380 元每月、问界 ADS Max 3.6 万，车企的算盘和用户的账本</span> <time data-astro-cid-egg7nqdx>2026-12-08</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#领跑的比亚迪和掉队的传统自主" class data-slug="领跑的比亚迪和掉队的传统自主" data-astro-cid-egg7nqdx>领跑的比亚迪，和掉队的传统自主</a><a href="#零跑只差一个-33" class data-slug="零跑只差一个-33" data-astro-cid-egg7nqdx>零跑：只差一个 3.3%</a><a href="#小米理想小鹏都差着一口气" class data-slug="小米理想小鹏都差着一口气" data-astro-cid-egg7nqdx>小米、理想、小鹏：都差着一口气</a><a href="#真正的主变量是政策" class data-slug="真正的主变量是政策" data-astro-cid-egg7nqdx>真正的主变量是政策</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#快讯" class data-slug="快讯" data-astro-cid-egg7nqdx>快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

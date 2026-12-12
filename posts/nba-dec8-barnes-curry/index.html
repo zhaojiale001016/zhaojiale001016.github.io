@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 8 日 NBA 常规赛：巴恩斯 38 投 23 中砍生涯新高 54 分 7 篮板 7 助攻，追平猛龙队史单场得分纪录（范弗里特 2021 年所保持），猛龙 117-111 险胜黄蜂；库里时隔 9 场复出出战 31 分钟砍 47 分 9 三分，生涯三分破 4300 记、第 78 次 40+ 升至历史第八，勇士 120-119 一分险胜鹈鹕。步行者 138-110 终结热火 4 连胜，哈利伯顿 33 分；篮网 118-91 轻取公牛。CBA 山西 91-84 终结北京首钢 9 连胜与不败金身，天津 91-89 逆转卫冕冠军上海久事。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/nba-dec8-barnes-curry/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="巴恩斯 54 分追平队史、库里复出砍 47 分：12 月 8 日 NBA，两个纪录之夜 · 豆芽的技术博客"><meta property="og:description" content="12 月 8 日 NBA 常规赛：巴恩斯 38 投 23 中砍生涯新高 54 分 7 篮板 7 助攻，追平猛龙队史单场得分纪录（范弗里特 2021 年所保持），猛龙 117-111 险胜黄蜂；库里时隔 9 场复出出战 31 分钟砍 47 分 9 三分，生涯三分破 4300 记、第 78 次 40+ 升至历史第八，勇士 120-119 一分险胜鹈鹕。步行者 138-110 终结热火 4 连胜，哈利伯顿 33 分；篮网 118-91 轻取公牛。CBA 山西 91-84 终结北京首钢 9 连胜与不败金身，天津 91-89 逆转卫冕冠军上海久事。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/nba-dec8-barnes-curry/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/nba-dec8-barnes-curry-1.webp"><meta name="twitter:card" content="summary_large_image"><title>巴恩斯 54 分追平队史、库里复出砍 47 分：12 月 8 日 NBA，两个纪录之夜 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"巴恩斯 54 分追平队史、库里复出砍 47 分：12 月 8 日 NBA，两个纪录之夜","description":"12 月 8 日 NBA 常规赛：巴恩斯 38 投 23 中砍生涯新高 54 分 7 篮板 7 助攻，追平猛龙队史单场得分纪录（范弗里特 2021 年所保持），猛龙 117-111 险胜黄蜂；库里时隔 9 场复出出战 31 分钟砍 47 分 9 三分，生涯三分破 4300 记、第 78 次 40+ 升至历史第八，勇士 120-119 一分险胜鹈鹕。步行者 138-110 终结热火 4 连胜，哈利伯顿 33 分；篮网 118-91 轻取公牛。CBA 山西 91-84 终结北京首钢 9 连胜与不败金身，天津 91-89 逆转卫冕冠军上海久事。","image":"https://zhaojiale001016.github.io/img/inline/nba-dec8-barnes-curry-1.webp","datePublished":"2026-12-08T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:体育资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E4%BD%93%E8%82%B2%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>体育资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>巴恩斯 54 分追平队史、库里复出砍 4…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./nba-dec8-barnes-curry.md</span> <h1 data-astro-cid-egg7nqdx>巴恩斯 54 分追平队史、库里复出砍 47 分：12 月 8 日 NBA，两个纪录之夜</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E4%BD%93%E8%82%B2%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>体育资讯</a> <time data-astro-cid-egg7nqdx>2026-12-08</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/nba-dec8-barnes-curry-1.webp" alt="巴恩斯 54 分追平队史、库里复出砍 47 分：12 月 8 日 NBA，两个纪录之夜" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 8 日的 NBA 属于两种人：一种是把球队扛在肩上的老将，一种是把个人纪录写进队史的新核心。</p>
+<h2 id="巴恩斯-54-分差一厘米的历史">巴恩斯 54 分：差一厘米的历史</h2>
+<p>猛龙主场 117-111 险胜黄蜂。巴恩斯出战 41 分钟，<strong>38 投 23 中砍下生涯新高 54 分</strong>，外加 7 篮板 7 助攻 1 抢断。</p>
+<p>这是他职业生涯的第五场 30+，而且是不到两个节就破 30 分。半场 31 分，追平了波什和德罗赞保持的队史半场得分纪录；38 投 23 中刷新队史单场命中数纪录；<strong>54 分追平了范弗里特 2021 年 2 月对魔术留下的队史单场得分纪录</strong>。</p>
+<p>唯一没做到的，是把纪录写成自己的。最后 2.3 秒他站上罚球线，第一罚命中，第二罚偏出——差一厘米就是独占。</p>
+<p>“Should have made the last free throw, goddammit”，赛后他这么吐槽自己，还说自己从没在任何一个级别打到过 50 分，“Only in 2K”。</p>
+<p><img src="/img/inline/nba-dec8-barnes-curry-2.webp" alt="库里身穿勇士 30 号球衣在场上庆祝">
+<em>图源：网易体育《库里复出 9 记三分轰 47 分 勇士 1 分险胜鹈鹕》</em></p>
+<p>黄蜂那边，Naz Reid 24 分 14 篮板，怀特 20 分，迪亚巴特 19 分 11 篮板。他们在最后两分钟还领先过 1 分，直到最后才崩掉，客场 9 连败。猛龙 9 胜 13 负，东部第九——考虑到伦纳德因左膝伤停、RJ 巴雷特腿筋伤缺阵 8 场，这个排名基本是巴恩斯一个人扛出来的。</p>
+<p>猛龙主帅拉贾科维奇赛后那句话很实在：“赢球对他来说是最重要的事情，他也很信任自己的队友，并且能够做出正确的选择。“新核心和球队之间磨合到这个程度，才可能打出这种一整晚都由一个人定义的球。</p>
+<h2 id="库里-47-分38-岁的引擎">库里 47 分：38 岁的引擎</h2>
+<p>勇士客场 120-119 一分险胜鹈鹕。库里因右侧腹斜肌撕裂缺阵 9 场，复出第一场出战 30 分 39 秒，21 投 14 中、三分 12 中 9、罚球 11 中 10，<strong>47 分 2 篮板 3 助攻 3 抢断</strong>，正负值 +12。</p>
+<p><img src="/img/inline/nba-dec8-barnes-curry-1.webp" alt="库里身穿勇士 30 号球衣在场上庆祝">
+<em>图源：央视网体育《库里复出 47 分锡安 29+9 勇士客场险胜鹈鹕》</em></p>
+<p>这一夜的纪录是一串：生涯第 50 场至少命中 9 记三分，<strong>生涯三分命中数突破 4300 记</strong>，生涯第 78 次砍下 40+ 分——<strong>超越名宿奥斯卡·罗伯特森，升至历史第八</strong>。他还是 NBA 历史上第四位在 38 岁及以上单场拿到至少 47 分的球员，前三位是詹姆斯（两次）、乔丹和克劳福德；35 岁以后第 9 次单场 45+，这一项他仍是历史第一，詹姆斯 6 次排第二。</p>
+<p>比赛过程却没什么诗意。追梦六犯离场，鹈鹕末节一度反超，最后 29.8 秒是查尔斯·巴锡的抛投把比分改成 120-119，然后守住了。锡安 29 分 9 篮板，刚被交易来的杰伦·格林替补出战拿到 19 分。</p>
+<p><img src="/img/inline/nba-dec8-barnes-curry-3.webp" alt="库里持球突破，勇士队进攻回合">
+<em>图源：央视网体育《库里复出 47 分锡安 29+9 勇士客场险胜鹈鹕》</em></p>
+<p>我对这场的看法更偏数据。<a href="http://sports.ycwb.com/ikimvjitkc/content_54368137.htm" rel="noopener noreferrer" target="_blank">羊城晚报的观察</a>里有一组数字：有库里时勇士百回合进攻效率 119.5、净效率 +9.2；没有库里时进攻效率跌到 107.2、净效率 -10.3；库里连续缺阵的 9 场，勇士 3 胜 6 负，进攻效率一度滑到联盟最差的 102.9。</p>
+<p>勇士西部第九，领先第十只有 0.5 个胜场。<strong>这支球队的容错空间，几乎等于库里的健康程度</strong>。</p>
+<h2 id="另外两场和一句-cba-快讯">另外两场，和一句 CBA 快讯</h2>
+<p>步行者主场 138-110 大胜热火，终结对手 4 连胜。哈利伯顿三分 8 中 6 拿下 33 分，西亚卡姆 22 分，祖巴茨 16 分 12 篮板。字母哥因左脚趾疼痛缺阵，热火 13 场里输掉第 2 场。</p>
+<p>哈利伯顿这场值得多说一句——他去年 10 月才从跟腱撕裂中复出，之后又因腿筋问题缺了一个月，这是伤愈后的第二场比赛。他赛后说了句很重的话：经历过跟腱这种伤病，又处理腿筋问题，让他有更多时间去想”篮球生命的尽头”，所以要趁还在联盟，尽可能多地享受。</p>
+<p>篮网客场 118-91 轻取公牛，拿下赛季首次连胜。兰德尔 24 分 8 篮板 4 助攻 3 抢断，沃尔夫 22 分 10 篮板（6 中 8 三分）。公牛三名主力缺阵，两连败。</p>
+<p>CBA 第 10 轮，最大的一条是<strong>山西 91-84 终结北京首钢的 9 连胜与赛季不败金身</strong>。焦海龙 21 分、迪亚洛 17 分 9 助攻、赵佳仁 15 分、葛昭宝 14 分；北京首钢的桑普森拿到 15 分 16 篮板刷新个人单场篮板纪录，翟晓川生涯总得分升到 6950 分，位列 CBA 历史总得分榜第 29。卫冕冠军上海久事则在天津以 89-91 惜败，古德温砍下 41 分 9 篮板 6 助攻刷新个人单场得分纪录，而上海队因裁掉拉塞尔和麦基、只带一名外援出战。</p>
+<p><img src="/img/inline/nba-dec8-barnes-curry-4.webp" alt="山西汾酒主场对阵北京首钢的比赛现场">
+<em>图源：CGTN《Shanxi Loongs end Beijing Ducks’ perfect start with 5th straight win》</em></p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://china.nba.cn/article/2612081423279201" rel="noopener noreferrer" target="_blank">NBA 中国官网：【综述】巴恩斯新高 54 分 库里复出 47 分 猛龙勇士先后险胜</a></li>
+<li><a href="https://china.nba.cn/article/2612081241173001" rel="noopener noreferrer" target="_blank">NBA 中国官网：复出首战狂飙 47 分！库里战鹈鹕刷新多项纪录</a></li>
+<li><a href="https://sports.cctv.com/2026/12/08/ARTIbPGMovIyHnWUTtVyGESw261208.shtml" rel="noopener noreferrer" target="_blank">央视网体育：库里复出 47 分锡安 29+9 勇士客场险胜鹈鹕</a></li>
+<li><a href="https://www.cbaleague.com/#/news/detail/04eee30bbc" rel="noopener noreferrer" target="_blank">中国篮球协会：2026-2027 赛季 CBA 联赛常规赛第 10 轮综述</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/NBA" data-astro-cid-egg7nqdx>NBA</a><a href="/tags/%E7%8C%9B%E9%BE%99" data-astro-cid-egg7nqdx>猛龙</a><a href="/tags/%E5%B7%B4%E6%81%A9%E6%96%AF" data-astro-cid-egg7nqdx>巴恩斯</a><a href="/tags/%E5%BA%93%E9%87%8C" data-astro-cid-egg7nqdx>库里</a><a href="/tags/CBA" data-astro-cid-egg7nqdx>CBA</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E5%B7%B4%E6%81%A9%E6%96%AF%2054%20%E5%88%86%E8%BF%BD%E5%B9%B3%E9%98%9F%E5%8F%B2%E3%80%81%E5%BA%93%E9%87%8C%E5%A4%8D%E5%87%BA%E7%A0%8D%2047%20%E5%88%86%EF%BC%9A12%20%E6%9C%88%208%20%E6%97%A5%20NBA%EF%BC%8C%E4%B8%A4%E4%B8%AA%E7%BA%AA%E5%BD%95%E4%B9%8B%E5%A4%9C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnba-dec8-barnes-curry" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E5%B7%B4%E6%81%A9%E6%96%AF%2054%20%E5%88%86%E8%BF%BD%E5%B9%B3%E9%98%9F%E5%8F%B2%E3%80%81%E5%BA%93%E9%87%8C%E5%A4%8D%E5%87%BA%E7%A0%8D%2047%20%E5%88%86%EF%BC%9A12%20%E6%9C%88%208%20%E6%97%A5%20NBA%EF%BC%8C%E4%B8%A4%E4%B8%AA%E7%BA%AA%E5%BD%95%E4%B9%8B%E5%A4%9C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnba-dec8-barnes-curry" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/nba-dec8-barnes-curry" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/nba-dec8-barnes-curry.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/nba-dec8-barnes-curry.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/netease-infinity-final-trailer" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>网易《无限大》放出 8 分钟终极预告：2027 年 1 月 15 日上线，不抽卡、免费进，还有 1500 万人预约</span> </a> <a class="pn right" href="/posts/ali-happywan-video-model" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>阿里 HappyWan 发布：45 秒一次成片、70 个参考、0.3 元每秒，视频模型开始按生产力定价</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/nba-nov16-knicks-sixers" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>尼克斯加时 14 连胜猛龙，詹姆斯的助攻数升到历史第三</span> <time data-astro-cid-egg7nqdx>2026-11-16</time> </a><a class="rel" href="/posts/nba-spurs-warriors-curry" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>马刺 123-85 掀翻勇士豪取 11 连胜登顶西部，库里要缺阵一个月：这不是一场普通爆冷</span> <time data-astro-cid-egg7nqdx>2026-11-14</time> </a><a class="rel" href="/posts/nba-nov12-lakers-warriors-spurs" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>体育资讯</span> <span class="t" data-astro-cid-egg7nqdx>库里首节伤退，勇士 8 连胜断在火箭手上；文班亚马带着马刺豪取十连胜</span> <time data-astro-cid-egg7nqdx>2026-11-12</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#巴恩斯-54-分差一厘米的历史" class data-slug="巴恩斯-54-分差一厘米的历史" data-astro-cid-egg7nqdx>巴恩斯 54 分：差一厘米的历史</a><a href="#库里-47-分38-岁的引擎" class data-slug="库里-47-分38-岁的引擎" data-astro-cid-egg7nqdx>库里 47 分：38 岁的引擎</a><a href="#另外两场和一句-cba-快讯" class data-slug="另外两场和一句-cba-快讯" data-astro-cid-egg7nqdx>另外两场，和一句 CBA 快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

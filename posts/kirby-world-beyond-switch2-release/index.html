@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 1 日晚任天堂公布《星之卡比：跃然世界》定档 2027 年 3 月 4 日，Switch 2 独占，数字版 69.99 美元、实体版 79.99 美元。同日还推出 10980 日元的卡比主题 Joy-Con 2 手柄，系列 35 周年第一次尝试开放世界。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/kirby-world-beyond-switch2-release/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了 · 豆芽的技术博客"><meta property="og:description" content="12 月 1 日晚任天堂公布《星之卡比：跃然世界》定档 2027 年 3 月 4 日，Switch 2 独占，数字版 69.99 美元、实体版 79.99 美元。同日还推出 10980 日元的卡比主题 Joy-Con 2 手柄，系列 35 周年第一次尝试开放世界。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/kirby-world-beyond-switch2-release/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/kirby-world-beyond-switch2-release-1.webp"><meta name="twitter:card" content="summary_large_image"><title>任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了","description":"12 月 1 日晚任天堂公布《星之卡比：跃然世界》定档 2027 年 3 月 4 日，Switch 2 独占，数字版 69.99 美元、实体版 79.99 美元。同日还推出 10980 日元的卡比主题 Joy-Con 2 手柄，系列 35 周年第一次尝试开放世界。","image":"https://zhaojiale001016.github.io/img/inline/kirby-world-beyond-switch2-release-1.webp","datePublished":"2026-12-02T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>任天堂给卡比定了档：2027 年 3 月…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./kirby-world-beyond-switch2-release.md</span> <h1 data-astro-cid-egg7nqdx>任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-02</time> <span data-astro-cid-egg7nqdx>约 9 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/kirby-world-beyond-switch2-release-1.webp" alt="任天堂给卡比定了档：2027 年 3 月 4 日，35 周年的粉色星球终于要开放了" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 1 日晚上，任天堂把一件拖了大半年的事办完了：《星之卡比：跃然世界》正式定档 <strong>2027 年 3 月 4 日</strong>，登陆 Switch 2，同步公开新预告片，主题 Joy-Con 2 手柄也一起上架预购。<a href="https://www.donews.com/news/detail/8/6788447.html" rel="noopener noreferrer" target="_blank">定档消息由任天堂于当晚公布</a>，中国区（香港）预购价 499 港币。</p>
+<p>说实话，我看到这条消息的第一反应不是”终于要买了”，而是”卡比终于想通了”。</p>
+<p><img src="/img/inline/kirby-world-beyond-switch2-release-1.webp" alt="《星之卡比：跃然世界》官方主视觉">
+<em>图源：Universo Nintendo《Kirby and the World Beyond launches March, 2027》</em></p>
+<h2 id="从2027-年春到-3-月-4-日">从”2027 年春”到 3 月 4 日</h2>
+<p>这件事其实早在 2026 年 9 月的 Nintendo Direct 上就露过面，当时只给了”2027 年春季”这个模糊到几乎等于没说的窗口。<a href="https://www.siliconera.com/kirby-and-the-world-beyond-goes-open-world/" rel="noopener noreferrer" target="_blank">Siliconera 当时报道</a>，说它是系列诞生 35 周年之作，也是系列史上第一款开放世界作品——注意，是<strong>第一款</strong>，不是”第一次做 3D”（3D 早就是《探索发现》和《 forgotten land》那条线的老传统了）。</p>
+<p>从 9 月到 12 月，这三个月任天堂基本什么都没说，就憋出一个日期。这种节奏在任天堂身上很常见：他们的宣发从来不是靠铺量，而是靠节点。3 月 4 日这个日期还意味着——离《星之卡比：探索发现 Nintendo Switch 2 Edition + 星耀世界》发售后刚过大半年，任天堂直接把一个 3A 体量的新 IP 摆在了自家主机生命周期的后半段。</p>
+<h2 id="定价6999-美元贵的不是游戏是世代">定价：69.99 美元，贵的不是游戏是世代</h2>
+<p>具体的定价出来了：<a href="https://universonintendo.com/kirby-and-the-world-beyond-sera-lancado-em-marco-de-2027-novo-trailer-e-joy-con-2-tematicos-revelados/" rel="noopener noreferrer" target="_blank">数字版 69.99 美元 / 8980 日元，实体版 79.99 美元 / 9980 日元</a>，折合人民币大约 374 元和 416 元。实体版用的是 game-key card，也就是卡带盒里装一张卡——据外媒说法，这将是任天堂自家发行、第一个在 Switch 2 上不用传统卡带的产品。</p>
+<p>这个定价对一个”卡比”来说显然偏贵。系列历史上有过 400 元以内的 3D 大作，《探索发现》首发价也不高。但现在的现实是：Switch 2 上还没有真正意义上”必买”的第三方 3A，塞尔达、《马力欧赛车》撑完了首发一年半的档期。如果卡比是这代主机唯一的第三方大作，它定在 69.99 美元，就不是贪心，是卡位。</p>
+<h2 id="开放世界和复制能力是这作的两张牌">开放世界和复制能力，是这作的两张牌</h2>
+<p>新预告片把玩法讲得比较清楚。卡比会在一片连绵的 3D 大世界里自由探索，能在草坡、荒地、海洋和”远古星辰遗迹”这类区域之间穿行；复制能力被扩了——除了经典的切割、炸弹、斗篷，还多了能像猫爪一样勾住东西的 Ranger、能沿缆索移动的 Plasma、能插进树干往上爬的剑。</p>
+<p><img src="/img/inline/kirby-world-beyond-switch2-release-2.webp" alt="卡比使用复制能力的实机画面">
+<em>图源：游民星空《星之卡比：跃然世界》官宣定档！自由探索广阔世界</em></p>
+<p>真正的变量是”星之能量”：某些复制能力可以被星之能量改造，变成两种夸张形态——<strong>Ultra Sword Star Form</strong> 召唤一把巨剑，<strong>Titan Star Form</strong> 直接变成一块巨石去撞开障碍物。翻译成人话就是：卡比终于有了”破墙”这件事，而开放世界最怕的就是”为什么我要翻这堵墙”，任天堂用星之能量把这个疑问提前回答了。</p>
+<p>剧情线也在预告里露了底：帝帝帝大王抓走了一个叫塞蕾西亚的神秘少女，卡比把他轰飞之后，天上裂开一个大洞、地上立起一堵巨墙。少女是谁、墙那边有什么、卡比身上这股怪力量从哪来——三个钩子一次埋齐。</p>
+<p><img src="/img/inline/kirby-world-beyond-switch2-release-3.webp" alt="星之能量形态下的卡比">
+<em>图源：游民星空《星之卡比：跃然世界》官宣定档！自由探索广阔世界</em></p>
+<h2 id="粉色-joy-con-2任天堂最会卖的那部分">粉色 Joy-Con 2：任天堂最会卖的那部分</h2>
+<p>游戏之外还有一组周边。卡比主题 Joy-Con 2 手柄同步发售，<a href="https://www.donews.com/news/detail/8/6788447.html" rel="noopener noreferrer" target="_blank">售价 10980 日元 / 109.99 美元</a>，粉色调、印着星星图案、左下角还有一只卡比，附赠同款腕带。</p>
+<p><img src="/img/inline/kirby-world-beyond-switch2-release-4.webp" alt="卡比主题 Joy-Con 2 手柄">
+<em>图源：Universo Nintendo《Kirby and the World Beyond launches March, 2027》</em></p>
+<p>手柄和游戏同一天开卖，这个安排不是巧合。手柄本体不便宜，但任天堂很清楚它才是真正的利润来源，也是把”一个人玩 Switch 2”变成”两个人一起玩 Switch 2”的钩子。卡比这个 IP 的属性天然适合本地双人合作，一套粉色手柄等于给 2027 年 3 月的双人夜加上了一个理由。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>开放世界对卡比来说是风险，也是它唯一能翻盘的机会。之前几次尝试 3D（《探索发现》《星耀世界》）都证明了一件事：卡比的核心乐趣在于”变成别的东西”，而这个乐趣在开放世界里能不能撑住 30 个小时，是决定这作生死的变量。星之能量给出的答案是”能”，但预告片里那堵巨墙才是真正的考验——墙那边的世界如果只是又一片草地，那这 69.99 美元就只是情怀税。</p>
+<p>至少，35 周年的野心是有了。等 3 月。</p>
+<h2 id="同类快讯">同类快讯</h2>
+<ul>
+<li>《Xenoblade Chronicles 3》Switch 2 版即将发售，官方预告宣称掌机 1080p、TV 模式 4K，并追加新角色与场景，<a href="https://www.nintendoworldreport.com/news" rel="noopener noreferrer" target="_blank">Nintendo World Report</a></li>
+<li>《空洞骑士：丝之歌》的 “Sea of Sorrow” 扩展内容将于 12 月 11 日上线，对已购玩家免费更新，<a href="https://www.nintendoworldreport.com/news" rel="noopener noreferrer" target="_blank">Nintendo World Report</a></li>
+<li>《马力欧赛车世界》1.9 版本更新上线，新增 8 条重混赛道（如”飞艇要塞 2""瓦里奥竞技场 2”）与 2 组 Knockout Tour 内容，<a href="https://www.nintendoworldreport.com/news" rel="noopener noreferrer" target="_blank">Nintendo World Report</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://wap.gamersky.com/news/Content-2257746.html" rel="noopener noreferrer" target="_blank">《星之卡比：跃然世界》官宣定档！自由探索广阔世界 — 游民星空</a></li>
+<li><a href="https://www.donews.com/news/detail/8/6788447.html" rel="noopener noreferrer" target="_blank">《星之卡比：跃然世界》及主题 Joy-Con 2 手柄定档 2027 年 3 月 4 日 — DoNews</a></li>
+<li><a href="https://universonintendo.com/kirby-and-the-world-beyond-sera-lancado-em-marco-de-2027-novo-trailer-e-joy-con-2-tematicos-revelados/" rel="noopener noreferrer" target="_blank">Kirby and the World Beyond launches March, 2027; new trailer and themed Joy-Con 2 revealed — Universo Nintendo</a></li>
+<li><a href="https://www.nintendoblast.com.br/2026/12/kirby-and-the-world-beyond-sera-lancado-em-4de-marco-de-2027.html" rel="noopener noreferrer" target="_blank">Kirby and the World Beyond será lançado em 4 de março de 2027 — Nintendo Blast</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E4%BB%BB%E5%A4%A9%E5%A0%82" data-astro-cid-egg7nqdx>任天堂</a><a href="/tags/Switch2" data-astro-cid-egg7nqdx>Switch2</a><a href="/tags/%E6%98%9F%E4%B9%8B%E5%8D%A1%E6%AF%94" data-astro-cid-egg7nqdx>星之卡比</a><a href="/tags/%E5%BC%80%E6%94%BE%E4%B8%96%E7%95%8C" data-astro-cid-egg7nqdx>开放世界</a><a href="/tags/Joy-Con%202" data-astro-cid-egg7nqdx>Joy-Con 2</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E4%BB%BB%E5%A4%A9%E5%A0%82%E7%BB%99%E5%8D%A1%E6%AF%94%E5%AE%9A%E4%BA%86%E6%A1%A3%EF%BC%9A2027%20%E5%B9%B4%203%20%E6%9C%88%204%20%E6%97%A5%EF%BC%8C35%20%E5%91%A8%E5%B9%B4%E7%9A%84%E7%B2%89%E8%89%B2%E6%98%9F%E7%90%83%E7%BB%88%E4%BA%8E%E8%A6%81%E5%BC%80%E6%94%BE%E4%BA%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fkirby-world-beyond-switch2-release" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E4%BB%BB%E5%A4%A9%E5%A0%82%E7%BB%99%E5%8D%A1%E6%AF%94%E5%AE%9A%E4%BA%86%E6%A1%A3%EF%BC%9A2027%20%E5%B9%B4%203%20%E6%9C%88%204%20%E6%97%A5%EF%BC%8C35%20%E5%91%A8%E5%B9%B4%E7%9A%84%E7%B2%89%E8%89%B2%E6%98%9F%E7%90%83%E7%BB%88%E4%BA%8E%E8%A6%81%E5%BC%80%E6%94%BE%E4%BA%86&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fkirby-world-beyond-switch2-release" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/kirby-world-beyond-switch2-release" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/kirby-world-beyond-switch2-release.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/kirby-world-beyond-switch2-release.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nba-dec2-sixers-bulls" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>76 人 17 胜东部第一，詹姆斯末节那一记跳投；公牛 4 连胜掀翻卫冕冠军尼克斯：12 月 2 日这轮 NBA 有点东西</span> </a> <a class="pn right" href="/posts/svelte-5-custom-renderer" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>Svelte 一次更新了两个月：自定义渲染器成了头等大事，还有一条 breaking change 得赶紧看</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/mhw-wilds-switch2-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《怪物猎人：荒野》明天登陆 Switch 2：25% 优惠先摆着，这个 12 月的阵容有点挤</span> <time data-astro-cid-egg7nqdx>2026-12-03</time> </a><a class="rel" href="/posts/zelda-ocarina-remake-nintendo-report" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《时之笛》重制版今天发售，M 站 96 分：任天堂在财报下滑的日子，掏出了年度最佳候选</span> <time data-astro-cid-egg7nqdx>2026-11-05</time> </a><a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#从2027-年春到-3-月-4-日" class data-slug="从2027-年春到-3-月-4-日" data-astro-cid-egg7nqdx>从”2027 年春”到 3 月 4 日</a><a href="#定价6999-美元贵的不是游戏是世代" class data-slug="定价6999-美元贵的不是游戏是世代" data-astro-cid-egg7nqdx>定价：69.99 美元，贵的不是游戏是世代</a><a href="#开放世界和复制能力是这作的两张牌" class data-slug="开放世界和复制能力是这作的两张牌" data-astro-cid-egg7nqdx>开放世界和复制能力，是这作的两张牌</a><a href="#粉色-joy-con-2任天堂最会卖的那部分" class data-slug="粉色-joy-con-2任天堂最会卖的那部分" data-astro-cid-egg7nqdx>粉色 Joy-Con 2：任天堂最会卖的那部分</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#同类快讯" class data-slug="同类快讯" data-astro-cid-egg7nqdx>同类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

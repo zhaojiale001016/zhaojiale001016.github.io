@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="梁其伟复盘《影之刃零》上线一个月：Steam 评价超 25 万条、好评率从 79% 涨到 95%、近半玩家通关、确认续作；同日 TGA 公布 2026 玩家之声 30 款提名，原神、影之刃零、鸣潮三款国产在列。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/phantom-blade-zero-month/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单 · 豆芽的技术博客"><meta property="og:description" content="梁其伟复盘《影之刃零》上线一个月：Steam 评价超 25 万条、好评率从 79% 涨到 95%、近半玩家通关、确认续作；同日 TGA 公布 2026 玩家之声 30 款提名，原神、影之刃零、鸣潮三款国产在列。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/phantom-blade-zero-month/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/phantom-blade-zero-month-1.webp"><meta name="twitter:card" content="summary_large_image"><title>《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单","description":"梁其伟复盘《影之刃零》上线一个月：Steam 评价超 25 万条、好评率从 79% 涨到 95%、近半玩家通关、确认续作；同日 TGA 公布 2026 玩家之声 30 款提名，原神、影之刃零、鸣潮三款国产在列。","image":"https://zhaojiale001016.github.io/img/inline/phantom-blade-zero-month-1.webp","datePublished":"2026-12-01T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>《影之刃零》满月复盘 + TGA 玩家之…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./phantom-blade-zero-month.md</span> <h1 data-astro-cid-egg7nqdx>《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-01</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/phantom-blade-zero-month-1.webp" alt="《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>11 月 29 日是《影之刃零》上线满月的日子，制作人梁其伟（Soulframe）按惯例发了一篇长文复盘。12 月 1 日，TGA 主办人杰夫·基利公布了 2026 年度”玩家之声”奖项的首轮提名名单。两件事撞在一起，我觉得比单独看任何一件都有意思。</p>
+<h2 id="首月成绩单25-万条评价好评率从-79-爬到-95">首月成绩单：25 万条评价，好评率从 79% 爬到 95%</h2>
+<p>按<a href="https://www.gamersky.com/news/202611/2256552.shtml" rel="noopener noreferrer" target="_blank">游民星空的报道</a>，梁其伟在长文里披露了几个数：Steam 全语言评价超过 25 万条，好评率从首发时的 79% 提升到 95%；近一半玩家已经通关。他对销量的说法是”首月销量已经远远超过我们的预期”，但紧接着补了一句特别有意思的话——主要在 GTA6 面前任何此类数据都会显得太过渺小。</p>
+<p>我理解这句话里的情绪。上个月 GTA6 的存在感几乎覆盖了所有单机话题，“3A”这个词的光环被一家毫无争议地吃掉了。但换个角度看，影之刃零能在那种环境里拿到 95% 的好评率和近半通关率，恰恰说明它找到了自己的位置——不是和 GTA6 比谁更宏大，而是在武侠动作这个细分里把体验做扎实了。</p>
+<p><img src="/img/inline/phantom-blade-zero-month-1.webp" alt="《影之刃零》游戏画面">
+<em>图源：游民星空《梁其伟：影之刃零销量远超预期！但在GTA6面前太渺小》</em></p>
+<p>更有意思的是玩家结构。梁其伟在采访中提到，他们服务的玩家群体里有 75% 是没怎么接触过动作游戏的新手。这个比例高得离谱——一款硬核向的武侠动作游戏，把四分之三的受众变成了动作游戏新用户。PvE 动作游戏的主力盘不是硬核玩家，这是被《鬼泣》《只狼》反复验证过的事，但 75% 这个数字还是刷新了我对这个赛道的预期。</p>
+<p><img src="/img/inline/phantom-blade-zero-month-2.webp" alt="《影之刃零》游戏画面">
+<em>图源：游民星空《梁其伟：影之刃零销量远超预期！但在GTA6面前太渺小》</em></p>
+<h2 id="三个确定信号续作新玩法被删减的内容">三个确定信号：续作、新玩法、被删减的内容</h2>
+<p>复盘长文里还有三个消息，每一个都指向”这不是终点”。</p>
+<p><strong>第一，续作确认。</strong> 梁其伟明确表示会有续作，团队将继续深耕 3A 单机武侠。</p>
+<p><strong>第二，新玩法在研发中。</strong> 玩家呼声最高的”Boss 连战”和拍照模式，制作人此前的说法是”首发版本暂不考虑”，这次松口了——Boss 连战会做，拍照模式也可能做。他还提到玩家希望”扮演左殇”，这类角色的表演向内容，官方接住了。</p>
+<p><strong>第三，官方承认存在删减。</strong> 团队坦承在人力、经验和预算上都有不足，首发版本有取舍。这种自曝短板在国产 3A 里不算常见，通常会被包装成”为了品质”。</p>
+<p><img src="/img/inline/phantom-blade-zero-month-3.webp" alt="《影之刃零》游戏画面">
+<em>图源：游民星空《梁其伟：影之刃零销量远超预期！但在GTA6面前太渺小》</em></p>
+<h2 id="tga-玩家之声三款国产30-个对手">TGA 玩家之声：三款国产，30 个对手</h2>
+<p>12 月 1 日，<a href="https://www.gamersky.com/news/202612/2256585.shtml" rel="noopener noreferrer" target="_blank">TGA 公布 2026 年”玩家之声”首轮 30 款提名</a>，投票规则是 30 选 10、10 选 5，最后决出唯一赢家。入围名单里除了原神、影之刃零、鸣潮三款国产，还有 GTA6、生化危机 9：安魂曲、塞尔达传说：时之笛 重制版、红色沙漠、使命召唤 23：现代战争 4、Arc Raiders、极限竞速：地平线 6、宝可梦 Pokopia、空之轨迹 the 2nd、星际战甲、魔兽世界：无限等。</p>
+<p>这个名单的含金量在于，它是由玩家投票产生的，不是厂商自己报的名单。“玩家之声”这个奖项的意义本来就在于此：把决定权交给买过单的人。</p>
+<p><img src="/img/inline/phantom-blade-zero-month-4.jpg" alt="《影之刃零》相关游戏画面">
+<em>图源：游民星空《TGA玩家之声提名出炉！〈影之刃零〉等共3款国产获提》</em></p>
+<h2 id="我的判断国产-3a-的拐点不是销量是话语权">我的判断：国产 3A 的拐点不是销量，是话语权</h2>
+<p>说实话，我不太在意”首月销量超预期”这种表述。买断制单机没有公开的销量数字，厂商说超预期，谁也没法证伪。</p>
+<p>我更在意的是另一件事：当一款国产买断制动作游戏能在 Steam 上积累 25 万条评价、把好评率从 79% 做到 95%，当它出现在由玩家投票产生的 TGA 玩家之声名单里、和 GTA6、时之笛同台竞争——这意味着国产 3A 开始从”话题事件”变成”被计入的选项”。</p>
+<p>这两个阶段的差别很大。前者靠的是社交媒体的热度、首发日的通稿和争议流量；后者靠的是玩家自己投票。梁其伟自己也说了，团队正在根据玩家反馈调整方向，甚至为此推迟过发布日期。开发者和玩家之间的关系，从”我卖给你一个东西”变成”我们一起做这个东西”，这才是长线口碑的地基。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">Note</div></div><div class="callout-content"><p>TGA 玩家之声第一阶段投票已在官网开启，玩家可以从 30 款中选 10 款投票，得票前 10 进入第二阶段。</p></div></div>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li><a href="https://news.mydrivers.com/1/1169/1169886.htm" rel="noopener noreferrer" target="_blank">官宣！Steam 下次新品节取消</a>——2027 年 2 月的新品节被取消，官方称需要更多时间改进活动机制；原因是平台上游戏与试玩版数量暴增导致审核严重延迟，Steam 也允许开发者重新申请 6 月那届</li>
+<li><a href="https://m.weibo.cn/detail/5371254916777500" rel="noopener noreferrer" target="_blank">《怪物猎人荒野》Switch 2 版 12 月 4 日推出</a>——卡普空现已开放预约，各平台”序章体验版”存档可继承至正式版</li>
+<li><a href="https://m.weibo.cn/detail/5371347593069691" rel="noopener noreferrer" target="_blank">《进击的巨人 3》发布剧情预告，12 月 10 日发售</a>——光荣特库摩宣布游戏登陆 PS5、Xbox Series X|S、Switch 2 与 PC（Steam），体验版已开放且角色可继承至正式版</li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.gamersky.com/news/202611/2256552.shtml" rel="noopener noreferrer" target="_blank">梁其伟：影之刃零销量远超预期！但在GTA6面前太渺小</a>｜游民星空</li>
+<li><a href="https://www.gamersky.com/news/202612/2256585.shtml" rel="noopener noreferrer" target="_blank">TGA玩家之声提名出炉！《影之刃零》等共3款国产获提</a>｜游民星空</li>
+<li><a href="https://www.gamersky.com/news/202612/2256646.shtml" rel="noopener noreferrer" target="_blank">《影之刃零》确认未来会有续作！继续深耕3A单机武侠</a>｜游民星空</li>
+<li><a href="https://news.mydrivers.com/1/1169/1169886.htm" rel="noopener noreferrer" target="_blank">官宣！Steam下次新品节取消</a>｜快科技</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6" data-astro-cid-egg7nqdx>影之刃零</a><a href="/tags/TGA" data-astro-cid-egg7nqdx>TGA</a><a href="/tags/%E5%8D%95%E6%9C%BA%E6%B8%B8%E6%88%8F" data-astro-cid-egg7nqdx>单机游戏</a><a href="/tags/%E5%9B%BD%E4%BA%A7%E6%B8%B8%E6%88%8F" data-astro-cid-egg7nqdx>国产游戏</a><a href="/tags/Steam" data-astro-cid-egg7nqdx>Steam</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E3%80%8A%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E3%80%8B%E6%BB%A1%E6%9C%88%E5%A4%8D%E7%9B%98%20%2B%20TGA%20%E7%8E%A9%E5%AE%B6%E4%B9%8B%E5%A3%B0%E6%8F%90%E5%90%8D%EF%BC%9A%E5%9B%BD%E4%BA%A7%203A%20%E7%BB%88%E4%BA%8E%E8%BF%9B%E4%BA%86%E4%B8%BB%E6%B5%81%E6%A6%9C%E5%8D%95&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fphantom-blade-zero-month" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E3%80%8A%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E3%80%8B%E6%BB%A1%E6%9C%88%E5%A4%8D%E7%9B%98%20%2B%20TGA%20%E7%8E%A9%E5%AE%B6%E4%B9%8B%E5%A3%B0%E6%8F%90%E5%90%8D%EF%BC%9A%E5%9B%BD%E4%BA%A7%203A%20%E7%BB%88%E4%BA%8E%E8%BF%9B%E4%BA%86%E4%B8%BB%E6%B5%81%E6%A6%9C%E5%8D%95&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fphantom-blade-zero-month" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/phantom-blade-zero-month" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/phantom-blade-zero-month.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/phantom-blade-zero-month.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/storage-price-phone-hike" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>内存涨价的账单终于寄到了消费者手里：小米 18 Fold 全系涨 1000 元</span> </a> <a class="pn right" href="/posts/nba-dec1-celtics-mavs" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>凯尔特人三节打崩独行侠：塔图姆 22+7+10，和弗拉格的第一次正面较量</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a><a class="rel" href="/posts/netease-infinity-final-trailer" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>网易《无限大》放出 8 分钟终极预告：2027 年 1 月 15 日上线，不抽卡、免费进，还有 1500 万人预约</span> <time data-astro-cid-egg7nqdx>2026-12-08</time> </a><a class="rel" href="/posts/gta6-launch-day" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>GTA6 正式发售：99 分、788 万人围观，和一屋子放假的同事</span> <time data-astro-cid-egg7nqdx>2026-11-19</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#首月成绩单25-万条评价好评率从-79-爬到-95" class data-slug="首月成绩单25-万条评价好评率从-79-爬到-95" data-astro-cid-egg7nqdx>首月成绩单：25 万条评价，好评率从 79% 爬到 95%</a><a href="#三个确定信号续作新玩法被删减的内容" class data-slug="三个确定信号续作新玩法被删减的内容" data-astro-cid-egg7nqdx>三个确定信号：续作、新玩法、被删减的内容</a><a href="#tga-玩家之声三款国产30-个对手" class data-slug="tga-玩家之声三款国产30-个对手" data-astro-cid-egg7nqdx>TGA 玩家之声：三款国产，30 个对手</a><a href="#我的判断国产-3a-的拐点不是销量是话语权" class data-slug="我的判断国产-3a-的拐点不是销量是话语权" data-astro-cid-egg7nqdx>我的判断：国产 3A 的拐点不是销量，是话语权</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

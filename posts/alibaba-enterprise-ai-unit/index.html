@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 9 日，阿里在 ATH 事业群成立企业 AI 事业部，把千问办公、钉钉、Qoder、瓴羊四个团队及其企业级产品并入，由 1992 年出生的陈宇森统筹，丁宇负责千问办公与 Qoder 产研。官方给出的理由是：大模型在 Coding 和 Agent 上突破后，软件边界加速消融，企业工作流会被多智能体协同重构。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/alibaba-enterprise-ai-unit/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半 · 豆芽的技术博客"><meta property="og:description" content="12 月 9 日，阿里在 ATH 事业群成立企业 AI 事业部，把千问办公、钉钉、Qoder、瓴羊四个团队及其企业级产品并入，由 1992 年出生的陈宇森统筹，丁宇负责千问办公与 Qoder 产研。官方给出的理由是：大模型在 Coding 和 Agent 上突破后，软件边界加速消融，企业工作流会被多智能体协同重构。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/alibaba-enterprise-ai-unit/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/alibaba-enterprise-ai-unit-1.webp"><meta name="twitter:card" content="summary_large_image"><title>阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半","description":"12 月 9 日，阿里在 ATH 事业群成立企业 AI 事业部，把千问办公、钉钉、Qoder、瓴羊四个团队及其企业级产品并入，由 1992 年出生的陈宇森统筹，丁宇负责千问办公与 Qoder 产研。官方给出的理由是：大模型在 Coding 和 Agent 上突破后，软件边界加速消融，企业工作流会被多智能体协同重构。","image":"https://zhaojiale001016.github.io/img/inline/alibaba-enterprise-ai-unit-1.webp","datePublished":"2026-12-09T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>阿里把钉钉、Qoder、千问办公、瓴羊塞…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./alibaba-enterprise-ai-unit.md</span> <h1 data-astro-cid-egg7nqdx>阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-09</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/alibaba-enterprise-ai-unit-1.webp" alt="阿里把钉钉、Qoder、千问办公、瓴羊塞进同一个事业部：软件边界消融这句话，我信一半" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 9 日，阿里巴巴在 ATH 事业群下面挂了一块新牌子：企业 AI 事业部（Enterprise AI）。千问办公、钉钉、Qoder、瓴羊四个团队，连同它们负责的企业级软件产品，一起被塞了进去。业务由陈宇森统筹，丁宇负责千问办公和 Qoder 的产研，同时在技术线上向集团 CTO 吴泽明汇报，朋新宇在原有职责之外再组建一支新的技术服务团队。</p>
+<p>这条新闻在很多科技媒体上只占了三百字，但我认为它是今年年底最值得写代码的人读的一条组织新闻。</p>
+<p><img src="/img/inline/alibaba-enterprise-ai-unit-1.webp" alt="阿里巴巴杭州西溪园区总部外景">
+<em>图源：四川观察《阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉等四个团队》</em></p>
+<h2 id="先说清楚被合起来的这四块是什么">先说清楚，被合起来的这四块是什么</h2>
+<p>千问办公是办公智能体平台，今年 8 月 3 日开放公测，当时整合的是 QoderWork、MuleRun 和悟空三条产品线；钉钉是企业沟通与协作，服务超两千万家企业及组织；Qoder 是智能体编程平台，主打代码库理解和端到端交付；瓴羊做企业数据智能。</p>
+<p>四块业务原本分散在三条不同的能力线上：一个是写代码，一个是办公协作，一个是数据。阿里给的理由很直白——“随着大模型在 Coding 和 Agent 能力上的突破，传统独立软件形态正迎来根本性变革，软件之间的边界加速消融，企业级工作流正被多智能体协同全面重构”。</p>
+<p>翻译成人话：以前你在 IDE 里写代码，写完切到钉钉发消息，再去数据后台拉报表。现在他们判断，这三件事会由同一批 Agent 在一个会话里干完，所以没必要再养三个互相不知道对方在干什么的团队。</p>
+<h2 id="陈宇森这条线其实铺了半年">陈宇森这条线，其实铺了半年</h2>
+<p>把时间线拉长看，这次整合不算突然。</p>
+<p>今年 6 月 11 日，陈宇森接棒陈航出任钉钉 CEO，当时他是阿里最年轻的事业部 CEO，1992 年生。7 月 2 日，阿里把 Agent 产品线做了第一次收口：以 QoderWork 为基础，整合悟空、MuleRun，升级成千问办公，负责人也是他。到 12 月 9 日，千问办公、钉钉、Qoder、瓴羊一起并进企业 AI 事业部，还是他。</p>
+<p>半年三级跳，指向的其实是同一件事：阿里想让”企业 AI”变成一个能对客户统一报价、统一交付的东西，而不是四个团队各自去敲同一家公司的门。</p>
+<p><img src="/img/inline/alibaba-enterprise-ai-unit-2.webp" alt="千问办公产品界面：一个会话入口下挂工作流、扩展、技能、连接器与文件交付">
+<em>图源：阿里巴巴集团《阿里巴巴推出一站式办公 AI 智能体平台”千问办公”》</em></p>
+<h2 id="我的判断方向没问题难的在后面">我的判断：方向没问题，难的在后面</h2>
+<p>先说我认为对的部分。</p>
+<p>企业买 AI，这两年最大的摩擦不是模型不够强，而是<strong>买完之后跑不起来</strong>。一家公司可能同时开着 Copilot、内部知识库、低代码平台和三个聊天工具，Agent 想完成”把这份季度数据整理成 PPT 发群里”这种任务，要在四五个系统之间翻墙。谁能把入口收成一个，谁就能拿到预算。</p>
+<p>阿里这次合并的四个团队，恰好覆盖了”写代码—沟通—办公产出—数据”这条链路。Qoder 的代码库理解、钉钉的组织关系、瓴羊的数据口径，如果真能在一个 Agent 里互相调用，这个组合的想象空间比单独卖一个 AI IDE 大得多。</p>
+<p>再说我保留的部分，有三点。</p>
+<p><strong>第一，产品重叠还没解决。</strong> 千问办公本身就是把 QoderWork、MuleRun、悟空揉出来的，现在又要和 Qoder 在同一个事业部里划边界。一个负责”企业办公 Agent”，一个负责”AI 编程”，但真实的活儿里，写脚本处理表格到底算办公还是算编程？组织合并容易，产品边界难。</p>
+<p><strong>第二，企业客户的采购口径不是靠组织架构改的。</strong> 钉钉的销售卖的是席位，Qoder 卖的是 credits 和订阅，瓴羊卖的是项目制服务。三种计价方式塞进一个事业部，短期内大概率还是各卖各的，只是汇报线变了。</p>
+<p><strong>第三，生态伙伴会紧张。</strong> 钉钉上有大量 ISV，Qoder 也有插件生态。平台自己下场做端到端的 Agent，伙伴的安全感是要靠明确的边界承诺来换的，这一点官方通稿里一个字都没提。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">一句话总结</div></div><div class="callout-content"><p>这次调整解决的是”谁能代表阿里去谈企业 AI 预算”，不是”Agent 到底能不能干活”。前者是组织题，后者是工程题，别混着看。</p></div></div>
+<h2 id="对普通开发者意味着什么">对普通开发者意味着什么</h2>
+<p>短期不会有感知上的变化，Qoder 还是那个 Qoder，钉钉还是那个钉钉。</p>
+<p>但中期有一个信号值得留意：如果阿里的判断成立，未来你用的工具会从”一个 IDE”变成”一个挂着公司组织关系、数据权限和交付物的工位”。这个工位知道你在哪个项目、这份数据谁能看、上次那版方案发给谁了。能力更强，绑定也更深。</p>
+<p>所以我一直觉得，“软件边界消融”这句话只对了一半。软件的功能边界确实在消融，但<strong>厂商的边界在收紧</strong>——入口越少，议价权越集中。中小企业在这个过程中的位置，值得提前想一想。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li>12 月 8 日凌晨，阿里放出视频生成模型 HappyWan，官方称是全球首个可一次性生成 45 秒视频的模型，单次最多支持 70 个全模态参考，480P 档 API 每秒 0.3 元。<a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261209_4978084.html" rel="noopener noreferrer" target="_blank">北京商报报道</a></li>
+<li>12 月 9 日，大晓机器人开源开悟世界模型 3.2（Kairos 3.2），称是首个专为物理智能体设计的世界动作基础模型；宇树 G1 真机上，倒咖啡任务在补一条人类示范视频后成功率从 0% 提到 70%。<a href="https://finance.eastmoney.com/a/202612093951047532.html" rel="noopener noreferrer" target="_blank">科创板日报</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li>上海证券报·中国证券网：<a href="https://www.cnstock.com/commonDetail/840314" rel="noopener noreferrer" target="_blank">《阿里巴巴，成立企业AI事业部》</a>（2026-12-09）</li>
+<li>南方都市报：<a href="https://m.toutiao.com/group/7717169102829355583/" rel="noopener noreferrer" target="_blank">《阿里成立企业AI事业部，整合千问办公、钉钉，陈宇森挂帅》</a>（2026-12-09）</li>
+<li>阿里巴巴集团：<a href="https://www.alibabagroup.com/document-2021039099929952256" rel="noopener noreferrer" target="_blank">《阿里巴巴推出一站式办公 AI 智能体平台”千问办公”》</a>（2026-08-03）</li>
+<li>四川观察：<a href="https://www.sctv.com/news/2130516362559229954" rel="noopener noreferrer" target="_blank">《阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉等四个团队》</a>（2026-12-09）</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4" data-astro-cid-egg7nqdx>阿里巴巴</a><a href="/tags/%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC" data-astro-cid-egg7nqdx>千问办公</a><a href="/tags/Qoder" data-astro-cid-egg7nqdx>Qoder</a><a href="/tags/%E9%92%89%E9%92%89" data-astro-cid-egg7nqdx>钉钉</a><a href="/tags/AI%20Agent" data-astro-cid-egg7nqdx>AI Agent</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E9%98%BF%E9%87%8C%E6%8A%8A%E9%92%89%E9%92%89%E3%80%81Qoder%E3%80%81%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%E3%80%81%E7%93%B4%E7%BE%8A%E5%A1%9E%E8%BF%9B%E5%90%8C%E4%B8%80%E4%B8%AA%E4%BA%8B%E4%B8%9A%E9%83%A8%EF%BC%9A%E8%BD%AF%E4%BB%B6%E8%BE%B9%E7%95%8C%E6%B6%88%E8%9E%8D%E8%BF%99%E5%8F%A5%E8%AF%9D%EF%BC%8C%E6%88%91%E4%BF%A1%E4%B8%80%E5%8D%8A&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Falibaba-enterprise-ai-unit" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E9%98%BF%E9%87%8C%E6%8A%8A%E9%92%89%E9%92%89%E3%80%81Qoder%E3%80%81%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC%E3%80%81%E7%93%B4%E7%BE%8A%E5%A1%9E%E8%BF%9B%E5%90%8C%E4%B8%80%E4%B8%AA%E4%BA%8B%E4%B8%9A%E9%83%A8%EF%BC%9A%E8%BD%AF%E4%BB%B6%E8%BE%B9%E7%95%8C%E6%B6%88%E8%9E%8D%E8%BF%99%E5%8F%A5%E8%AF%9D%EF%BC%8C%E6%88%91%E4%BF%A1%E4%B8%80%E5%8D%8A&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Falibaba-enterprise-ai-unit" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/alibaba-enterprise-ai-unit" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/alibaba-enterprise-ai-unit.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/alibaba-enterprise-ai-unit.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/layton-steam-new-world-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>等了 13 年的《雷顿教授与蒸汽新世界》今晚 23 点解锁：Fami通 32 分，我觉得这个分数很诚实</span> </a> <a class="pn right" href="/posts/meta-muse-ember-1-1" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>Meta 的「牛马模型」：Muse Ember 1.1 把一个任务打到 8 美分</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/gpt-6-3-astra" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>名字只加了 0.3，OpenAI 却把模型卖成了「按件计费」：GPT-6.3 Astra 的 4.4 美元</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a><a class="rel" href="/posts/time-person-of-year-amodei" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>《时代》把 2026 年度人物给了达里奥·阿莫代伊：一个喊着危险的人，正在踩油门</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a><a class="rel" href="/posts/meta-muse-ember-1-1" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Meta 的「牛马模型」：Muse Ember 1.1 把一个任务打到 8 美分</span> <time data-astro-cid-egg7nqdx>2026-12-10</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#先说清楚被合起来的这四块是什么" class data-slug="先说清楚被合起来的这四块是什么" data-astro-cid-egg7nqdx>先说清楚，被合起来的这四块是什么</a><a href="#陈宇森这条线其实铺了半年" class data-slug="陈宇森这条线其实铺了半年" data-astro-cid-egg7nqdx>陈宇森这条线，其实铺了半年</a><a href="#我的判断方向没问题难的在后面" class data-slug="我的判断方向没问题难的在后面" data-astro-cid-egg7nqdx>我的判断：方向没问题，难的在后面</a><a href="#对普通开发者意味着什么" class data-slug="对普通开发者意味着什么" data-astro-cid-egg7nqdx>对普通开发者意味着什么</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>
