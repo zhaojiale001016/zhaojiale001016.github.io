@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="任天堂开发者门户更新内容指南，2027 年 1 月 6 日起生效，且覆盖已上架游戏。八类内容被明确禁止：素材大量重复、玩法空洞、抄袭素材与商店页、重大未修复 Bug、冒用他人 IP、宣传与实物不符、操纵搜索排序、批量生产近似商品。处罚可以是隐藏、下架，也可以是封停整个开发者账号。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/nintendo-eshop-eslop-rules/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去 · 豆芽的技术博客"><meta property="og:description" content="任天堂开发者门户更新内容指南，2027 年 1 月 6 日起生效，且覆盖已上架游戏。八类内容被明确禁止：素材大量重复、玩法空洞、抄袭素材与商店页、重大未修复 Bug、冒用他人 IP、宣传与实物不符、操纵搜索排序、批量生产近似商品。处罚可以是隐藏、下架，也可以是封停整个开发者账号。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/nintendo-eshop-eslop-rules/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/nintendo-eshop-newrules-1.webp"><meta name="twitter:card" content="summary_large_image"><title>任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去","description":"任天堂开发者门户更新内容指南，2027 年 1 月 6 日起生效，且覆盖已上架游戏。八类内容被明确禁止：素材大量重复、玩法空洞、抄袭素材与商店页、重大未修复 Bug、冒用他人 IP、宣传与实物不符、操纵搜索排序、批量生产近似商品。处罚可以是隐藏、下架，也可以是封停整个开发者账号。","image":"https://zhaojiale001016.github.io/img/inline/nintendo-eshop-newrules-1.webp","datePublished":"2026-12-15T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>任天堂给 eShop 立了新规矩：202…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./nintendo-eshop-eslop-rules.md</span> <h1 data-astro-cid-egg7nqdx>任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-15</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/nintendo-eshop-newrules-1.webp" alt="任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>我大概是从三年前开始，逐渐养成一个习惯：打开 eShop 的”新发售”页面，只看第一屏，然后关掉。</p>
+<p>不是没耐心，是那一屏里能看的实在太少。名字长得像乱码的、封面图明显是 AI 画的、截图和实际玩法对不上的，混在《空洞骑士》和《黑帝斯》中间，跟真货一样有模有样。</p>
+<p>好消息是，任天堂终于动手了。</p>
+<h2 id="一份八条黑名单">一份八条黑名单</h2>
+<p>12 月 15 日，据 GameDiscoverCo 创始人 Simon Carless 在领英上披露的截图，任天堂开发者门户（Nintendo Developer Portal）的《内容指南》页面已经更新，新规自 <strong>2027 年 1 月 6 日</strong>起生效——注意，是覆盖当天及之后在任天堂平台上提供的所有内容，包括已经上架的。</p>
+<p>被明确点名的有八类：</p>
+<ul>
+<li>缺乏质量把关，导致素材大量重复或内容前后不一致</li>
+<li>功能过于有限，或主要由重复操作与反馈构成，提供不了有意义的体验</li>
+<li>大量复用其他作品的素材、玩法、商店页面或宣传内容——同一发行商旗下作品之间也适用</li>
+<li>存在重大未修复的技术问题或 Bug，未针对任天堂平台完成开发和质检（移植作品同样适用）</li>
+<li>通过名称、图片、描述等模仿其他游戏或系列，且拿不出 IP 授权证明</li>
+<li>宣传材料严重歪曲实际玩法、素材、功能或内容规模</li>
+<li>用标题、描述或营销材料混淆玩家，不当操纵搜索排名和曝光</li>
+<li>反复推出高度相似、差异极小的内容，缺少相应创作投入与质量保障</li>
+</ul>
+<p><img src="/img/inline/nintendo-eshop-newrules-1.webp" alt="任天堂新版内容指南原文">
+<em>图源：IT之家《任天堂出手整治 eShop 劣质游戏，2027 年 1 月起生效》</em></p>
+<p>我一字一句看下来，最有意思的是最后两条。“批量生产近似商品”和”操纵搜索排序”——这两条几乎是把过去几年 eShop 上那套玩法原样写进了黑名单：改个数字、换张图、把标题里塞满热搜关键词，然后靠数量把推荐位刷满。</p>
+<h2 id="处罚不止于下架">处罚不止于下架</h2>
+<p>按照官方文本，违规内容可能被”部分或全部”限制展示，具体包括移出”New Releases”和”Great Deals”栏目、关闭搜索可见性、隐藏，或者直接从 eShop 移除。</p>
+<p>再往上一层，任天堂可以暂停或终止开发者的 Nintendo Developer Portal 账号，以及终止内容授权与发行协议。</p>
+<p>这里有个容易被忽略的条款：<strong>如果开发者账号被停权或合约终止，该发行商旗下所有作品都可能被移除，无论它们本身是否违规。</strong> 而且任天堂明确表示，判定时会”把单个作品视为整体来评估”，并参考该发行商过往作品的整体状况；如果它合理认为某发行商与已受处罚的发行商存在关联，也可以一并对后者采取措施。</p>
+<p>这条写得很硬。翻译成大白话：别想着注册十个马甲公司轮着上，查到一个能顺藤摸到一串。</p>
+<h2 id="为什么是现在">为什么是现在</h2>
+<p>因为再不管，就真的管不动了。</p>
+<p>SteamDB 的数据摆在那儿：2026 年 11 月 Steam 单月新增 5,551 款游戏，创历史新高，其中约 53% 披露使用了生成式 AI。Valve 那边的审核已经被冲垮，原定 2027 年 2 月的 Steam 新品节直接取消。</p>
+<p>任天堂的问题只会更严重。eShop 的推荐算法本来就弱，新品曝光几乎全靠”最新上架”这个时间窗口，谁上得多谁占位。这套机制在人工时代还能凑合，到了 AI 一天能出十款换皮游戏的年代，就是灾难。</p>
+<p>《Unpacking》是个典型例子。这款 2021 年的小体量独立游戏，发售后几个月乃至几年里催生了无数山寨品，创意总监 Wren Brier 公开反对过，也没能挡住。这类事在 eShop 上不是孤例，是常态。</p>
+<p><img src="/img/inline/nintendo-eshop-newrules-2.webp" alt="Switch 平台上的游戏阵容">
+<em>图源：IT之家《任天堂出手整治 eShop 劣质游戏，2027 年 1 月起生效》</em></p>
+<h2 id="我的担心规则越具体执行越难">我的担心：规则越具体，执行越难</h2>
+<p>说点不客气的。</p>
+<p>这份指南的问题不在于方向，而在于<strong>主观性</strong>。什么叫”没有提供有意义的游戏体验”？《和班尼特福迪一起攻克难关》那种反人类的操作算不算重复？什么叫”大量复用素材”？素材库游戏、Game Jam 作品、同人二创的边界在哪儿？</p>
+<p>Carless 自己也提了这一点，说很多标准带主观性，实际执行需要谨慎、尺度要足够具体。翻译一下：规则写得越像法律条文，执行者手里的自由裁量权就越大。</p>
+<p>另一层风险是误伤。独立开发者最怕的从来不是”没有规则”，而是”规则执行得不一致”——大厂的法务能跟任天堂慢慢谈，小团队收到一封下架邮件，可能这款游戏就没了。</p>
+<div class="callout" data-callout="warning" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></div><div class="callout-title-text">Warning</div></div><div class="callout-content"><p>2027 年 1 月 6 日之后上架的移植作品、素材库游戏、以及大量使用通用资源的项目，建议提前自查一遍商店页描述和截图，确保和实际内容一致。这一条是目前最容易踩也最容易改的。</p></div></div>
+<h2 id="最后说句公道话">最后说句公道话</h2>
+<p>过去十年，平台经济的通用剧本是”先放任增长，出了问题再补规则”。任天堂这次算是补得比较早的——毕竟 Switch 2 才刚起来，eShop 的品牌还没彻底烂掉。</p>
+<p>20 世纪 80 年代北美游戏业大崩溃，起因之一就是雅达利对第三方内容完全不设门槛，劣币把整个市场的信任度冲垮了。这话听起来遥远，但逻辑一点没过时。</p>
+<p>规则如果真能执行，受益的不会只是玩家，更是那些认认真真做了三年、然后被埋在第 400 页的独立开发者。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.ithome.com/1/041/866.htm" rel="noopener noreferrer" target="_blank">IT之家：任天堂出手整治 eShop 劣质游戏，2027 年 1 月起生效</a></li>
+<li><a href="http://m.163.com/dy/article/LE699EFL0526D8LR.html" rel="noopener noreferrer" target="_blank">3DM 游戏（网易）：任天堂向劣质游戏宣战 eShop 将限制低质游戏上架</a></li>
+<li><a href="https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop" rel="noopener noreferrer" target="_blank">Nintendo Life：Nintendo Publishes New Guidelines To Crack Down On Low-Effort ‘eSlop’</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>同一天，Switch eShop 还上架了科幻悬疑游戏《The Invincible》的 Shadow Drop 版本，无预热直接开卖。</li>
+<li>《空洞骑士：丝之歌》推送 1.1.33404 补丁，PC 版先行，Switch 1/2 版本随后跟进。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E4%BB%BB%E5%A4%A9%E5%A0%82" data-astro-cid-egg7nqdx>任天堂</a><a href="/tags/Switch%202" data-astro-cid-egg7nqdx>Switch 2</a><a href="/tags/eShop" data-astro-cid-egg7nqdx>eShop</a><a href="/tags/%E7%8B%AC%E7%AB%8B%E6%B8%B8%E6%88%8F" data-astro-cid-egg7nqdx>独立游戏</a><a href="/tags/AI%20%E7%94%9F%E6%88%90%E5%86%85%E5%AE%B9" data-astro-cid-egg7nqdx>AI 生成内容</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E4%BB%BB%E5%A4%A9%E5%A0%82%E7%BB%99%20eShop%20%E7%AB%8B%E4%BA%86%E6%96%B0%E8%A7%84%E7%9F%A9%EF%BC%9A2027%20%E5%B9%B4%E8%B5%B7%EF%BC%8C%E6%8D%A2%E7%9A%AE%E3%80%81AI%20%E5%9E%83%E5%9C%BE%E5%92%8C%E4%BB%BF%E5%86%92%E5%93%81%E5%8F%AF%E8%83%BD%E8%BF%9E%E6%90%9C%E7%B4%A2%E7%BB%93%E6%9E%9C%E9%83%BD%E8%BF%9B%E4%B8%8D%E5%8E%BB&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnintendo-eshop-eslop-rules" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E4%BB%BB%E5%A4%A9%E5%A0%82%E7%BB%99%20eShop%20%E7%AB%8B%E4%BA%86%E6%96%B0%E8%A7%84%E7%9F%A9%EF%BC%9A2027%20%E5%B9%B4%E8%B5%B7%EF%BC%8C%E6%8D%A2%E7%9A%AE%E3%80%81AI%20%E5%9E%83%E5%9C%BE%E5%92%8C%E4%BB%BF%E5%86%92%E5%93%81%E5%8F%AF%E8%83%BD%E8%BF%9E%E6%90%9C%E7%B4%A2%E7%BB%93%E6%9E%9C%E9%83%BD%E8%BF%9B%E4%B8%8D%E5%8E%BB&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnintendo-eshop-eslop-rules" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/nintendo-eshop-eslop-rules" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/nintendo-eshop-eslop-rules.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/nintendo-eshop-eslop-rules.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/sensenova-69-flash-3d-video" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元</span> </a> <a class="pn right" href="/posts/nba-dec15-sixers-fourth-loss" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>18 胜 9 负，净胜分却是 -28：76 人这一场输出了历史第一的尴尬</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a><a class="rel" href="/posts/switch2-ndsr-upscaler" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>任天堂自己撸了一套超分：Switch 2 的 NDSR 被拆包扒出来了</span> <time data-astro-cid-egg7nqdx>2026-12-10</time> </a><a class="rel" href="/posts/mh-wilds-switch2-review" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《怪物猎人：荒野》登陆 Switch 2：M 站 83 分全平台最低，但体感瞄准值回票价</span> <time data-astro-cid-egg7nqdx>2026-12-06</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#一份八条黑名单" class data-slug="一份八条黑名单" data-astro-cid-egg7nqdx>一份八条黑名单</a><a href="#处罚不止于下架" class data-slug="处罚不止于下架" data-astro-cid-egg7nqdx>处罚不止于下架</a><a href="#为什么是现在" class data-slug="为什么是现在" data-astro-cid-egg7nqdx>为什么是现在</a><a href="#我的担心规则越具体执行越难" class data-slug="我的担心规则越具体执行越难" data-astro-cid-egg7nqdx>我的担心：规则越具体，执行越难</a><a href="#最后说句公道话" class data-slug="最后说句公道话" data-astro-cid-egg7nqdx>最后说句公道话</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>
