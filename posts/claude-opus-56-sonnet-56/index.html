@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 22 日，Anthropic 同时发布 Claude Opus 5.6 与 Sonnet 5.6，API 定价一分未涨，Sonnet 5.6 还成了免费版默认模型。官方数据显示 Opus 5.6 在 FrontierCode 2.0 Main 拿到 57.6%，超过 GPT-6.3 Astra 的 44.1%；在 Artificial Analysis 智能指数上以 61 分与对手最高分持平，单任务成本却只有对手的三分之一。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/claude-opus-56-sonnet-56/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战 · 豆芽的技术博客"><meta property="og:description" content="12 月 22 日，Anthropic 同时发布 Claude Opus 5.6 与 Sonnet 5.6，API 定价一分未涨，Sonnet 5.6 还成了免费版默认模型。官方数据显示 Opus 5.6 在 FrontierCode 2.0 Main 拿到 57.6%，超过 GPT-6.3 Astra 的 44.1%；在 Artificial Analysis 智能指数上以 61 分与对手最高分持平，单任务成本却只有对手的三分之一。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/claude-opus-56-sonnet-56/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/claude-opus-56-sonnet-56-1.webp"><meta name="twitter:card" content="summary_large_image"><title>Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战","description":"12 月 22 日，Anthropic 同时发布 Claude Opus 5.6 与 Sonnet 5.6，API 定价一分未涨，Sonnet 5.6 还成了免费版默认模型。官方数据显示 Opus 5.6 在 FrontierCode 2.0 Main 拿到 57.6%，超过 GPT-6.3 Astra 的 44.1%；在 Artificial Analysis 智能指数上以 61 分与对手最高分持平，单任务成本却只有对手的三分之一。","image":"https://zhaojiale001016.github.io/img/inline/claude-opus-56-sonnet-56-1.webp","datePublished":"2026-12-22T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>Claude Opus 5.6 追平 G…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./claude-opus-56-sonnet-56.md</span> <h1 data-astro-cid-egg7nqdx>Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-22</time> <span data-astro-cid-egg7nqdx>约 10 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/claude-opus-56-sonnet-56-1.webp" alt="Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>我昨晚刷到这条消息的时候，第一反应不是”又发新模型了”，而是去翻了一下价格表。</p>
+<p>API 每 Token 定价，一分没动。Opus 5.6 输入 4 美元、输出 20 美元每百万 Token，Sonnet 5.6 是 2 美元和 10 美元——和上一代 5.5 完全一致。同时 Sonnet 5.6 直接成了 claude.ai 免费版的默认模型。</p>
+<p>模型能力在涨，价格按住不动，这套组合拳在 2026 年底的模型市场里，已经比任何跑分都更像一句宣言。</p>
+<p><img src="/img/inline/claude-opus-56-sonnet-56-1.webp" alt="Claude Opus 5.6 与 Sonnet 5.6 官方发布图"></p>
+<p><em>图源：凤凰网科技《Anthropic发布Claude Opus 5.6与Sonnet 5.6:编程与视觉能力提升，基准测试超GPT-6.3 Astra》</em></p>
+<h2 id="先看那组被反复引用的数字">先看那组被反复引用的数字</h2>
+<p>Anthropic 自己公布的对比表里，最扎眼的是编程基准。</p>
+<p><a href="https://tech.ifeng.com/c/8z3LQYFcI6C" rel="noopener noreferrer" target="_blank">FrontierCode 2.0 Main 测试</a>中，Opus 5.6 拿到 57.6%，上一代 Opus 5.5 是 47.3%；Sonnet 5.6 得到 52.1%。作为对照，OpenAI 的 GPT-6.3 Astra 是 44.1%。这一轮，两款新模型都在通用前沿模型之上。</p>
+<p>在 Artificial Analysis 的 Intelligence Index v5.1 上，Opus 5.6 用 High 推理强度拿到 61 分，与 GPT-6.3 Astra 在该测试中的最高分持平；把推理强度推到 Max，分数升到 65。Sonnet 5.6 则是 59 分，比上一代的 52 分高出 7 分。</p>
+<p>但真正让开发者社区骚动的，是成本那一行。</p>
+<p>据 <a href="https://news.qq.com/rain/a/20261222A051A200" rel="noopener noreferrer" target="_blank">SemiAnalysis 公布的 GDPx 排行榜</a>，Opus 5.6 单任务平均花费 48.36 美元，GPT-6.3 Astra 是 117.89 美元——不到一半。Anthropic 自己的口径更激进：按 Token 消耗估算，达到同等成绩的单任务成本约为对手的三分之一。</p>
+<div class="callout" data-callout="tip" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div><div class="callout-title-text">看跑分的时候建议多看一行</div></div><div class="callout-content"><p>同一个分数背后，“跑完一次要花多少钱、要重跑几次”才是工程团队真正在意的指标。这次的对比表里，Anthropic 罕见地主动把成本列进了主表。</p></div></div>
+<h2 id="官方演示里我更在意那几个没做成的">官方演示里，我更在意那几个”没做成的”</h2>
+<p>基准分数可以挑，工程演示很难藏。Anthropic 放了 14 段演示，我挑三段说。</p>
+<p>第一段是电路板设计。给模型一份工程图纸和设计规则，让它自己选元器件、设计电路、完成 PCB 布局，再按改过的规格重做。70 项检查里，Opus 5.5 五次尝试全部没过，最好成绩 56 项；Opus 5.6 有三次全部通过，另外两次只差一项。当然，Anthropic 自己标注了：这些都是仿真结果，没有真的做出板子。</p>
+<p>第二段是 144 块拼图。不给参考图，只靠浏览器里操作鼠标键盘。Opus 5.5 在限时内只放对 24 块，五次都没完赛；Opus 5.6 五次全部完成，用时 13 到 17 分钟。</p>
+<p>第三段更实用一点：540 页企业文档的核查任务，Sonnet 5.6 识别出 94% 的预设错误，上一代是 65%；模拟投行改稿，要求按红笔标注改 1048 处，Sonnet 5.6 全部改完，5.5 漏了 44 处。</p>
+<p><img src="/img/inline/claude-opus-56-sonnet-56-2.webp" alt="Opus 5.5 与 5.6 电路板设计对比：70 项检查全通过"></p>
+<p><em>图源：IT之家《Anthropic发布Claude Sonnet 5.6与Opus 5.6，增强3D建模能力》</em></p>
+<p>我个人最看重的是”设计验收”那一项：给一张设计稿和一个跑起来的 App，让模型逐项比对字体大小、色条、图标宽度，然后直接改底层代码。11 处差异修好了 10 处，最小偏差 2 像素。这件事人类做起来极其枯燥，而且几乎没有人愿意做。</p>
+<h2 id="3d-builds从生成图片到导出模型">3D Builds：从”生成图片”到”导出模型”</h2>
+<p>这次还多了一个新的 Artifact 类型，叫 3D Builds。用自然语言描述想要的东西，Claude 直接生成 3D 模型，能编辑、能分享、能导出到独立 CAD 软件里继续改。</p>
+<p>Unity 在早期测试里用它做出了蒙特利尔办公室的可实时渲染模型——Opus 5.6 需要交叉比对多个来源的数据，反复调整，同时还得把支撑这个场景的代码架构设计出来。</p>
+<p>对普通用户，这意味着 3D 打印的门槛又低了一截。对 Autodesk 这类公司，这大概是过去一年里最不想看到的演示之一。</p>
+<h2 id="发布前的那点背景音也得说">发布前的那点背景音，也得说</h2>
+<p>这次发布不太体面地撞上了一场舆论风波。</p>
+<p>12 月 18 日，Anthropic 收紧外部用户利用 Claude 开展大模型预训练研究的权限，相关请求会触发安全分类器、转交旧版模型处理，而内部研究没受同等限制。双标的质疑迅速发酵，“Declaude”的退订行动在开发者社区扩散开来。</p>
+<p>新模型于是带上了更厚的安全壳：生物安全、网络安全、密码学、预训练研究全部收得更紧，《Claude 宪章》出第二版，Anthropic 还承认 Opus 5.6 已经触及负责任扩展政策里的 CB-2 阈值，内部的下一轮主要预训练运行推迟了至少 6 周。</p>
+<p><img src="/img/inline/claude-opus-56-sonnet-56-3.webp" alt="Sonnet 5.6 对照设计稿修复 App 界面，11 处差异修好 10 处"></p>
+<p><em>图源：凤凰网科技《Anthropic发布Claude Opus 5.6与Sonnet 5.6:编程与视觉能力提升，基准测试超GPT-6.3 Astra》</em></p>
+<p>我会把这两件事放在一起看：一边把最便宜的 Sonnet 5.6 设成免费默认，一边在最高风险的领域层层加锁。这不是矛盾，是分工——用免费额度抢用户，用安全边界给自己留退路。</p>
+<h2 id="顺便看一眼同一天的另一头">顺便看一眼同一天的另一头</h2>
+<p>12 月 22 日上午，月之暗面发布 Kimi K3.2 Flash，100 万 tokens 上下文，原生支持图片和视频输入，<a href="https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1858539.shtml" rel="noopener noreferrer" target="_blank">定价每百万 token 输入 2 元、输出 8 元，命中缓存输入 0.04 元</a>，并宣布未来几周开放模型权重。</p>
+<p>同一天，OpenAI 向部分机构开放了 GPT-Ada，宣称能根据文字规格生成 64 位 RISC-V 处理器核心设计。</p>
+<p>三家在同一天出牌，但打法完全不同：OpenAI 卖”前沿能力”的稀缺性，Anthropic 卖”同等能力更便宜”，国内厂商卖”便宜且开放”。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>如果你在做 AI 编程工具或者 Agent 产品，这次真正的信号不是 57.6% 这个数字，而是<strong>Sonnet 5.6 成为免费默认模型</strong>。上一代 Sonnet 是很多团队的性价比首选，现在它的继任者被塞进了免费额度里——这意味着”用不起好模型”这个借口正在消失，接下来拼的是产品设计。</p>
+<p>另一个值得留意的细节：Sonnet 5.6 在 Claude Code 默认推理强度下，会把更多工具纳入上下文，实际使用成本比上一代高约 10%。官方给的建议是把推理强度调到 Low。这句话翻译过来是——<strong>新模型的默认值变贵了，你得自己会调</strong>。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://tech.ifeng.com/c/8z3LQYFcI6C" rel="noopener noreferrer" target="_blank">Anthropic发布Claude Opus 5.6与Sonnet 5.6：编程与视觉能力提升，基准测试超GPT-6.3 Astra - 凤凰网科技</a></li>
+<li><a href="https://news.qq.com/rain/a/20261222A051A200" rel="noopener noreferrer" target="_blank">Anthropic深夜连发两款新模型：不涨价、送额度，能否挽回退订用户？ - 腾讯新闻</a></li>
+<li><a href="http://m.toutiao.com/group/7721900717996261930/" rel="noopener noreferrer" target="_blank">Anthropic发布Claude Sonnet 5.6与Opus 5.6，增强3D建模能力 - IT之家</a></li>
+<li><a href="https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1858539.shtml" rel="noopener noreferrer" target="_blank">月之暗面Kimi K3.2 Flash发布，将上线API并开放模型权重 - 新浪财经</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>OpenAI 推出 <a href="https://tech.ifeng.com/c/8z3YddrAwXc" rel="noopener noreferrer" target="_blank">Voyager 计划</a>，首款开放模型 GPT-Ada 参与了 64 位 RISC-V 处理器核心设计。</li>
+<li>全球大模型营收榜更新：2026 年三季度 Anthropic 以 45.6% 份额登顶，OpenAI 26.8% 居次，Gemini 12.3% 第三。</li>
+<li>腾讯混元 Hy4.1 flash 启动公测，需报名获准体验。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/Anthropic" data-astro-cid-egg7nqdx>Anthropic</a><a href="/tags/Claude" data-astro-cid-egg7nqdx>Claude</a><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>大模型</a><a href="/tags/AI%E7%BC%96%E7%A8%8B" data-astro-cid-egg7nqdx>AI编程</a><a href="/tags/API%E5%AE%9A%E4%BB%B7" data-astro-cid-egg7nqdx>API定价</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=Claude%20Opus%205.6%20%E8%BF%BD%E5%B9%B3%20GPT-6.3%20Astra%EF%BC%8C%E6%88%90%E6%9C%AC%E5%8F%AA%E8%A6%81%E4%B8%89%E5%88%86%E4%B9%8B%E4%B8%80%EF%BC%9AAnthropic%20%E8%BF%99%E6%AC%A1%E6%89%93%E7%9A%84%E6%98%AF%E4%BB%B7%E6%A0%BC%E6%88%98&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fclaude-opus-56-sonnet-56" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=Claude%20Opus%205.6%20%E8%BF%BD%E5%B9%B3%20GPT-6.3%20Astra%EF%BC%8C%E6%88%90%E6%9C%AC%E5%8F%AA%E8%A6%81%E4%B8%89%E5%88%86%E4%B9%8B%E4%B8%80%EF%BC%9AAnthropic%20%E8%BF%99%E6%AC%A1%E6%89%93%E7%9A%84%E6%98%AF%E4%BB%B7%E6%A0%BC%E6%88%98&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fclaude-opus-56-sonnet-56" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/claude-opus-56-sonnet-56" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/claude-opus-56-sonnet-56.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/claude-opus-56-sonnet-56.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/denza-z-nurburgring" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市</span> </a> <a class="pn right" href="/posts/celtics-nine-streak" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>9 连胜、连续四场 35+，塔图姆把凯尔特人的队史纪录追平了：可这场球，他自己都说难看</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/anthropic-ipo-roadshow" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Anthropic 冲上纳斯达克：643 亿美元路演背后，是一张 9009 亿美元的算力欠条</span> <time data-astro-cid-egg7nqdx>2026-11-12</time> </a><a class="rel" href="/posts/gpt-6-3-astra" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>名字只加了 0.3，OpenAI 却把模型卖成了「按件计费」：GPT-6.3 Astra 的 4.4 美元</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a><a class="rel" href="/posts/time-person-of-year-amodei" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>《时代》把 2026 年度人物给了达里奥·阿莫代伊：一个喊着危险的人，正在踩油门</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#先看那组被反复引用的数字" class data-slug="先看那组被反复引用的数字" data-astro-cid-egg7nqdx>先看那组被反复引用的数字</a><a href="#官方演示里我更在意那几个没做成的" class data-slug="官方演示里我更在意那几个没做成的" data-astro-cid-egg7nqdx>官方演示里，我更在意那几个”没做成的”</a><a href="#3d-builds从生成图片到导出模型" class data-slug="3d-builds从生成图片到导出模型" data-astro-cid-egg7nqdx>3D Builds：从”生成图片”到”导出模型”</a><a href="#发布前的那点背景音也得说" class data-slug="发布前的那点背景音也得说" data-astro-cid-egg7nqdx>发布前的那点背景音，也得说</a><a href="#顺便看一眼同一天的另一头" class data-slug="顺便看一眼同一天的另一头" data-astro-cid-egg7nqdx>顺便看一眼同一天的另一头</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

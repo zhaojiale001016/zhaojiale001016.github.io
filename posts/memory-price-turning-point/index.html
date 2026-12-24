@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 14 日 DRAMeXchange 数据：16Gb DDR5 芯片现货均价从 10 月底的 61.33 美元跌到 54.833 美元，跌幅 10.6%，12 月跌势加快；DDR4 连续三周下跌。但同期 16GB DDR5 内存套装均价 244 美元，几乎没动，日本市场 64GB 套装一个月又涨了 2 万日元。跌的是现货，涨的是你货架上的价格——中间隔着两个季度的长协库存。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/memory-price-turning-point/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="DDR5 芯片跌了 10%，内存条却还在涨：这一轮存储周期的拐点，不在你想的那一层 · 豆芽的技术博客"><meta property="og:description" content="12 月 14 日 DRAMeXchange 数据：16Gb DDR5 芯片现货均价从 10 月底的 61.33 美元跌到 54.833 美元，跌幅 10.6%，12 月跌势加快；DDR4 连续三周下跌。但同期 16GB DDR5 内存套装均价 244 美元，几乎没动，日本市场 64GB 套装一个月又涨了 2 万日元。跌的是现货，涨的是你货架上的价格——中间隔着两个季度的长协库存。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/memory-price-turning-point/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/memory-price-turning-point-1.webp"><meta name="twitter:card" content="summary_large_image"><title>DDR5 芯片跌了 10%，内存条却还在涨：这一轮存储周期的拐点，不在你想的那一层 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"DDR5 芯片跌了 10%，内存条却还在涨：这一轮存储周期的拐点，不在你想的那一层","description":"12 月 14 日 DRAMeXchange 数据：16Gb DDR5 芯片现货均价从 10 月底的 61.33 美元跌到 54.833 美元，跌幅 10.6%，12 月跌势加快；DDR4 连续三周下跌。但同期 16GB DDR5 内存套装均价 244 美元，几乎没动，日本市场 64GB 套装一个月又涨了 2 万日元。跌的是现货，涨的是你货架上的价格——中间隔着两个季度的长协库存。","image":"https://zhaojiale001016.github.io/img/inline/memory-price-turning-point-1.webp","datePublished":"2026-12-14T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:数码资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>DDR5 芯片跌了 10%，内存条却还在…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./memory-price-turning-point.md</span> <h1 data-astro-cid-egg7nqdx>DDR5 芯片跌了 10%，内存条却还在涨：这一轮存储周期的拐点，不在你想的那一层</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a> <time data-astro-cid-egg7nqdx>2026-12-14</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/memory-price-turning-point-1.webp" alt="DDR5 芯片跌了 10%，内存条却还在涨：这一轮存储周期的拐点，不在你想的那一层" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>昨天有朋友问我，内存是不是要降了，要不要等等再装机。</p>
+<p>我说你先看两行数据，再决定。</p>
+<p>第一行：16Gb DDR5 芯片现货均价，从 10 月底的 61.33 美元跌到 54.833 美元，跌幅 10.6%，12 月以来跌得更明显。8Gb DDR4 现货价降到 40.32 美元，连续三周下跌。</p>
+<p>第二行：16GB DDR5 UDIMM 内存套装的平均现货价，现在 244 美元，10 月底是 241.67 美元。</p>
+<p><strong>芯片跌了 10%，内存条涨了 1%。</strong></p>
+<p>这就是 2026 年存储市场最荒诞、也最真实的一幕。</p>
+<p><img src="/img/inline/memory-price-turning-point-1.webp" alt="IDC 预测全球智能手机出货量连续两年两位数下滑">
+<em>图源：东方财富网《存储「超级周期」松动，消费电子的成本寒冬要过去了吗？》</em></p>
+<h2 id="为什么芯片跌了条子不跌">为什么芯片跌了，条子不跌</h2>
+<p>原因不复杂，但很多人不愿意接受：<strong>内存模组厂商买颗粒，走的是长期合约，不是现货。</strong></p>
+<p>你看到的 61 美元、54 美元，是散单在现货市场的成交价，一天一个样。而金士顿、威刚、海盗船这些品牌厂，签的是几个月甚至一年的长约，按季调价。</p>
+<p>所以当现货从 8 月开始崩的时候，模组厂手上还压着按当时高价买进来的颗粒。它不可能亏本卖，只能等这批库存消化完，再谈下一轮。</p>
+<p>TrendForce 的预测也很直白：2027 年第一季度传统 DRAM 合约价还会环比涨 3% 到 8%，第二季度增速放缓到个位数，下半年才可能走平。真正的实质性缓解，业内普遍认为要等到 2027 年。</p>
+<p>日本市场的数据更狠。最便宜的 32GB DDR5 套装（16GB×2），价格从约 65000 日元涨到 70000 日元，折合约 3100 元人民币；64GB 套装从 14 万涨到 16 万日元，约 7100 元——<strong>一个月涨了 2 万日元，约 900 元，涨幅 14.3%</strong>。</p>
+<p>上游在跌，下游在涨。这不是数据打架，是渠道在把过去半年高价库存的账，一笔一笔兑现在你身上。</p>
+<h2 id="这一年到底涨了多少">这一年到底涨了多少</h2>
+<p>如果你今年没装机，可能对涨幅没概念。给几个数。</p>
+<p>集邦咨询统计，2026 年一般型 DRAM 合约价：一季度环比涨 90% 到 95%，二季度涨 58% 到 63%，三季度收窄到 13% 到 18%，四季度预计再涨 10% 到 15%。<strong>全年价格接近年初的 4 倍。</strong></p>
+<p>截至 12 月 8 日，DDR5 16Gb 颗粒现货均价约 57 美元，同比上涨约 4.4 倍。</p>
+<p>这个涨幅传导到终端，就是你已经看到的样子。</p>
+<p>英国《金融时报》统计多国官方物价数据：截至 2026 年 11 月，美国电脑价格同比上涨 10.5%（同期 CPI 只涨 3.7%）；欧元区 10 月上涨 13%；加拿大上涨 10.8%；英国上涨近 8%。涨幅普遍是当地通胀的两倍以上。</p>
+<p>IDC 的预测更悲观：2026 年第四季度全球 PC 平均售价将同比上涨 34.8%，2027 年再涨 15.7%；同期出货量下降 13.9% 至约 2.55 亿台，2027 年进一步降到 2.27 亿台——<strong>2005 年以来的最低水平</strong>。</p>
+<p>手机端是一样的剧本。Counterpoint 数据，2026 年第三季度全球智能手机平均售价同比上涨 27%，达到创纪录的 442 美元；出货量同比下降 20%，2012 年以来同期最低。</p>
+<h2 id="厂商的三条路都不好走">厂商的三条路，都不好走</h2>
+<p>面对成本冲击，厂商能做的只有涨价、减产、降配。</p>
+<p>涨价撞上了换机周期的低谷。小米 2026 年三季度手机 ASP 同比上涨 39.8% 到 1486 元，出货量却同比下降约 29%。卢伟冰 12 月 10 日在发布会上直接说：「今年手机价格也的确上涨了不少，但每一个手机厂商都在承受巨额亏损。」</p>
+<p>减产的实际内容是收缩产品线。群智咨询王旭东的判断很直白：单台存储成本增量将吞噬低端产品的全部利润，1500 元以下机型的出货量会被削减。</p>
+<p>而降配，是当下用得最多、消费者感知最直接的一种。11 月 16 日发布的 OPPO Reno17 标准版，起步配置从上代 12GB+256GB 降为 8GB+256GB；REDMI Note 17 Pro 焕新版在核心硬件零改动的情况下新增 6GB+256GB 版本；华为畅享 100 系列起步内存从上代 8GB 降到 6GB。</p>
+<p>余承东 8 月说的那句话，现在看越来越像预言：「所有的手机之后可能都要大规模涨价，否则在原来的价格都是亏损销售。」</p>
+<h2 id="那到底该不该等">那到底该不该等</h2>
+<p>我的判断是：<strong>如果你现在就要用，别等；如果你能等，等到 2027 年下半年。</strong></p>
+<p>理由很简单。现货跌了 10% 是好事，但它离你的购物车还隔着两道关：一道是模组厂的长约库存，一道是渠道的定价策略。这两道关在 2027 年一季度之前基本不会松。</p>
+<p>而且这一轮涨价的根源不是需求，是 AI 数据中心对产能的挤占。三星电子执行副总裁金泰宇 9 月 29 日说，HBM 占行业 DRAM 晶圆产能的比例将从约 20% 升至 2027 年的近 30%。TrendForce 测算，HBM 单位晶圆消耗约为常规 DRAM 的 3 倍，按位元产出计却只贡献约 13%——原本能给手机、PC 用的常规 DRAM 产能，就这样被挤没了。</p>
+<p>新建晶圆厂从建设到量产要 18 到 24 个月，主要设备交期已经拉长到原来的 1.5 到 2 倍。美光、三星的新增有效供给，实际指向 2028 年之后。</p>
+<p>所以别把这次的 10% 当成拐点。它只是现货市场第一次承认「涨不动了」，而合约市场和零售市场，还没到认账的时候。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://g.pconline.com.cn/x/2187/21874370.html" rel="noopener noreferrer" target="_blank">快科技：DDR5 芯片暴跌 10%！内存条却越卖越贵：64GB 单月又涨 900 元</a></li>
+<li><a href="http://m.163.com/dy/article/LE3PU0FB05198CJN.html" rel="noopener noreferrer" target="_blank">财联社：DDR5 芯片现货价格下跌近 10%，但零售市场尚未同步降温</a></li>
+<li><a href="https://caifuhao.eastmoney.com/news/20261214081508336563870" rel="noopener noreferrer" target="_blank">东方财富网：存储「超级周期」松动，消费电子的成本寒冬要过去了吗？</a></li>
+<li><a href="http://m.163.com/dy/article/LE435O820534A4SC.html" rel="noopener noreferrer" target="_blank">界面新闻：AI 算力挤占存储产能，全球多国电脑价格涨幅超 10%</a></li>
+</ul>
+<div class="callout" data-callout="warning" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></div><div class="callout-title-text">一句话提醒</div></div><div class="callout-content"><p>内存条别囤。现货已经连续六周下跌，部分 DDR4 颗粒现货价甚至跌破了合约价——上一次出现这个信号是 2018 年 6 月，三个月后 PC DRAM 合约价正式转跌。「囤条等涨」这个逻辑，这个月已经失效了。</p></div></div> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%86%85%E5%AD%98" data-astro-cid-egg7nqdx>内存</a><a href="/tags/DRAM" data-astro-cid-egg7nqdx>DRAM</a><a href="/tags/%E5%AD%98%E5%82%A8%E6%B6%A8%E4%BB%B7" data-astro-cid-egg7nqdx>存储涨价</a><a href="/tags/DIY%E8%A3%85%E6%9C%BA" data-astro-cid-egg7nqdx>DIY装机</a><a href="/tags/%E6%B6%88%E8%B4%B9%E7%94%B5%E5%AD%90" data-astro-cid-egg7nqdx>消费电子</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=DDR5%20%E8%8A%AF%E7%89%87%E8%B7%8C%E4%BA%86%2010%25%EF%BC%8C%E5%86%85%E5%AD%98%E6%9D%A1%E5%8D%B4%E8%BF%98%E5%9C%A8%E6%B6%A8%EF%BC%9A%E8%BF%99%E4%B8%80%E8%BD%AE%E5%AD%98%E5%82%A8%E5%91%A8%E6%9C%9F%E7%9A%84%E6%8B%90%E7%82%B9%EF%BC%8C%E4%B8%8D%E5%9C%A8%E4%BD%A0%E6%83%B3%E7%9A%84%E9%82%A3%E4%B8%80%E5%B1%82&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fmemory-price-turning-point" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=DDR5%20%E8%8A%AF%E7%89%87%E8%B7%8C%E4%BA%86%2010%25%EF%BC%8C%E5%86%85%E5%AD%98%E6%9D%A1%E5%8D%B4%E8%BF%98%E5%9C%A8%E6%B6%A8%EF%BC%9A%E8%BF%99%E4%B8%80%E8%BD%AE%E5%AD%98%E5%82%A8%E5%91%A8%E6%9C%9F%E7%9A%84%E6%8B%90%E7%82%B9%EF%BC%8C%E4%B8%8D%E5%9C%A8%E4%BD%A0%E6%83%B3%E7%9A%84%E9%82%A3%E4%B8%80%E5%B1%82&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fmemory-price-turning-point" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/memory-price-turning-point" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/memory-price-turning-point.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/memory-price-turning-point.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nio-et5t-new-teaser" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>5 米车长、900V、三激光雷达：蔚来把 ET5T 从中型车一口气做成了中大型</span> </a> <a class="pn right" href="/posts/vivo-s70-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>vivo S70 系列发布：8000mAh 塞进 7.99mm，全系押注「闪光 Live」，国补后 2899 元起</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/rtx50-price-crash-analysis" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>RTX 5080 九天跌回 1.4 万：显卡这轮过山车，跌下去的是价格，跌不掉的是溢价</span> <time data-astro-cid-egg7nqdx>2026-11-05</time> </a><a class="rel" href="/posts/pico-space-pro-presale" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>PICO Space Pro 今天 11 点开预售：15999 元起，卖断货的 MR 头显产能还在爬坡</span> <time data-astro-cid-egg7nqdx>2026-12-06</time> </a><a class="rel" href="/posts/xiaomi18-dec-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>小米 18 官宣：本月发布，影像要全面 Pro；但更该关心的是那波涨价</span> <time data-astro-cid-egg7nqdx>2026-12-04</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#为什么芯片跌了条子不跌" class data-slug="为什么芯片跌了条子不跌" data-astro-cid-egg7nqdx>为什么芯片跌了，条子不跌</a><a href="#这一年到底涨了多少" class data-slug="这一年到底涨了多少" data-astro-cid-egg7nqdx>这一年到底涨了多少</a><a href="#厂商的三条路都不好走" class data-slug="厂商的三条路都不好走" data-astro-cid-egg7nqdx>厂商的三条路，都不好走</a><a href="#那到底该不该等" class data-slug="那到底该不该等" data-astro-cid-egg7nqdx>那到底该不该等</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 12 日《流放之路 2》结束抢先体验转免费，Steam 峰值 573,331 人，差 5,238 人就追平 2024 年抢先体验首日。GGG 老板说过希望破 100 万。免费能拉来多少人，和能留下多少人，本来就不是同一个问题。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/poe2-1-0-free-launch/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="等了两年，流放之路 2 终于免费了：57.3 万人同时在线，却没打破自己两年前的纪录 · 豆芽的技术博客"><meta property="og:description" content="12 月 12 日《流放之路 2》结束抢先体验转免费，Steam 峰值 573,331 人，差 5,238 人就追平 2024 年抢先体验首日。GGG 老板说过希望破 100 万。免费能拉来多少人，和能留下多少人，本来就不是同一个问题。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/poe2-1-0-free-launch/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/poe2-1-0-free-launch-1.webp"><meta name="twitter:card" content="summary_large_image"><title>等了两年，流放之路 2 终于免费了：57.3 万人同时在线，却没打破自己两年前的纪录 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"等了两年，流放之路 2 终于免费了：57.3 万人同时在线，却没打破自己两年前的纪录","description":"12 月 12 日《流放之路 2》结束抢先体验转免费，Steam 峰值 573,331 人，差 5,238 人就追平 2024 年抢先体验首日。GGG 老板说过希望破 100 万。免费能拉来多少人，和能留下多少人，本来就不是同一个问题。","image":"https://zhaojiale001016.github.io/img/inline/poe2-1-0-free-launch-1.webp","datePublished":"2026-12-13T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>等了两年，流放之路 2 终于免费了：57…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./poe2-1-0-free-launch.md</span> <h1 data-astro-cid-egg7nqdx>等了两年，流放之路 2 终于免费了：57.3 万人同时在线，却没打破自己两年前的纪录</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-13</time> <span data-astro-cid-egg7nqdx>约 5 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/poe2-1-0-free-launch-1.webp" alt="等了两年，流放之路 2 终于免费了：57.3 万人同时在线，却没打破自己两年前的纪录" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>2024 年 12 月，想进瓦尔克拉斯得先掏 30 美元。2026 年 12 月 12 日凌晨三点，这道门槛被搬走了——《流放之路 2》正式结束抢先体验，全平台免费。</p>
+<p>我盯着 SteamDB 的曲线看了一整天。开服那一刻的峰值是 32.7 万，真正的高点出现在一天之后：573,331。</p>
+<p><img src="/img/inline/poe2-1-0-free-launch-1.webp" alt="流放之路 2 官方商店主视觉">
+<em>图源：Steam 商店页《Path of Exile 2》</em></p>
+<h2 id="差-5238-人差的是什么">差 5,238 人，差的是什么</h2>
+<p>2024 年 12 月抢先体验首日，《流放之路 2》Steam 同时在线峰值是 578,569。这次 1.0 的 573,331，离那个数字只差 5,238 人。</p>
+<p>听起来像”差一点点就破纪录”，但我觉得这个”差一点点”才是真信息。</p>
+<p>抢先体验那天，玩家付了 30 美元，是”我认定这游戏值得赌一把”的人。免费那天，来的是所有人——白嫖的、刷短视频来的、两年前嫌贵没买的。理论上盘子大几倍，峰值却只是打平。</p>
+<p><img src="/img/inline/poe2-1-0-free-launch-2.webp" alt="流放之路 2 商店封面">
+<em>图源：Steam 商店页《Path of Exile 2》</em></p>
+<p>原因不难猜。开服前光挂在登录界面的就有 200,946 人，有玩家反馈要排一小时，前面还压着两万三千人。服务器能扛住 57 万在线，已经是 GGG 这两年最成功的一次运维，但它也把”进不来的人”挡在了统计口径外。</p>
+<p>更有意思的是 GGG 负责人 Jonathan 罗杰斯 11 月放的话：希望正式上线后 Steam 峰值能过 100 万。现在离这个目标还差 43 万，而 1.0 的第一个周末才刚开始。</p>
+<h2 id="36-万词的补丁和两个新职业">3.6 万词的补丁，和两个新职业</h2>
+<p>这次更新不是”改个名收工”。1.0 补上了战役的最后两幕：重返奥瑞亚，24 个新区域、18 个新 Boss，主线故事终于闭环。对于从 2024 年就在等”完整版”的老玩家，这是唯一必须回来的理由。</p>
+<p>两个新职业的分量更重。</p>
+<p>决斗者是系列第一次真正的”剑士”，核心是站姿系统：招架成功进血姿态，敌人开始流血；打晕敌人进沙姿态，攻击甩出沙盘。“骑士”升华还能带个跟班替你背装备。</p>
+<p>暗影走的是另一条路：潜行接近、匕首起手、陷阱收尾。八种陷阱按投掷顺序互相引爆，冰冻接火、毒气接冲击，布陷阱的顺序本身就是一套 build。操作门槛不低，IGN 的前瞻里编辑自己也承认死了好几次。</p>
+<p><img src="/img/inline/poe2-1-0-free-launch-3.webp" alt="流放之路 2 商店页头图">
+<em>图源：Steam 商店页《Path of Exile 2》</em></p>
+<p>新赛季”瓦尔克拉斯征服者”把 ARPG 往策略方向推了一把：建要塞、招兵、打 23 场仗、最多指挥 1000 个单位。再加上 40 件新传奇、被动树 500 多个节点重做，官方那份补丁说明有 3.6 万个词。</p>
+<p>官方也承认，1.0 就是要收拾前两年那些”百万伤害一发秒 Boss”的怪东西，近战被普遍加速，辅助宝石被精简。翻译一下：他们希望玩家算的是构筑，不是算术。</p>
+<h2 id="免费不是终点是换了一种活法">免费不是终点，是换了一种活法</h2>
+<p>免费之后 GGG 靠什么赚钱？赞助包、外观、仓库页。这套模式他们在一代跑了十三年，很熟。</p>
+<p>但免费也有副作用：流失更无情。付了 30 美元的人，体验一般也会安慰自己”钱没白花”；免费进来的人，卡关两小时就卸载了，连差评都懒得写。所以真正的考题不在首发峰值，而在 12 月底那个数字还剩多少。</p>
+<p>跟暗黑 4 反复靠赛季和资料片拉回流比，流放之路 2 的优势一直很朴素：构筑深度、词条自由度、新赛季真的像换了个游戏。劣势也朴素：上手曲线陡、后期吃时间。</p>
+<p>我给这次 1.0 的判断是：内容够诚意，商业模型换了个更聪明的壳，但”破百万”这种目标，GGG 大概率还得靠第一个赛季的中期更新去够。</p>
+<p>至于现在要不要入——如果你玩过暗黑、玩过最后纪元，想要一个能让你翻攻略翻到凌晨三点的构筑游戏，这版本是两年来最合适的入场点，而且不要钱。唯一的成本是你可能会失去这个周末。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://pathofexile2.com/news/93" rel="noopener noreferrer" target="_blank">Path of Exile 2: 1.0 Full Release FAQ（官方）</a></li>
+<li><a href="http://news.qq.com/rain/a/20261212A0GFNZ00" rel="noopener noreferrer" target="_blank">《流放之路2》正式版免费上线，Steam 同时在线峰值达 57.3 万（腾讯新闻）</a></li>
+<li><a href="http://finance.sina.cn/2026-12-12/detail-inkcvyhn5421022.d.html" rel="noopener noreferrer" target="_blank">流放之路2 1.0 正式上线，Steam 峰值在线超 32.7 万创系列新高（新浪财经）</a></li>
+<li><a href="https://c.m.163.com/news/a/LDML2N7L05527PMU.html" rel="noopener noreferrer" target="_blank">流放之路2明日正式上线 1.0 补丁说明长达 3.6 万词（网易）</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E6%B5%81%E6%94%BE%E4%B9%8B%E8%B7%AF2" data-astro-cid-egg7nqdx>流放之路2</a><a href="/tags/PathOfExile" data-astro-cid-egg7nqdx>PathOfExile</a><a href="/tags/ARPG" data-astro-cid-egg7nqdx>ARPG</a><a href="/tags/Steam" data-astro-cid-egg7nqdx>Steam</a><a href="/tags/%E5%85%8D%E8%B4%B9%E6%B8%B8%E6%88%8F" data-astro-cid-egg7nqdx>免费游戏</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E7%AD%89%E4%BA%86%E4%B8%A4%E5%B9%B4%EF%BC%8C%E6%B5%81%E6%94%BE%E4%B9%8B%E8%B7%AF%202%20%E7%BB%88%E4%BA%8E%E5%85%8D%E8%B4%B9%E4%BA%86%EF%BC%9A57.3%20%E4%B8%87%E4%BA%BA%E5%90%8C%E6%97%B6%E5%9C%A8%E7%BA%BF%EF%BC%8C%E5%8D%B4%E6%B2%A1%E6%89%93%E7%A0%B4%E8%87%AA%E5%B7%B1%E4%B8%A4%E5%B9%B4%E5%89%8D%E7%9A%84%E7%BA%AA%E5%BD%95&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fpoe2-1-0-free-launch" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E7%AD%89%E4%BA%86%E4%B8%A4%E5%B9%B4%EF%BC%8C%E6%B5%81%E6%94%BE%E4%B9%8B%E8%B7%AF%202%20%E7%BB%88%E4%BA%8E%E5%85%8D%E8%B4%B9%E4%BA%86%EF%BC%9A57.3%20%E4%B8%87%E4%BA%BA%E5%90%8C%E6%97%B6%E5%9C%A8%E7%BA%BF%EF%BC%8C%E5%8D%B4%E6%B2%A1%E6%89%93%E7%A0%B4%E8%87%AA%E5%B7%B1%E4%B8%A4%E5%B9%B4%E5%89%8D%E7%9A%84%E7%BA%AA%E5%BD%95&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fpoe2-1-0-free-launch" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/poe2-1-0-free-launch" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/poe2-1-0-free-launch.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/poe2-1-0-free-launch.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/huawei-trillion-ascend-million" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>华为第一次摸到万亿：8914 亿那个峰值，用了六年才被跨过去</span> </a> <a class="pn right" href="/posts/nba-dec13-sixers-slide" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>东部第一三连败、骑士被自家球迷嘘、雄鹿 5 胜 21 负：12 月 13 日 NBA，排名比比赛好看</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/phantom-blade-zero-month" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>《影之刃零》满月复盘 + TGA 玩家之声提名：国产 3A 终于进了主流榜单</span> <time data-astro-cid-egg7nqdx>2026-12-01</time> </a><a class="rel" href="/posts/switch2-3a-port-quality" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完</span> <time data-astro-cid-egg7nqdx>2026-12-23</time> </a><a class="rel" href="/posts/switch2-mac-nxnative" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头</span> <time data-astro-cid-egg7nqdx>2026-12-22</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#差-5238-人差的是什么" class data-slug="差-5238-人差的是什么" data-astro-cid-egg7nqdx>差 5,238 人，差的是什么</a><a href="#36-万词的补丁和两个新职业" class data-slug="36-万词的补丁和两个新职业" data-astro-cid-egg7nqdx>3.6 万词的补丁，和两个新职业</a><a href="#免费不是终点是换了一种活法" class data-slug="免费不是终点是换了一种活法" data-astro-cid-egg7nqdx>免费不是终点，是换了一种活法</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

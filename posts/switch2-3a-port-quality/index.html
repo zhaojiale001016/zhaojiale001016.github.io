@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="有玩家因为《刺客信条：影》的 Switch 2 版体验，宣布以后只买独占。这款开放世界大作在 Switch 2 上目标 30 帧，大战场面会跌到 20 帧，底座最高 640P，掌机低到 420P。另一边，民间的《只狼》静态重编译项目在真机上跑出了底座 1080P 60 帧——同一台机器，两种答案。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/switch2-3a-port-quality/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完 · 豆芽的技术博客"><meta property="og:description" content="有玩家因为《刺客信条：影》的 Switch 2 版体验，宣布以后只买独占。这款开放世界大作在 Switch 2 上目标 30 帧，大战场面会跌到 20 帧，底座最高 640P，掌机低到 420P。另一边，民间的《只狼》静态重编译项目在真机上跑出了底座 1080P 60 帧——同一台机器，两种答案。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/switch2-3a-port-quality/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/switch2-3a-port-quality-3.webp"><meta name="twitter:card" content="summary_large_image"><title>Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完","description":"有玩家因为《刺客信条：影》的 Switch 2 版体验，宣布以后只买独占。这款开放世界大作在 Switch 2 上目标 30 帧，大战场面会跌到 20 帧，底座最高 640P，掌机低到 420P。另一边，民间的《只狼》静态重编译项目在真机上跑出了底座 1080P 60 帧——同一台机器，两种答案。","image":"https://zhaojiale001016.github.io/img/inline/switch2-3a-port-quality-3.webp","datePublished":"2026-12-23T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>Switch 2 上《刺客信条：影》掉到…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./switch2-3a-port-quality.md</span> <h1 data-astro-cid-egg7nqdx>Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-23</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/switch2-3a-port-quality-3.webp" alt="Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>一条 Reddit 帖子把话说得很绝：“从现在开始，我在 Switch 上只会买独占游戏了。”</p>
+<p>发帖人 Gimmesoosh 吐槽的是 Switch 2 版《刺客信条：影》。他的原话是，这体验跟当年 Switch 版《巫师3》那场灾难是一个水平，而这种在他眼里”几乎没法玩”的东西，卖将近 60 欧元。</p>
+<h2 id="640p-和-20-帧是这台机器真实的账">640P 和 20 帧，是这台机器真实的账</h2>
+<p>据<a href="https://wap.gamersky.com/news/Content-2277977.html" rel="noopener noreferrer" target="_blank">游民星空的报道</a>，育碧魁北克为了让弥助和奈绪江的冒险在 Switch 2 上跑到 30 帧，做了不少取舍：底座模式渲染分辨率最高 640P，掌机模式可能低到 420P，远景显示距离被砍，部分大规模战斗场景的帧率会掉到 20 帧。</p>
+<p>数字摆在这儿，讨论空间其实不大。Switch 2 比初代强，这没错，但跟 PS5、Xbox Series 之间还隔着一大截。把一款为后者设计的开放世界游戏塞进掌机功耗预算里，要么砍分辨率，要么砍画质，要么砍帧率，育碧三样都砍了一点。</p>
+<p><img src="/img/inline/switch2-3a-port-quality-2.webp" alt="《刺客信条：影》的弥助，这类高精度角色模型对掌机是硬负担"></p>
+<p><em>图源：游民星空《NS2移植质量太烂劝退玩家！以后只买独占了》</em></p>
+<p>评论区也不是一边倒。不少人搬出《赛博朋克2077》的 Switch 2 版反驳——那款被普遍认为是移植上的技术成功。同一台机器，差别这么大，说明问题不全在硬件，也在工期、预算和移植团队的取舍。</p>
+<p>2026 年 Switch 2 上的 3A 名单其实不算短：《最终幻想7 重制版 Intergrade》1 月 22 日登陆，《重生》几个月后跟上，SE 还确认三部曲终章《最终幻想7 启示》2027 年 4 月 8 日发售、Switch 2 版同步；《艾尔登法环》的褪色者版因为”需要进一步调整性能”从 2025 年延到 2026 年 8 月 28 日才上。</p>
+<div class="callout" data-callout="tip" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div><div class="callout-title-text">Tip</div></div><div class="callout-content"><p>判断一个 Switch 2 移植值不值，别看宣传片的底座模式。看三个数：掌机模式分辨率、大战场面帧率、进游戏的加载时长。这三个数决定了它是”能玩”还是”能看”。</p></div></div>
+<h2 id="民间的只狼反倒跑出了-1080p-60-帧">民间的《只狼》，反倒跑出了 1080P 60 帧</h2>
+<p>同一天流出的另一段视频，把话题拧到了另一个方向。</p>
+<p><a href="https://m.18183.com/news/yxxw/202612/9277035.html" rel="noopener noreferrer" target="_blank">18183 的报道</a>说，《只狼：影逝二度》在一台真实的 Switch 2 上原生运行，底座模式 1080P 60 帧，而且没超频，用的就是底座默认频率。项目作者的评价是：Switch 2 的硬件”很有前景”，“能带动 PS5 级别的游戏”。</p>
+<p><img src="/img/inline/switch2-3a-port-quality-1.webp" alt="民间移植版《只狼》在 Switch 2 上运行"></p>
+<p><em>图源：18183游戏网《〈只狼〉Switch 2原生运行视频流出：1080p 60帧》</em></p>
+<p>技术路线值得说一句。这不是原生移植，是静态重编译：先把 PS4 版的 x86-64 代码转成 C，再针对 Switch 2 的 Arm 处理器编译；图形指令走 shadPS4 的视频核心转成 Vulkan，音频用 ATRAC9 解码。它还复用了《血源诅咒》Switch 2 项目攒下的整套基础设施——同一套重编译方案、同一套启动器，构建得在 Mac 或 Linux 上做，Windows 要过 WSL。</p>
+<p><img src="/img/inline/switch2-3a-port-quality-3.webp" alt="《刺客信条：影》这类大世界场景，最吃带宽和填充率"></p>
+<p><em>图源：游民星空《NS2移植质量太烂劝退玩家！以后只买独占了》</em></p>
+<p>但我得泼盆冷水：这两件事不能直接对比。</p>
+<p>民间的项目只对”能跑起来”负责。没有认证流程，没有存档兼容，没有线上服务，没有多语言适配，也没有客服。它现在甚至还没公开发布——作者卡在栈溢出导致的死机上，原话是”抱歉，目前还不能公开发布”。他还在评论区里说，《漫威蜘蛛侠》（2018）因为一堆问题悬着，《神秘海域4》则确定会来。</p>
+<p>官方移植要背的是一整套商业责任。所以”民间 1080P 60 帧”证明的是硬件有这个潜力，不是”育碧偷懒”。</p>
+<p>可它也确实证明了另一件事：640P 不是物理定律。当同人团队用重编译加转译，在一台掌机上把一款 2019 年的 FromSoftware 作品跑到 1080P 60 帧，问题就更像是”这笔账划不划算”，而不是”能不能做到”。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>Switch 2 的定位从来不是”能跑 3A”，是”能在掌上跑一个还行的 3A”。这个”还行”的底线，现在被《刺客信条：影》压到了 640P / 20 帧，玩家不满意是应该的。</p>
+<p>短期看，我会这么买：第一方独占闭眼入，第三方 3A 等评测、等补丁、等打折。任天堂的硬件账本不会因为一条 Reddit 帖子改写，但玩家的钱包会。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li>《黄昏血族》主题限定 Switch 2 主机 12 月 23 日在日本亚马逊、乐天图书开启预约，含税 62979 日元（约 2605 元），2027 年 3 月 18 日发售，套装不含游戏本体。<a href="http://www.gamersky.com/news/202612/2278439.shtml" rel="noopener noreferrer" target="_blank">来源</a></li>
+<li>《智龙迷城》系列新作《TASK BAR &#x26; DRAGONS》今天在 Steam 开抢先体验，桌面常驻放置防御，本体免费。<a href="http://m.163.com/dy/article/LERK3OG80526D8LR.html" rel="noopener noreferrer" target="_blank">来源</a></li>
+<li>Switch 2 版《塞尔达传说：时之笛》重制版发售约六周后首次降价，亚马逊实体版 60 美元（原价 69.99）。<a href="https://www.9game.cn/news/12308056.html" rel="noopener noreferrer" target="_blank">来源</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://wap.gamersky.com/news/Content-2277977.html" rel="noopener noreferrer" target="_blank">NS2移植质量太烂劝退玩家！以后只买独占了 — 游民星空</a></li>
+<li><a href="https://m.18183.com/news/yxxw/202612/9277035.html" rel="noopener noreferrer" target="_blank">《只狼》Switch 2原生运行视频流出：1080p 60帧 — 18183游戏网</a></li>
+<li><a href="https://m.163.com/dy/article/LERORGFK0526D8LR.html" rel="noopener noreferrer" target="_blank">《只狼：影逝二度》Switch 2民间移植可跑60帧 — 3DM游戏</a></li>
+<li><a href="http://www.gamersky.com/news/202612/2278439.shtml" rel="noopener noreferrer" target="_blank">宫崎英高新作限定新机预购开启 — 游民星空</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/Switch%202" data-astro-cid-egg7nqdx>Switch 2</a><a href="/tags/%E5%88%BA%E5%AE%A2%E4%BF%A1%E6%9D%A1%E5%BD%B1" data-astro-cid-egg7nqdx>刺客信条影</a><a href="/tags/%E5%8F%AA%E7%8B%BC" data-astro-cid-egg7nqdx>只狼</a><a href="/tags/%E7%A7%BB%E6%A4%8D" data-astro-cid-egg7nqdx>移植</a><a href="/tags/%E5%B8%A7%E7%8E%87" data-astro-cid-egg7nqdx>帧率</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=Switch%202%20%E4%B8%8A%E3%80%8A%E5%88%BA%E5%AE%A2%E4%BF%A1%E6%9D%A1%EF%BC%9A%E5%BD%B1%E3%80%8B%E6%8E%89%E5%88%B0%2020%20%E5%B8%A7%E3%80%81%E6%8E%8C%E6%9C%BA%20420P%EF%BC%9A3A%20%E7%A7%BB%E6%A4%8D%E8%BF%99%E9%81%93%E9%A2%98%EF%BC%8C%E4%BB%BB%E5%A4%A9%E5%A0%82%E8%BF%98%E6%B2%A1%E7%AD%94%E5%AE%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-3a-port-quality" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=Switch%202%20%E4%B8%8A%E3%80%8A%E5%88%BA%E5%AE%A2%E4%BF%A1%E6%9D%A1%EF%BC%9A%E5%BD%B1%E3%80%8B%E6%8E%89%E5%88%B0%2020%20%E5%B8%A7%E3%80%81%E6%8E%8C%E6%9C%BA%20420P%EF%BC%9A3A%20%E7%A7%BB%E6%A4%8D%E8%BF%99%E9%81%93%E9%A2%98%EF%BC%8C%E4%BB%BB%E5%A4%A9%E5%A0%82%E8%BF%98%E6%B2%A1%E7%AD%94%E5%AE%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-3a-port-quality" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/switch2-3a-port-quality" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/switch2-3a-port-quality.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/switch2-3a-port-quality.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/thunder-15-14-reality-check" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>15 胜 14 负、西部第十：雷霆掉队这件事，怪不到 SGA 那 27 投 10 中头上</span> </a> <a class="pn right" href="/posts/nodejs27-annual-cadence" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>Node.js 27 把一年两版改成一年一版：LTS 人人有份，代价是 Alpha 里 API 随时会变</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/switch2-mac-nxnative" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头</span> <time data-astro-cid-egg7nqdx>2026-12-22</time> </a><a class="rel" href="/posts/nintendo-eshop-eslop-rules" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去</span> <time data-astro-cid-egg7nqdx>2026-12-15</time> </a><a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#640p-和-20-帧是这台机器真实的账" class data-slug="640p-和-20-帧是这台机器真实的账" data-astro-cid-egg7nqdx>640P 和 20 帧，是这台机器真实的账</a><a href="#民间的只狼反倒跑出了-1080p-60-帧" class data-slug="民间的只狼反倒跑出了-1080p-60-帧" data-astro-cid-egg7nqdx>民间的《只狼》，反倒跑出了 1080P 60 帧</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="开源项目 nxnative 的 Switch 2 兼容清单扩到 68 款，两代 Switch 累计测试 684 款。它不模拟主机 CPU，而是把任天堂系统服务和英伟达图形调用翻译到苹果 Metal 上，让游戏在 Apple Silicon 原生执行。《马力欧卡丁车世界》在 M6 上稳定 60 帧，《超级马力欧银河2》Switch 2 版原生 1080p 60 帧，但《刺客信条：影》开场不到 15 帧。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/switch2-mac-nxnative/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头 · 豆芽的技术博客"><meta property="og:description" content="开源项目 nxnative 的 Switch 2 兼容清单扩到 68 款，两代 Switch 累计测试 684 款。它不模拟主机 CPU，而是把任天堂系统服务和英伟达图形调用翻译到苹果 Metal 上，让游戏在 Apple Silicon 原生执行。《马力欧卡丁车世界》在 M6 上稳定 60 帧，《超级马力欧银河2》Switch 2 版原生 1080p 60 帧，但《刺客信条：影》开场不到 15 帧。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/switch2-mac-nxnative/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/switch2-mac-nxnative-1.webp"><meta name="twitter:card" content="summary_large_image"><title>不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头","description":"开源项目 nxnative 的 Switch 2 兼容清单扩到 68 款，两代 Switch 累计测试 684 款。它不模拟主机 CPU，而是把任天堂系统服务和英伟达图形调用翻译到苹果 Metal 上，让游戏在 Apple Silicon 原生执行。《马力欧卡丁车世界》在 M6 上稳定 60 帧，《超级马力欧银河2》Switch 2 版原生 1080p 60 帧，但《刺客信条：影》开场不到 15 帧。","image":"https://zhaojiale001016.github.io/img/inline/switch2-mac-nxnative-1.webp","datePublished":"2026-12-22T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:游戏资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>不用模拟器，Mac 直接跑 Switch…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./switch2-mac-nxnative.md</span> <h1 data-astro-cid-egg7nqdx>不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B8%B8%E6%88%8F%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>游戏资讯</a> <time data-astro-cid-egg7nqdx>2026-12-22</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/switch2-mac-nxnative-1.webp" alt="不用模拟器，Mac 直接跑 Switch 2 游戏：nxnative 已测 68 款，但这门手艺还不能上头" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>模拟器这条路，被任天堂的法务部堵了很多年。nxnative 干脆换了个问法：既然 Switch 2 和苹果自研芯片都是 Arm 架构，<strong>为什么还要模拟 CPU？</strong></p>
+<p>这个问题问出来，答案就摆在眼前了——把指令直接交给苹果芯片跑，剩下的系统服务、图形接口，一项一项重写。</p>
+<h2 id="68-款-switch-2-游戏684-款两代机型">68 款 Switch 2 游戏，684 款两代机型</h2>
+<p>12 月 21 日，<a href="http://m.toutiao.com/group/7721544089811845651/" rel="noopener noreferrer" target="_blank">IT之家报道</a>了这个开源项目的进展：GitHub 仓库里列出的 Switch 2 游戏测试清单已经扩到 68 款，包括《马力欧卡丁车世界》《森喜刚蕉力全开》《超级马力欧银河2》Switch 2 版；社区维护的兼容性追踪站则显示，两代 Switch 累计已测试 684 款。</p>
+<p>最新加入的是育碧的《星球大战：亡命之徒》——这游戏至今没有官方 macOS 版本。也就是说，Mac 用户第一次能在自己的机器上玩到它。</p>
+<p><img src="/img/inline/switch2-mac-nxnative-1.webp" alt="《马力欧卡丁车世界》在 MacBook 上原生运行"></p>
+<p><em>图源：Notebookcheck《Nintendo Switch 2 compatibility on Mac expands to 68 tested games》</em></p>
+<h2 id="实测成绩单好的很好差的很难看">实测成绩单：好的很好，差的很难看</h2>
+<p>开发者公布的测试数据里，我把能跑的挑出来：</p>
+<p><strong>《马力欧卡丁车世界》</strong>：M6 芯片、16GB 内存的 Mac，蘑菇杯第一场比赛稳定 60fps。这是最理想的情况，赛道固定、场景封闭。</p>
+<p><strong>《森喜刚蕉力全开》</strong>：M4 Pro 上多轮 5 分钟测试，大多数时候 60fps，复杂场景会短时间跌到 30fps。M4 Pro 是两代前的芯片，这个表现算超出预期。</p>
+<p><strong>《超级马力欧银河2》Switch 2 版</strong>：12 月 20 日新加入，M6 上第一个可玩关卡全程原生 1080p、60fps。</p>
+<p><strong>《刺客信条：影》</strong>：同样是 M6，开场京都场景平均帧率不到 15fps。基本没法玩。</p>
+<p><strong>《星球大战：亡命之徒》</strong>：M6 上开场 3D 场景约 30fps，和育碧给 Switch 2 版定的目标帧率一致。但画质还没做对比。</p>
+<p>这份清单最诚实的地方在于，它把”跑不动”的也放上去了。15 帧的 3A 大作，比任何宣传语都更能说明技术边界在哪。</p>
+<h2 id="难的不是指令是图形">难的不是指令，是图形</h2>
+<p>Switch 2 和 Apple Silicon Mac 都跑 Arm 指令，这件事解决了”执行”的问题。但 Switch 2 的 GPU 是英伟达的，Mac 是苹果自己的。</p>
+<p>所以 nxnative 要做的第二件事，是把游戏的图形渲染管线翻译到 Metal 上。举个具体的例子：在 Mac 上跑《艾尔登法环 褪色者版》，它用苹果的 MetalFX 超分辨率替代了英伟达的 DLSS。</p>
+<p>更细的活是着色器。《星球大战：亡命之徒》里，开发者最初跳过了一部分光线追踪效果，后来把游戏全部 150 个内联光线查询着色器都翻译并编译通过了。</p>
+<p>这不是”打个补丁”的量级。一个 3A 游戏里的着色器动辄上千个，每个都要手工适配。</p>
+<h2 id="门槛你得像开发者一样用电脑">门槛：你得像开发者一样用电脑</h2>
+<p>nxnative 提供了带图形界面的 macOS 应用，但别指望双击就能玩。</p>
+<p>游戏文件得自己准备——这一条基本把大多数人挡在门外。系统要求 macOS 26.6 及以上，同时得装 Xcode 27.0 或更高版本，<strong>首次编译耗时 30 到 60 分钟</strong>。</p>
+<p>想查某款游戏能不能跑，可以去支持搜索的兼容性数据库看已测试的版本、性能数据和已知问题。</p>
+<p><img src="/img/inline/switch2-mac-nxnative-3.webp" alt="任天堂 12 月 Switch 2 新作阵容"></p>
+<p><em>图源：Notebookcheck《Nintendo Switch 2: Alle neuen Spiele und Releases im Dezember 2026》</em></p>
+<h2 id="我的判断这是技术可行不是可以入坑">我的判断：这是”技术可行”，不是”可以入坑”</h2>
+<p>先说结论：<strong>如果你只是想玩，现在还不是时候。</strong></p>
+<p>理由有三个。</p>
+<p>第一，法律风险摆在那。nxnative 不做 ROM 分发，只做运行环境，这在很多司法辖区是它唯一的立足点。但”用户自备游戏文件”这句话在任天堂眼里能挡多久，没人知道。项目从 10 月公开到现在两个月，任天堂没有任何动作，这不代表以后不会有。</p>
+<p>第二是稳定性。15fps 的《刺客信条：影》、帧率腰斩的《森喜刚》，说明适配是逐个游戏做的体力活。684 款听着多，但 Switch 一代加上二代的总游戏库是五位数。</p>
+<p>第三是性价比。项目要求 macOS 26.6 + Xcode 27，第一次编译要一小时。有这个时间和一台 M 系 Mac 的人，去玩 PC 版或者买台 Switch 2，体验都更省心。</p>
+<p>但它真正的价值不在”现在能玩什么”，而在<strong>它证明了一件事</strong>：Arm 架构的主机游戏，理论上可以脱离原厂硬件运行。这个口子一旦开了，未来苹果自己做游戏机的想象力，就多了一分。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="http://m.toutiao.com/group/7721544089811845651/" rel="noopener noreferrer" target="_blank">nxnative让Switch游戏在苹果Mac上原生运行，已有68款Switch 2游戏完成测试 - IT之家</a></li>
+<li><a href="https://www.notebookcheck.net/Nintendo-Switch-2-compatibility-on-Mac-expands-to-68-tested-games.1484607.0.html" rel="noopener noreferrer" target="_blank">Nintendo Switch 2 compatibility on Mac expands to 68 tested games - Notebookcheck</a></li>
+<li><a href="https://c.m.163.com/news/a/LEMDU6G90511CPVM.html" rel="noopener noreferrer" target="_blank">不用模拟器！Mac原生运行Switch游戏：68款Switch 2游戏兼容落地 - 快科技</a></li>
+<li><a href="http://www.gamersky.com/news/202612/2276279.shtml" rel="noopener noreferrer" target="_blank">苹果电脑变身Switch 2！68款游戏已适配 - 游民星空</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>德国 USK 评级信息显示，11 bit studios 的科幻生存游戏<a href="https://m.18183.com/news/yxxw/202612/9271175.html" rel="noopener noreferrer" target="_blank">《The Alters》将登陆 Switch 2</a>，官方移植计划尚未公布。</li>
+<li><a href="https://c.m.163.com/news/a/LENH7DD005561FX4.html" rel="noopener noreferrer" target="_blank">《塞尔达无双：灾厄启示录》终极版定档 2027 年 2 月 25 日</a>，Switch 2 独占，收录本体与全部 DLC。</li>
+<li>《Meccha Chameleon》Switch 2 实体卡带在日本开卖，<a href="https://c.m.163.com/news/a/LENFS1NN05561FY2.html" rel="noopener noreferrer" target="_blank">确认是完整卡带而非下载码</a>，支持简体中文。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/nxnative" data-astro-cid-egg7nqdx>nxnative</a><a href="/tags/Switch%202" data-astro-cid-egg7nqdx>Switch 2</a><a href="/tags/Mac" data-astro-cid-egg7nqdx>Mac</a><a href="/tags/%E6%A8%A1%E6%8B%9F%E5%99%A8" data-astro-cid-egg7nqdx>模拟器</a><a href="/tags/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE" data-astro-cid-egg7nqdx>开源项目</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E4%B8%8D%E7%94%A8%E6%A8%A1%E6%8B%9F%E5%99%A8%EF%BC%8CMac%20%E7%9B%B4%E6%8E%A5%E8%B7%91%20Switch%202%20%E6%B8%B8%E6%88%8F%EF%BC%9Anxnative%20%E5%B7%B2%E6%B5%8B%2068%20%E6%AC%BE%EF%BC%8C%E4%BD%86%E8%BF%99%E9%97%A8%E6%89%8B%E8%89%BA%E8%BF%98%E4%B8%8D%E8%83%BD%E4%B8%8A%E5%A4%B4&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-mac-nxnative" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E4%B8%8D%E7%94%A8%E6%A8%A1%E6%8B%9F%E5%99%A8%EF%BC%8CMac%20%E7%9B%B4%E6%8E%A5%E8%B7%91%20Switch%202%20%E6%B8%B8%E6%88%8F%EF%BC%9Anxnative%20%E5%B7%B2%E6%B5%8B%2068%20%E6%AC%BE%EF%BC%8C%E4%BD%86%E8%BF%99%E9%97%A8%E6%89%8B%E8%89%BA%E8%BF%98%E4%B8%8D%E8%83%BD%E4%B8%8A%E5%A4%B4&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fswitch2-mac-nxnative" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/switch2-mac-nxnative" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/switch2-mac-nxnative.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/switch2-mac-nxnative.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/aito-m7-new-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>28.98 万起，问界新 M7 把 L3 架构和 ADS 5 全系塞了进来，赛力斯股价直接涨停</span> </a> <a class="pn right" href="/posts/redmi-note18-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>7 英寸屏配 8888mAh：REDMI Note 18 把千元机的电池，卷到了充电宝的尺寸</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/switch2-3a-port-quality" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>Switch 2 上《刺客信条：影》掉到 20 帧、掌机 420P：3A 移植这道题，任天堂还没答完</span> <time data-astro-cid-egg7nqdx>2026-12-23</time> </a><a class="rel" href="/posts/nintendo-eshop-eslop-rules" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去</span> <time data-astro-cid-egg7nqdx>2026-12-15</time> </a><a class="rel" href="/posts/duskbloods-switch2-limited-edition" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>游戏资讯</span> <span class="t" data-astro-cid-egg7nqdx>宫崎英高的《黄昏血族》定档 2027 年 3 月 18 日，Switch 2 限定机卖 2605 元，但不带游戏</span> <time data-astro-cid-egg7nqdx>2026-12-11</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#68-款-switch-2-游戏684-款两代机型" class data-slug="68-款-switch-2-游戏684-款两代机型" data-astro-cid-egg7nqdx>68 款 Switch 2 游戏，684 款两代机型</a><a href="#实测成绩单好的很好差的很难看" class data-slug="实测成绩单好的很好差的很难看" data-astro-cid-egg7nqdx>实测成绩单：好的很好，差的很难看</a><a href="#难的不是指令是图形" class data-slug="难的不是指令是图形" data-astro-cid-egg7nqdx>难的不是指令，是图形</a><a href="#门槛你得像开发者一样用电脑" class data-slug="门槛你得像开发者一样用电脑" data-astro-cid-egg7nqdx>门槛：你得像开发者一样用电脑</a><a href="#我的判断这是技术可行不是可以入坑" class data-slug="我的判断这是技术可行不是可以入坑" data-astro-cid-egg7nqdx>我的判断：这是”技术可行”，不是”可以入坑”</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

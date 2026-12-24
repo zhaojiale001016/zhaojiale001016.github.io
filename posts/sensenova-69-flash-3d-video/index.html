@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 14 日商汤发布日日新 SenseNova 6.9 Flash，主打三维场景构建和 Code2Video。官方称其在 DeepSWE 等评测中领先 1T 以内模型，部分项超过 3T 级旗舰；API 输入 1 元、输出 4 元每百万 Token，并放话 2027 年上半年让国产芯片承接至少八成推理。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/sensenova-69-flash-3d-video/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元 · 豆芽的技术博客"><meta property="og:description" content="12 月 14 日商汤发布日日新 SenseNova 6.9 Flash，主打三维场景构建和 Code2Video。官方称其在 DeepSWE 等评测中领先 1T 以内模型，部分项超过 3T 级旗舰；API 输入 1 元、输出 4 元每百万 Token，并放话 2027 年上半年让国产芯片承接至少八成推理。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/sensenova-69-flash-3d-video/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/sensetime-69flash-launch-1.webp"><meta name="twitter:card" content="summary_large_image"><title>商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元","description":"12 月 14 日商汤发布日日新 SenseNova 6.9 Flash，主打三维场景构建和 Code2Video。官方称其在 DeepSWE 等评测中领先 1T 以内模型，部分项超过 3T 级旗舰；API 输入 1 元、输出 4 元每百万 Token，并放话 2027 年上半年让国产芯片承接至少八成推理。","image":"https://zhaojiale001016.github.io/img/inline/sensetime-69flash-launch-1.webp","datePublished":"2026-12-15T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>商汤的 Flash 模型开始拍片子了：S…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./sensenova-69-flash-3d-video.md</span> <h1 data-astro-cid-egg7nqdx>商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2026-12-15</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/sensetime-69flash-launch-1.webp" alt="商汤的 Flash 模型开始拍片子了：SenseNova 6.9 把视频生成塞进代码里，价格打到 1 元" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>AI 视频这件事，过去两年大家卷的是”画得像不像”。商汤这次换了个问法：与其让模型一帧一帧地”画”，不如让它写代码把场景”搭”出来，再让摄像机自己走一遍。</p>
+<p>12 月 14 日，商汤发布日日新 SenseNova 6.9 Flash。名字里带 Flash，意思是主打速度和成本的轻量档，但官方给出的说法有点反常识——这个 Flash 级模型在 DeepSWE、AutomationBench、WorkbuddyBench 几项评测里不仅领先 1T 参数以内的同行，部分项目还超过了约 3T 参数规模的旗舰。</p>
+<p>这话能信几成？我先说结论：评测口径是自家挑的，别当成绝对排名；但它押的技术路线值得认真看。</p>
+<p><img src="/img/inline/sensetime-69flash-launch-1.webp" alt="SenseNova 6.9 Flash 官方主视觉">
+<em>图源：IT之家《商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理》</em></p>
+<h2 id="code2video不是生成像素是生成程序">Code2Video：不是生成像素，是生成程序</h2>
+<p>传统文生视频模型，本质上是在潜空间里猜下一帧该长什么样。好处是”想得出就画得出”，坏处是物理规律经常崩、镜头一长就飘、想改一个细节得整段重跑。</p>
+<p>SenseNova 6.9 Flash 走的是另一条路：模型直接写出可运行的代码（Three.js 那一套），由代码去描述光、材质、几何体和摄像机轨迹。我爱范儿的同行提前拿到内测权限做了实测，最直观的一个例子是”手摇发电手电筒”的拆解短片——它不需要任何素材，纯靠写代码把外壳、转子、齿轮一层层炸开再装回去。</p>
+<p><img src="/img/inline/sensetime-69flash-launch-5.webp" alt="Code2Video 生成的 3D 拆解动画">
+<em>图源：爱范儿《实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片》</em></p>
+<p>这种路线的价值在”可改”。你对某一镜不满意，可以让摄像机走慢一点、让画面多停两秒，改的是参数不是重抽卡。做影视预演、科普动画、产品说明这类需要精确控制结构和运动过程的活儿，这一点的意义比”画得美”大得多。</p>
+<h2 id="三维是这次真正的重心">三维是这次真正的重心</h2>
+<p>Code2Video 只是表，里子是空间理解。</p>
+<p>官方演示里，模型能和 Blender 协同，根据一段文字把建筑结构、空间关系、物体运动和视角变化一起处理掉——不是生成一张”看起来像建筑”的图，而是生成一个能进去走的场景。它做的《环廊图书馆》从通高中庭、环形夹层到天窗采光都成体系；做的滑雪场能从全景切到缆车上行视角。</p>
+<p><img src="/img/inline/sensetime-69flash-launch-6.webp" alt="模型生成的雪场三维场景">
+<em>图源：爱范儿《实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片》</em></p>
+<p>说白了，这是在往”世界模型”的方向挪。三维场景能搭，具身智能的仿真训练场就有戏；仿真场有了，机器人的泛化能力才有得谈。商汤自己也没藏着，直接说这是从数字空间走向物理空间的起点。</p>
+<h2 id="真正值得抄作业的是算力账本">真正值得抄作业的是算力账本</h2>
+<p>技术细节之外，这次披露的基础设施数据我认为信息量更大。</p>
+<p>训练侧，商汤用递归自我改进（RSI）机制优化流程，Agent 模型的端到端训练速度做到优化前的 10 倍。推理侧靠 PD 分离的异构混推加动态算力调度，集群整体 Token 吞吐是基准方案的 5 倍。</p>
+<p>更关键的是国产芯片的进度：摩尔线程 MTT S5000、寒武纪 MLU590、沐曦 C500 已经完成专项适配和性能调优，商汤大装置上的国产卡日常承接的是万亿级 Token 的在线推理。还有个细节挺实在——通过训练和推理错峰调度，模型约 30% 的训练时长用的是推理低谷期闲置的算力。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">Note</div></div><div class="callout-content"><p>商汤给出的时间表是：2027 年上半年，让国产芯片承载至少 80% 的推理服务。这不是一句口号，是把”能不能换”变成了”什么时候换完”。</p></div></div>
+<h2 id="价格才是这次最锋利的地方">价格才是这次最锋利的地方</h2>
+<p>API 定价：输入 1 元 / 百万 Token，输出 4 元 / 百万 Token，缓存命中的输入只要 0.1 元。</p>
+<p>这个价格放在”能理解三维、能生成视频”的模型上，是有点不讲道理的。对开发者来说，意味着原来只敢拿旗舰模型做 demo 的场景，现在可以真的上线跑量了；对商汤自己来说，这是一次用价格换生态位的下注——先用 Flash 版本把调用量和开发者习惯占住，再谈后面的商业化。</p>
+<p>当然，账也不是只有好处。三维生成、代码渲染这类任务对延迟极其敏感，1 元的价格能不能撑住真实并发，得看它上线后的稳定性；“部分评测超过 3T”这种表述，也需要第三方复现才算数。</p>
+<p>但方向我认同：让模型输出可执行的代码，而不是一次性渲染好的像素，是这一轮视觉生成里少见的”往上走一层”的思路。往下卷画质已经卷不动了，往上卷可控性才是正路。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://www.ithome.com/1/042/374.htm" rel="noopener noreferrer" target="_blank">IT之家：商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理</a></li>
+<li><a href="https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902" rel="noopener noreferrer" target="_blank">商汤科技官网：SenseNova 6.9 Flash 正式发布</a></li>
+<li><a href="https://c.m.163.com/news/a/LE52VC9S05118O8G.html" rel="noopener noreferrer" target="_blank">爱范儿（网易）：实测 SenseNova 6.9 Flash，AI 纯靠写代码拍出了动画短片</a></li>
+<li><a href="http://finance.sina.cn/stock/estate/2026-12-14/detail-inkecckf3015376.d.html" rel="noopener noreferrer" target="_blank">新浪财经：商汤发布日日新 6.9 Flash 每百万 Token 输入 1 元</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>商汤同时开源了面向物理智能体设计的世界动作模型「大晓开悟 3.2」，开源 24 小时内登上 Hugging Face Datasets Trending 前十。</li>
+<li>上一代 SenseNova 6.8 Flash 发布到现在只有一个月，这个迭代节奏在国产多模态模型里算相当激进的。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%95%86%E6%B1%A4" data-astro-cid-egg7nqdx>商汤</a><a href="/tags/SenseNova" data-astro-cid-egg7nqdx>SenseNova</a><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>大模型</a><a href="/tags/%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87" data-astro-cid-egg7nqdx>国产芯片</a><a href="/tags/Code2Video" data-astro-cid-egg7nqdx>Code2Video</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=%E5%95%86%E6%B1%A4%E7%9A%84%20Flash%20%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%A7%8B%E6%8B%8D%E7%89%87%E5%AD%90%E4%BA%86%EF%BC%9ASenseNova%206.9%20%E6%8A%8A%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E5%A1%9E%E8%BF%9B%E4%BB%A3%E7%A0%81%E9%87%8C%EF%BC%8C%E4%BB%B7%E6%A0%BC%E6%89%93%E5%88%B0%201%20%E5%85%83&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fsensenova-69-flash-3d-video" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=%E5%95%86%E6%B1%A4%E7%9A%84%20Flash%20%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%A7%8B%E6%8B%8D%E7%89%87%E5%AD%90%E4%BA%86%EF%BC%9ASenseNova%206.9%20%E6%8A%8A%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E5%A1%9E%E8%BF%9B%E4%BB%A3%E7%A0%81%E9%87%8C%EF%BC%8C%E4%BB%B7%E6%A0%BC%E6%89%93%E5%88%B0%201%20%E5%85%83&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fsensenova-69-flash-3d-video" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/sensenova-69-flash-3d-video" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/sensenova-69-flash-3d-video.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/sensenova-69-flash-3d-video.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/vivo-s70-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>vivo S70 系列发布：8000mAh 塞进 7.99mm，全系押注「闪光 Live」，国补后 2899 元起</span> </a> <a class="pn right" href="/posts/nintendo-eshop-eslop-rules" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>任天堂给 eShop 立了新规矩：2027 年起，换皮、AI 垃圾和仿冒品可能连搜索结果都进不去</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/claude-opus-56-sonnet-56" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战</span> <time data-astro-cid-egg7nqdx>2026-12-22</time> </a><a class="rel" href="/posts/gpt-6-3-astra" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>名字只加了 0.3，OpenAI 却把模型卖成了「按件计费」：GPT-6.3 Astra 的 4.4 美元</span> <time data-astro-cid-egg7nqdx>2026-12-12</time> </a><a class="rel" href="/posts/meta-muse-ember-1-1" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>Meta 的「牛马模型」：Muse Ember 1.1 把一个任务打到 8 美分</span> <time data-astro-cid-egg7nqdx>2026-12-10</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#code2video不是生成像素是生成程序" class data-slug="code2video不是生成像素是生成程序" data-astro-cid-egg7nqdx>Code2Video：不是生成像素，是生成程序</a><a href="#三维是这次真正的重心" class data-slug="三维是这次真正的重心" data-astro-cid-egg7nqdx>三维是这次真正的重心</a><a href="#真正值得抄作业的是算力账本" class data-slug="真正值得抄作业的是算力账本" data-astro-cid-egg7nqdx>真正值得抄作业的是算力账本</a><a href="#价格才是这次最锋利的地方" class data-slug="价格才是这次最锋利的地方" data-astro-cid-egg7nqdx>价格才是这次最锋利的地方</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

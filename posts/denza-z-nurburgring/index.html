@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="腾势 Z Racing 赛道版以 6:50.964 的官方认证圈速完成纽博格林北环挑战，领先保时捷 Taycan Turbo GT 4.569 秒，成为纽北量产电车圈速第一。三电机系统综合功率 1180kW（1604 马力），峰值扭矩 1260N·m，赛道版零百 1.96 秒，极速 350km/h。新车将于 12 月 29 日在深圳上市，预售价 68 万至 118 万元。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/denza-z-nurburgring/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市 · 豆芽的技术博客"><meta property="og:description" content="腾势 Z Racing 赛道版以 6:50.964 的官方认证圈速完成纽博格林北环挑战，领先保时捷 Taycan Turbo GT 4.569 秒，成为纽北量产电车圈速第一。三电机系统综合功率 1180kW（1604 马力），峰值扭矩 1260N·m，赛道版零百 1.96 秒，极速 350km/h。新车将于 12 月 29 日在深圳上市，预售价 68 万至 118 万元。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/denza-z-nurburgring/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/denza-z-nurburgring-1.webp"><meta name="twitter:card" content="summary_large_image"><title>6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市","description":"腾势 Z Racing 赛道版以 6:50.964 的官方认证圈速完成纽博格林北环挑战，领先保时捷 Taycan Turbo GT 4.569 秒，成为纽北量产电车圈速第一。三电机系统综合功率 1180kW（1604 马力），峰值扭矩 1260N·m，赛道版零百 1.96 秒，极速 350km/h。新车将于 12 月 29 日在深圳上市，预售价 68 万至 118 万元。","image":"https://zhaojiale001016.github.io/img/inline/denza-z-nurburgring-1.webp","datePublished":"2026-12-22T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:汽车资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>6 分 50 秒 964，腾势 Z 把保…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./denza-z-nurburgring.md</span> <h1 data-astro-cid-egg7nqdx>6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a> <time data-astro-cid-egg7nqdx>2026-12-22</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/denza-z-nurburgring-1.webp" alt="6 分 50 秒 964，腾势 Z 把保时捷从纽北电车王座上挤了下去：领先 4.569 秒，12 月 29 日上市" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>4.569 秒。</p>
+<p>在纽博格林北环这条 20.8 公里的赛道上，4.569 秒大约相当于 200 米不到的距离。腾势 Z 就是靠这一段，把保时捷 Taycan Turbo GT 从”纽北最速量产电车”的位置上请了下来。</p>
+<p>6 分 50 秒 964，官方认证，已列入纽北官方榜单。这是<a href="http://news.qq.com/rain/a/20261222A07J5B00" rel="noopener noreferrer" target="_blank">中国品牌第一次拿到这个位置</a>。</p>
+<p><img src="/img/inline/denza-z-nurburgring-1.webp" alt="腾势 Z 纽北圈速 6:50.964 团队合影"></p>
+<p><em>图源：汽车之家《量产电车”纽北圈速新王”要来了？！兄弟们该换新车了！》</em></p>
+<h2 id="这个成绩有多难">这个成绩有多难</h2>
+<p>先说清楚一件事：纽北的量产车圈速榜，过去几十年是欧洲品牌的内部游戏。保时捷、奔驰、兰博基尼、法拉利轮流坐庄，偶尔有美系性能车插一脚。</p>
+<p>腾势 Z 之前，中国品牌最好成绩是仰望 U9 Xtreme，保时捷 Taycan Turbo GT 曾短暂反超夺回榜首。这次腾势 Z 用的是<strong>量产交付规格</strong>完成完整圈速挑战，不是拆空了内饰的原型车。</p>
+<p>这个定语很关键。纽北圈速榜的争议从来都在”什么算量产”，换套半热熔胎、拆个后座，成绩能快好几秒。腾势这次强调”量产交付规格”，就是提前把这条质疑堵死。</p>
+<h2 id="三电机30000-转196-秒">三电机、30000 转、1.96 秒</h2>
+<p>技术参数上，腾势 Z 搭载的是比亚迪的易三方平台，前单电机、后双电机三电机独立四驱。</p>
+<p>综合峰值功率 1180kW，也就是 <strong>1604 马力</strong>；峰值扭矩 1260N·m（汽车之家口径为 1240N·m，两家数据略有出入）。单电机最高转速达到 30000 转——这个数字在量产车里属于第一梯队。</p>
+<p>加速成绩分三个版本：</p>
+<ul>
+<li>硬顶版 Coupe：0-100km/h 2.25 秒，极速 300km/h</li>
+<li>敞篷版 Spider：2.3 秒，极速 300km/h</li>
+<li>赛道版 Racing：<strong>1.96 秒</strong>，极速 350km/h</li>
+</ul>
+<p>在纽北长达 3 公里的多廷格高地直道上，赛道版跑出了 336km/h 的极速。</p>
+<p><img src="/img/inline/denza-z-nurburgring-3.webp" alt="腾势 Z 展台实车"></p>
+<p><em>图源：汽车之家《量产电车”纽北圈速新王”要来了？！兄弟们该换新车了！》</em></p>
+<h2 id="电车跑纽北难的不是加速">电车跑纽北，难的不是加速</h2>
+<p>很多人对电车的误解是”直线快就够了”。但纽北是一条全长 20.8 公里、73 个弯道、落差 300 米的赛道，全油门路段不到一半。</p>
+<p>真正的门槛在两个地方：<strong>散热和电池。</strong></p>
+<p>高功率连续输出，电机和电池的热量会迅速堆积。一旦触发降功率保护，后半圈就全废了。腾势给的方案是云辇-M Racing 系统、二代刀片电池，加上赛车级散热风道。</p>
+<p>另一个是能量回收和出弯扭矩分配。三电机独立四驱的好处是，每个轮子可以单独控制扭矩，理论上能做出比机械四驱更细腻的弯道表现。</p>
+<p>不过话说回来，这些配置在纸面上都不新鲜。真正难的是<strong>把一套 1600 马力的系统调得能连续跑完 20 公里</strong>——这需要的是大量的赛道数据和标定工作量，不是堆参数能解决的。</p>
+<h2 id="68-万到-118-万这个价格怎么理解">68 万到 118 万，这个价格怎么理解</h2>
+<p>腾势 Z 已经开启预售，价格区间 <strong>68 万至 118 万元</strong>，覆盖硬顶、敞篷、赛道三个版本。支付 2 万元意向金可锁单，享价值近 10 万元的预售权益。</p>
+<p>12 月 29 日，新车将在深圳正式上市。</p>
+<p>这个价格放在国内纯电跑车市场里，参照系很清晰：小米 SU7 Ultra 起售 52.99 万元，仰望 U9 是 168 万元级别。腾势 Z 卡在中间，往上够不到 U9 的超跑定位，往下比 SU7 Ultra 贵出一大截。</p>
+<p>它要卖的不是”性价比”，是”我能在纽北赢保时捷”这件事本身。</p>
+<h2 id="我的判断纪录是真的市场是另一回事">我的判断：纪录是真的，市场是另一回事</h2>
+<p>我承认这个圈速有含金量。中国品牌第一次在纽北量产电车榜上登顶，而且是用量产交付规格，这件事本身值得记一笔。</p>
+<p>但我不认为它能转化成多少销量。</p>
+<p><strong>第一，纯电跑车在中国本身就是极小众市场。</strong> 2026 年国内新能源渗透率已经超过 50%，可 60 万以上的纯电跑车，一年卖不了几千台。这个价位的用户，买的是品牌、是身份、是赛道日的社交货币，不是圈速。</p>
+<p><strong>第二，纽北成绩的保鲜期越来越短。</strong> 过去十年，这个榜单的纪录被刷新的频率越来越高。今天你 6:50.964，明年可能就是 6:45。纪录能带来三个月的热度，带不来三年的品牌。</p>
+<p><strong>第三，真正的价值在技术下放。</strong> 易三方、30000 转电机、云辇-M 这些技术，最终会出现在 20 万级的比亚迪车型上。腾势 Z 更像是一个技术展示平台——它的任务是证明”这套东西能做到”，然后把它拆开卖给更多人。</p>
+<p>从这个角度看，6 分 50 秒 964 这个数字，比 118 万的售价更有意义。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="http://news.qq.com/rain/a/20261222A07J5B00" rel="noopener noreferrer" target="_blank">腾势Z定档12月29日上市，纽北反超保时捷夺电车第一 - 太平洋科技</a></li>
+<li><a href="https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyhzy8278594.shtml" rel="noopener noreferrer" target="_blank">量产电车”纽北圈速新王”要来了？！兄弟们该换新车了！ - 汽车之家</a></li>
+<li><a href="https://m.12365auto.com/xcdg/index.shtml" rel="noopener noreferrer" target="_blank">腾势Z强势登顶纽北：12月29日正式上市 - 车质网</a></li>
+</ul>
+<h2 id="一句话快讯">一句话快讯</h2>
+<ul>
+<li>蔚来全新 ET5T 发布，<a href="https://auto.sina.cn/2026-12-22/detail-inkexwnh2729941.d.html" rel="noopener noreferrer" target="_blank">车长 5060mm、轴距 3050mm 跨入中大型</a>，全系 102kWh 电池、CLTC 续航最高 805km，27.88 万元起。</li>
+<li>保时捷纯电版 718 Boxster <a href="http://m.toutiao.com/group/7721912525704495651/" rel="noopener noreferrer" target="_blank">定于 2027 年 2 月 23 日全球首发</a>，采用 E-Core 架构，800V 电池组布置在座椅后方。</li>
+<li>新一代小米 SU7 Ultra <a href="https://c.m.163.com/news/a/LENDQLAT0553VQXM.html" rel="noopener noreferrer" target="_blank">现身购置税减免目录</a>，93.7kWh 电池、六个续航版本，三电机总功率 1138kW。</li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E8%85%BE%E5%8A%BF" data-astro-cid-egg7nqdx>腾势</a><a href="/tags/%E8%85%BE%E5%8A%BFZ" data-astro-cid-egg7nqdx>腾势Z</a><a href="/tags/%E7%BA%BD%E5%8D%9A%E6%A0%BC%E6%9E%97" data-astro-cid-egg7nqdx>纽博格林</a><a href="/tags/%E7%BA%AF%E7%94%B5%E8%B7%91%E8%BD%A6" data-astro-cid-egg7nqdx>纯电跑车</a><a href="/tags/%E6%AF%94%E4%BA%9A%E8%BF%AA" data-astro-cid-egg7nqdx>比亚迪</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=6%20%E5%88%86%2050%20%E7%A7%92%20964%EF%BC%8C%E8%85%BE%E5%8A%BF%20Z%20%E6%8A%8A%E4%BF%9D%E6%97%B6%E6%8D%B7%E4%BB%8E%E7%BA%BD%E5%8C%97%E7%94%B5%E8%BD%A6%E7%8E%8B%E5%BA%A7%E4%B8%8A%E6%8C%A4%E4%BA%86%E4%B8%8B%E5%8E%BB%EF%BC%9A%E9%A2%86%E5%85%88%204.569%20%E7%A7%92%EF%BC%8C12%20%E6%9C%88%2029%20%E6%97%A5%E4%B8%8A%E5%B8%82&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fdenza-z-nurburgring" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=6%20%E5%88%86%2050%20%E7%A7%92%20964%EF%BC%8C%E8%85%BE%E5%8A%BF%20Z%20%E6%8A%8A%E4%BF%9D%E6%97%B6%E6%8D%B7%E4%BB%8E%E7%BA%BD%E5%8C%97%E7%94%B5%E8%BD%A6%E7%8E%8B%E5%BA%A7%E4%B8%8A%E6%8C%A4%E4%BA%86%E4%B8%8B%E5%8E%BB%EF%BC%9A%E9%A2%86%E5%85%88%204.569%20%E7%A7%92%EF%BC%8C12%20%E6%9C%88%2029%20%E6%97%A5%E4%B8%8A%E5%B8%82&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fdenza-z-nurburgring" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/denza-z-nurburgring" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/denza-z-nurburgring.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/denza-z-nurburgring.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/redmi-note18-launch" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>7 英寸屏配 8888mAh：REDMI Note 18 把千元机的电池，卷到了充电宝的尺寸</span> </a> <a class="pn right" href="/posts/claude-opus-56-sonnet-56" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>Claude Opus 5.6 追平 GPT-6.3 Astra，成本只要三分之一：Anthropic 这次打的是价格战</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/ads-subscription-pricing-wave" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>智驾开始收费了：小鹏 2027 年二季度订阅、蔚来 380 元每月、问界 ADS Max 3.6 万，车企的算盘和用户的账本</span> <time data-astro-cid-egg7nqdx>2026-12-08</time> </a><a class="rel" href="/posts/carmakers-target-gap-2026" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆</span> <time data-astro-cid-egg7nqdx>2026-12-03</time> </a><a class="rel" href="/posts/byd-tang-gen3-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>比亚迪第三代唐今晚上市：22.5 万起全系激光雷达，但最贵那台续航反而少 80 公里</span> <time data-astro-cid-egg7nqdx>2026-11-24</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#这个成绩有多难" class data-slug="这个成绩有多难" data-astro-cid-egg7nqdx>这个成绩有多难</a><a href="#三电机30000-转196-秒" class data-slug="三电机30000-转196-秒" data-astro-cid-egg7nqdx>三电机、30000 转、1.96 秒</a><a href="#电车跑纽北难的不是加速" class data-slug="电车跑纽北难的不是加速" data-astro-cid-egg7nqdx>电车跑纽北，难的不是加速</a><a href="#68-万到-118-万这个价格怎么理解" class data-slug="68-万到-118-万这个价格怎么理解" data-astro-cid-egg7nqdx>68 万到 118 万，这个价格怎么理解</a><a href="#我的判断纪录是真的市场是另一回事" class data-slug="我的判断纪录是真的市场是另一回事" data-astro-cid-egg7nqdx>我的判断：纪录是真的，市场是另一回事</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a><a href="#一句话快讯" class data-slug="一句话快讯" data-astro-cid-egg7nqdx>一句话快讯</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2026 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/denza-z-nurburgring","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>
