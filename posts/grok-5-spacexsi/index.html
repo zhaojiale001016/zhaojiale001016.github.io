@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="2027 年第一枪是马斯克打的。Grok 5 Beta 用 1.8 万亿参数循环 Transformer、22 万块 GB300 训了 11 天，AA 指数从 34 分跳到 60 分。但真正值得开发者看的不是榜单，是它把成本压到了 Opus 5.6 的三分之一。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/grok-5-spacexsi/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="Grok 5：22 万张卡训 11 天，马斯克这次赢在机房而不是模型 · 豆芽的技术博客"><meta property="og:description" content="2027 年第一枪是马斯克打的。Grok 5 Beta 用 1.8 万亿参数循环 Transformer、22 万块 GB300 训了 11 天，AA 指数从 34 分跳到 60 分。但真正值得开发者看的不是榜单，是它把成本压到了 Opus 5.6 的三分之一。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/grok-5-spacexsi/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/grok-5-spacexsi-3.webp"><meta name="twitter:card" content="summary_large_image"><title>Grok 5：22 万张卡训 11 天，马斯克这次赢在机房而不是模型 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Grok 5：22 万张卡训 11 天，马斯克这次赢在机房而不是模型","description":"2027 年第一枪是马斯克打的。Grok 5 Beta 用 1.8 万亿参数循环 Transformer、22 万块 GB300 训了 11 天，AA 指数从 34 分跳到 60 分。但真正值得开发者看的不是榜单，是它把成本压到了 Opus 5.6 的三分之一。","image":"https://zhaojiale001016.github.io/img/inline/grok-5-spacexsi-3.webp","datePublished":"2027-01-01T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:技术资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>Grok 5：22 万张卡训 11 天，…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./grok-5-spacexsi.md</span> <h1 data-astro-cid-egg7nqdx>Grok 5：22 万张卡训 11 天，马斯克这次赢在机房而不是模型</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%8A%80%E6%9C%AF%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>技术资讯</a> <time data-astro-cid-egg7nqdx>2027-01-01</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/grok-5-spacexsi-3.webp" alt="Grok 5：22 万张卡训 11 天，马斯克这次赢在机房而不是模型" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>2027 年的大模型第一枪，是马斯克在凌晨打响的。SpaceXSI 放出 Grok 5 Beta，直接跳过了 4.8 和 4.9 两个版本号，理由马斯克自己在 X 上说得很直白：新模型在特斯拉和 SpaceX 的真实工程基准上超过了所有公开发布的前沿模型，“叫 Grok 5 说得过去”。</p>
+<p>我第一眼看到这条消息时的反应是：又来了。马斯克每年都要来这么一次。但把参数和价格看完，我改了判断——这回不是嘴硬，是真有东西。</p>
+<p><img src="/img/inline/grok-5-spacexsi-1.jpg" alt="马斯克与 Grok 标识">
+<em>图源：机器之心《刚刚，马斯克发布 Grok 5，22 万张 GPU 训练 11 天》</em></p>
+<h2 id="榜单上的位置比宣传语更实在">榜单上的位置，比宣传语更实在</h2>
+<p>Artificial Analysis 智能指数 v5.1 是最不容易被官方口径污染的一个指标。按新浪科技和 DoNews 的报道，Grok 4.7 在这个榜上只有 34 分、排第 25 位，Grok 5 Beta 直接干到 60 分，蹿到第 4。</p>
+<p>前排是谁？Claude Opus 5.6 的 65 分，GPT-6.3 Astra 的 61 分，Gemini 4 Neon 的 59 分。也就是说，Grok 5 现在把 Gemini 4 Neon 挤到了身后，距离 Opus 5.6 还差 5 分。</p>
+<p>单项成绩里有两块是真硬：</p>
+<ul>
+<li><strong>TeslaBench 85.3%</strong>，超过 Opus 5.6 的 82.7%，上一代只有 68.9%；</li>
+<li><strong>FrontierRSI 71.9%</strong>，这是测 Agent「递归自我改进」循环的基准，Grok 5 拿了第一；</li>
+<li>CodeBench 4.1 是 67.5%，GPT-6.3 Astra 是 67.7%，两个数咬得几乎分不开。</li>
+</ul>
+<p><img src="/img/inline/grok-5-spacexsi-2.webp" alt="Grok 5 与三个对手的基准对比表">
+<em>图源：SpaceXSI 官方基准测试页</em></p>
+<p>有个细节值得警惕：TeslaBench、FrontierRSI 这些都是 SpaceXSI 自己参与定义的评测，考的是火箭制导控制、车辆固件、嵌入式软件这类”自家题库”。拿自家题库的第一名当全球卖点，逻辑上不够干净。真正让我信服的是 CodeBench 这种第三方老基准上它能跟 GPT-6.3 打平——这至少说明它不是偏科到只会写 CAN 总线和 UDS 协议。</p>
+<h2 id="真正的变量在机房">真正的变量在机房</h2>
+<p>参数层面 Grok 5 是 1.8 万亿，循环 Transformer（looped transformer）架构，让一部分网络层对同一输入反复算几遍，不加参数也能把模型”变深”。训练数据 100 万亿 token。</p>
+<p>这套东西放在 2026 年不算稀奇，稀奇的是训练方式：<strong>22 万块英伟达 GPU，11 天跑完。</strong></p>
+<p>新浪的报道里拆得更细：Grok 5 是 SpaceXSI 第一个用全新 C++ 技术栈训练的模型，团队自己写并行策略、计算内核和通信内核，针对 GB300 NVL72 机架做过优化。机架额定功率 136 千瓦，训练期间运行功率中位数达到额定的 86%，下一代模型已经做到 91%。推理侧也是自研引擎，注意力计算、MoE 矩阵运算、多节点通信全部用 CUDA 和内联 PTX 手写，不依赖外部计算内核。</p>
+<p><img src="/img/inline/grok-5-spacexsi-3.webp" alt="Grok 5 官方主视觉">
+<em>图源：SpaceXSI 官网</em></p>
+<p>我看这段的时候想到的是另一件事：模型的差距正在从”算法团队的差距”变成”工程链路的差距”。算法想法是公开的，looped transformer 的论文谁都能读；但能把 22 万张卡在一座机房里连续跑 11 天而不崩、把功率利用率压到 86%，这需要的是自研通信内核和容错调度。</p>
+<div class="callout" data-callout="note" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 20.5 19 9l-4-4L3.5 16.5 2 22z"></path></svg></div><div class="callout-title-text">一个容易被忽略的数字</div></div><div class="callout-content"><p>官方说数据处理流程现在约 8 小时就能跑完一轮，监督微调大多数实验能在 30 分钟内完成全规模训练。这意味着他们一天可以试三到四个想法，而我们大多数人一周试一个。迭代速度才是复利。</p></div></div>
+<h2 id="对写代码的人价格比分数重要">对写代码的人，价格比分数重要</h2>
+<p>官方定价：每百万输入 token 2 美元，输出 6 美元，缓存命中 0.2 美元，Beta 期间统一五折。测试结束后计划开放 100 万 token 长上下文，价格是标准费率的三倍。</p>
+<p>更直观的是单任务成本。按新浪给出的数据，CodeBench 单任务 Grok 5 花 4.27 美元，Claude Opus 5.6 要 15.62 美元——不到三分之一。官方还提到在 Databricks OfficeQA Pro V2 上，每个任务成本比 Gemini 4 Neon 低约 40%、比 Claude Fable 5.2 低约 60%。</p>
+<p>这对我这种日常要靠 Agent 改代码的人意味着什么？意味着以前”要不要开最高思考档”是个成本决策，现在可以不太想了。同样的预算能跑三倍的试错次数，这件事的体感提升比榜单上那 5 分差距明显得多。</p>
+<p>当然也有代价。1.8 万亿参数在 Anthropic 和 OpenAI 那边差不多小了一个数量级，省下来的算力全砸在训练和推理基建上。这条路线能不能在 3.6 万亿版本上继续成立，还得看——马斯克说那个模型训练进度已经 35%，各方面都优于 1.8T，而且预训练只要 18 天。</p>
+<h2 id="我的判断">我的判断</h2>
+<p>短期看，Grok 5 最实际的价值是<strong>把前沿能力的价格又砍了三分之二</strong>，这会逼着另外三家在 2027 年一季度重新定价。长期看，22 万卡 11 天这件事比 60 分更有信息量：它说明当训练基建成为核心竞争力，模型排行榜的领先窗口会被压缩到几个月。</p>
+<p>至于”马斯克能不能靠 Grok 5 翻身”——这话太早了。Beta 还在小范围放测试资格，全面开放没时间表，100 万上下文也还只是承诺。上一次他说”几天内就来”的东西，我等了三个月。</p>
+<p>先申请个测试资格，跑两个真实任务再说。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://finance.sina.com.cn/tech/roll/2027-01-01/doc-inkhchsh4266176.shtml" rel="noopener noreferrer" target="_blank">马斯克翻盘！Grok 5 发布，SpaceXSI 杀回前三（新浪财经）</a></li>
+<li><a href="https://c.m.163.com/news/a/LFIRSACS0511AQHO.html" rel="noopener noreferrer" target="_blank">刚刚，马斯克发布 Grok 5，22 万张 GPU 训练 11 天（机器之心）</a></li>
+<li><a href="https://www.donews.com/news/detail/8/6857342.html" rel="noopener noreferrer" target="_blank">马斯克宣布 Grok 5 上线：1.8 万亿参数模型发布（DoNews）</a></li>
+<li><a href="https://spacexsi.com/news/grok-5" rel="noopener noreferrer" target="_blank">Grok 5 官方发布说明（SpaceXSI）</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/Grok%205" data-astro-cid-egg7nqdx>Grok 5</a><a href="/tags/%E9%A9%AC%E6%96%AF%E5%85%8B" data-astro-cid-egg7nqdx>马斯克</a><a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B" data-astro-cid-egg7nqdx>大模型</a><a href="/tags/AI%20%E7%BC%96%E7%A8%8B" data-astro-cid-egg7nqdx>AI 编程</a><a href="/tags/SpaceXSI" data-astro-cid-egg7nqdx>SpaceXSI</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=Grok%205%EF%BC%9A22%20%E4%B8%87%E5%BC%A0%E5%8D%A1%E8%AE%AD%2011%20%E5%A4%A9%EF%BC%8C%E9%A9%AC%E6%96%AF%E5%85%8B%E8%BF%99%E6%AC%A1%E8%B5%A2%E5%9C%A8%E6%9C%BA%E6%88%BF%E8%80%8C%E4%B8%8D%E6%98%AF%E6%A8%A1%E5%9E%8B&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fgrok-5-spacexsi" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=Grok%205%EF%BC%9A22%20%E4%B8%87%E5%BC%A0%E5%8D%A1%E8%AE%AD%2011%20%E5%A4%A9%EF%BC%8C%E9%A9%AC%E6%96%AF%E5%85%8B%E8%BF%99%E6%AC%A1%E8%B5%A2%E5%9C%A8%E6%9C%BA%E6%88%BF%E8%80%8C%E4%B8%8D%E6%98%AF%E6%A8%A1%E5%9E%8B&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fgrok-5-spacexsi" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/grok-5-spacexsi" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/grok-5-spacexsi.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/grok-5-spacexsi.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/nev-2026-delivery-score" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>2026 年只交了两份合格的卷子：零跑破百万，蔚小理集体没达标</span> </a> <span data-astro-cid-egg7nqdx></span> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/gemini4-neon-anthropic-ipo" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>谷歌 Gemini 4 Neon 上线，Anthropic 83 美元定价创 IPO 纪录</span> <time data-astro-cid-egg7nqdx>2026-11-19</time> </a><a class="rel" href="/posts/gpt-6-3-astra-cost" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>每个任务 4.4 美元：GPT-6.3 Astra 这次卖的不是「更聪明」，是「更便宜地干完活」</span> <time data-astro-cid-egg7nqdx>2026-12-29</time> </a><a class="rel" href="/posts/neuromorphic-2w5-llm" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>技术资讯</span> <span class="t" data-astro-cid-egg7nqdx>2.5 瓦、每秒 100 个词：这台跑在类脑芯片上的模型，给推理算了一笔新账</span> <time data-astro-cid-egg7nqdx>2026-12-28</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#榜单上的位置比宣传语更实在" class data-slug="榜单上的位置比宣传语更实在" data-astro-cid-egg7nqdx>榜单上的位置，比宣传语更实在</a><a href="#真正的变量在机房" class data-slug="真正的变量在机房" data-astro-cid-egg7nqdx>真正的变量在机房</a><a href="#对写代码的人价格比分数重要" class data-slug="对写代码的人价格比分数重要" data-astro-cid-egg7nqdx>对写代码的人，价格比分数重要</a><a href="#我的判断" class data-slug="我的判断" data-astro-cid-egg7nqdx>我的判断</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2027 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/grok-5-spacexsi","/posts/nev-2026-delivery-score","/posts/wembanyama-gervin-record","/posts/celtics-13-streak","/posts/devs-vs-claude-mitnc","/posts/nova17-12100mah","/posts/steam-2026-best-of","/posts/top10-fuel-car-retreat","/posts/denza-z-nurburgring","/posts/anthony-davis-warriors-trade","/posts/dram-spot-price-split","/posts/minicpm-o-55-duplex","/posts/beijing-9-streak-cba","/posts/cs75plus-hev-99900","/posts/gpt-6-3-astra-cost","/posts/mtt-s180-96gb","/posts/bucks-10-game-skid","/posts/byd-tianshen-c-visual-noa","/posts/neuromorphic-2w5-llm","/posts/furilabs-flx1x","/posts/switch2-key-card-pm-studios","/posts/vivo-y700-pro-max-durable","/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

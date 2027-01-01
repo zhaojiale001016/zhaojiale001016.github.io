@@ -1,0 +1,148 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 31 日，华为官宣 nova 17 超能版搭载 12100mAh 巨鲸电池，当天 12:08 开启预订，发布会定在 2027 年 1 月 5 日。这是华为第一款破万毫安时的手机，也是国产直板机第一次把电池推到 12000mAh 这个量级。但配置单上另一行更值得看：8GB+512GB。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/nova17-12100mah/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="12100mAh 塞进直板机：华为把手机电池干到了万级，代价是 8GB 内存 · 豆芽的技术博客"><meta property="og:description" content="12 月 31 日，华为官宣 nova 17 超能版搭载 12100mAh 巨鲸电池，当天 12:08 开启预订，发布会定在 2027 年 1 月 5 日。这是华为第一款破万毫安时的手机，也是国产直板机第一次把电池推到 12000mAh 这个量级。但配置单上另一行更值得看：8GB+512GB。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/nova17-12100mah/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/nova17-12100mah-1.webp"><meta name="twitter:card" content="summary_large_image"><title>12100mAh 塞进直板机：华为把手机电池干到了万级，代价是 8GB 内存 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"12100mAh 塞进直板机：华为把手机电池干到了万级，代价是 8GB 内存","description":"12 月 31 日，华为官宣 nova 17 超能版搭载 12100mAh 巨鲸电池，当天 12:08 开启预订，发布会定在 2027 年 1 月 5 日。这是华为第一款破万毫安时的手机，也是国产直板机第一次把电池推到 12000mAh 这个量级。但配置单上另一行更值得看：8GB+512GB。","image":"https://zhaojiale001016.github.io/img/inline/nova17-12100mah-1.webp","datePublished":"2026-12-31T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:数码资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>12100mAh 塞进直板机：华为把手机…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./nova17-12100mah.md</span> <h1 data-astro-cid-egg7nqdx>12100mAh 塞进直板机：华为把手机电池干到了万级，代价是 8GB 内存</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%95%B0%E7%A0%81%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>数码资讯</a> <time data-astro-cid-egg7nqdx>2026-12-31</time> <span data-astro-cid-egg7nqdx>约 7 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/nova17-12100mah-1.webp" alt="12100mAh 塞进直板机：华为把手机电池干到了万级，代价是 8GB 内存" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>2026 年的最后一天，华为终端官微发了条不长的预热：「超能续航 + 超强防护」，nova 17 超能版，12100mAh 巨鲸电池，当天 12:08 开启预订。</p>
+<p>一句话里三个信息，最扎眼的还是那个数字。华为手机史上第一次破万毫安时，而且是塞进一台常规比例的直板机里，不是三防机，不是平板。</p>
+<p><img src="/img/inline/nova17-12100mah-1.webp" alt="华为 nova 17 超能版官方预热海报"></p>
+<p><em>图源：手机中国《华为 nova 17 超能版官宣！搭载 12100mAh 巨鲸超大电池》</em></p>
+<h2 id="12100-这个数字要拆成两个看">12100 这个数字要拆成两个看</h2>
+<p>海报上有个容易漏掉的细节：典型容量 12100mAh，额定容量 11800mAh。</p>
+<p>这两个数不是一回事。典型容量是样品平均值，额定容量是出厂最低保证值。日常宣传用前者，质检和备案看后者。差了 300mAh，占比约 2.5%，属于行业正常区间，但对一台破万毫安时的机器来说，厂商特意把两个数都标出来，本身就是在说「这次没什么好藏的」。</p>
+<p>还有个背景得摆清楚：手机电池这两年的容量暴涨，靠的不是化学体系的突变，是硅碳负极的商业化。石墨负极的理论比容量是 372mAh/g，硅能到 4200mAh/g，掺进去一部分硅，同样体积能多装 10% 到 20% 的电。代价是硅在充放电时体积膨胀得厉害，循环寿命和安全性都要靠工艺兜。</p>
+<p>所以 12100mAh 不是一个纯粹的好消息。它意味着厂商在材料、封装、热管理三件事上同时押了注。</p>
+<h2 id="系列三款电池策略分得很清楚">系列三款，电池策略分得很清楚</h2>
+<p>nova 17 这一代有三款机：标准版、超能版、还有一款阔直板的 nova 17 View。</p>
+<ul>
+<li><strong>超能版</strong>：12100mAh，常规比例直板，麒麟 9010S，8GB+512GB，横向排列的后置相机模组</li>
+<li><strong>标准版</strong>：7500mAh，同样麒麟 9010S</li>
+<li><strong>View</strong>：7000mAh，阔比例屏幕，6.68mm 厚、199g 重，2 亿像素红枫三摄加 5000 万像素 3.7 倍潜望长焦，12GB+1TB 顶配，66W 有线加 50W 无线，传闻首发麒麟 9015S</li>
+</ul>
+<p>三款机型电池分别是 12100、7500、7000。这个梯度很反常——容量最大的那款，反而是配置最低的那款。</p>
+<p><img src="/img/inline/nova17-12100mah-2.webp" alt="华为商城 nova 17 超能版预订页面"></p>
+<p><em>图源：手机中国《华为 nova 17 超能版官宣！搭载 12100mAh 巨鲸超大电池》</em></p>
+<h2 id="8gb-内存这件事">8GB 内存这件事</h2>
+<p>我觉得这张配置单里最有信息量的不是电池，是那行 8GB+512GB。</p>
+<p>12100mAh 的电池，配上 8GB 内存。放在 2026 年底的旗舰机上，这个组合很别扭——安卓阵营的中端机早就 12GB 起步了，鸿蒙自己也在往端侧 AI 上压。</p>
+<p>合理的解释只有一个：这台机器的目标用户不是参数党，是「充一次能用两天」的人。外卖骑手、跑长途的、工地上的、给老人买的，这类需求真实存在而且量大。对他们来说，内存从 8GB 到 12GB 的边际收益，远不如电池从 7500 到 12100。</p>
+<p>但另一面是，8GB 内存在 2027 年会越来越吃紧。鸿蒙的原生应用、端侧模型、后台保活，都在抢内存。买这台机器的人可能三年不换机，第三年的 8GB 会是什么体验，现在没人敢打包票。</p>
+<div class="callout" data-callout="warning" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></div><div class="callout-title-text">大电池的两个隐性成本</div></div><div class="callout-content"><p>一是重量和重心。12100mAh 的电芯体积摆在那，机身厚度和握持手感必然要让步，海报里没提重量，这通常不是好信号。
+二是充电时间。同价位机型如果还是 66W 级别的有线快充，把 12100mAh 从零充满大概要一小时以上，睡前插上、早上拔掉的使用习惯反而更合适。</p></div></div>
+<h2 id="时间点选得很准">时间点选得很准</h2>
+<p>12 月 31 日开启预订，1 月 5 日开发布会，1 月 8 日全款预售。这个节奏卡在一个特殊窗口上。</p>
+<p>12 月 29 日，发改委和财政部发布了 2027 年以旧换新政策，手机、平板这类数码产品不再列入全国统一补贴范围，重点转向新能源汽车、适老化改造、家庭清洁机器人。12 月 30 日就有记者发现，广东部分地区的京东手机页面已经不显示国补标识，天猫、抖音的苹果官方旗舰店也停了本年度的国家补贴。</p>
+<p>换句话说，nova 17 是华为第一代「没有国补托底」的 nova。</p>
+<p>没有补贴，价格就得更硬。nova 系列一直靠「线下渠道 + 分期 + 门店体验」走量，现在还得再加一条：参数要在货架上自己说话。12100mAh 就是那个能在货架上说话的参数——它比任何跑分都直观，顾客拿起机器看一眼海报就懂了。</p>
+<p>这也是为什么我判断明年上半年会有一波「万级毫安时」的跟风。这个参数太好懂了，成本又可控（硅碳负极已经量产），营销价值远高于实际体验提升。</p>
+<p>真正该问的问题不是「电池能多大」，而是「大到什么程度开始反噬」。当电池占到机身重量的三分之一，当充电时间超过一顿饭，当 8GB 内存开始拖后腿，续航这条曲线就到顶了。</p>
+<p>12100mAh 大概是这条曲线的最后一个甜蜜点，也可能是越界的开始。等 1 月 5 日发布会给出重量和价格，答案就清楚了。</p>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://phone.cnmo.com/news/825766.html" rel="noopener noreferrer" target="_blank">手机中国：华为 nova 17 超能版官宣！搭载 12100mAh 巨鲸超大电池</a></li>
+<li><a href="https://news.china.com/socialgd/10000169/20261231/50107281.html" rel="noopener noreferrer" target="_blank">中华网/IT 之家：华为把手机电池做到了 12100mAh，超能续航引关注</a></li>
+<li><a href="https://www.163.com/dy/article/LFFVHKM50512ER4R.html" rel="noopener noreferrer" target="_blank">网易：华为突然官宣，12 月 31 日 12100mAh 新机上架</a></li>
+<li><a href="https://eu.36kr.com/zh/p/4135387000366600" rel="noopener noreferrer" target="_blank">36 氪：手机国补已在多个电商平台提前下架</a></li>
+</ul>
+<hr>
+<p><strong>一并留意：</strong></p>
+<ul>
+<li><a href="https://shop.vivo.com.cn/product/10064611" rel="noopener noreferrer" target="_blank">vivo 商城：vivo X500 Pro Max 12GB+512GB 开售，7999 元</a></li>
+<li><a href="https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html" rel="noopener noreferrer" target="_blank">Notebookcheck：LG Gram Pro 17 发布，17 英寸仅 1.54kg，标称续航 26.5 小时</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E5%8D%8E%E4%B8%BA" data-astro-cid-egg7nqdx>华为</a><a href="/tags/nova%2017" data-astro-cid-egg7nqdx>nova 17</a><a href="/tags/%E5%A4%A7%E7%94%B5%E6%B1%A0" data-astro-cid-egg7nqdx>大电池</a><a href="/tags/%E7%A1%85%E7%A2%B3%E8%B4%9F%E6%9E%81" data-astro-cid-egg7nqdx>硅碳负极</a><a href="/tags/%E7%BB%AD%E8%88%AA" data-astro-cid-egg7nqdx>续航</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=12100mAh%20%E5%A1%9E%E8%BF%9B%E7%9B%B4%E6%9D%BF%E6%9C%BA%EF%BC%9A%E5%8D%8E%E4%B8%BA%E6%8A%8A%E6%89%8B%E6%9C%BA%E7%94%B5%E6%B1%A0%E5%B9%B2%E5%88%B0%E4%BA%86%E4%B8%87%E7%BA%A7%EF%BC%8C%E4%BB%A3%E4%BB%B7%E6%98%AF%208GB%20%E5%86%85%E5%AD%98&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnova17-12100mah" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=12100mAh%20%E5%A1%9E%E8%BF%9B%E7%9B%B4%E6%9D%BF%E6%9C%BA%EF%BC%9A%E5%8D%8E%E4%B8%BA%E6%8A%8A%E6%89%8B%E6%9C%BA%E7%94%B5%E6%B1%A0%E5%B9%B2%E5%88%B0%E4%BA%86%E4%B8%87%E7%BA%A7%EF%BC%8C%E4%BB%A3%E4%BB%B7%E6%98%AF%208GB%20%E5%86%85%E5%AD%98&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fnova17-12100mah" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/nova17-12100mah" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/nova17-12100mah.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/nova17-12100mah.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/steam-2026-best-of" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>Steam 2026 年度榜：畅销前十里六款不花钱，最热玩榜只挤进一个新面孔</span> </a> <a class="pn right" href="/posts/devs-vs-claude-mitnc" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>2026 年的最后一周，程序员给许可证加了一行「禁止 Claude」</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/oppo-a7-ultra-12000" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>12000mAh 塞进 228 克的直板机：OPPO A7 Ultra 卖的是「不用找插座」，不是性能</span> <time data-astro-cid-egg7nqdx>2026-12-24</time> </a><a class="rel" href="/posts/vivo-y700-pro-max-durable" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>万级电池加金属中框：vivo 把「耐用」做成了 Pro Max，但没告诉你它会更贵</span> <time data-astro-cid-egg7nqdx>2026-12-25</time> </a><a class="rel" href="/posts/redmi-note18-launch" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>数码资讯</span> <span class="t" data-astro-cid-egg7nqdx>7 英寸屏配 8888mAh：REDMI Note 18 把千元机的电池，卷到了充电宝的尺寸</span> <time data-astro-cid-egg7nqdx>2026-12-22</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#12100-这个数字要拆成两个看" class data-slug="12100-这个数字要拆成两个看" data-astro-cid-egg7nqdx>12100 这个数字要拆成两个看</a><a href="#系列三款电池策略分得很清楚" class data-slug="系列三款电池策略分得很清楚" data-astro-cid-egg7nqdx>系列三款，电池策略分得很清楚</a><a href="#8gb-内存这件事" class data-slug="8gb-内存这件事" data-astro-cid-egg7nqdx>8GB 内存这件事</a><a href="#时间点选得很准" class data-slug="时间点选得很准" data-astro-cid-egg7nqdx>时间点选得很准</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2027 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/grok-5-spacexsi","/posts/nev-2026-delivery-score","/posts/wembanyama-gervin-record","/posts/celtics-13-streak","/posts/devs-vs-claude-mitnc","/posts/nova17-12100mah","/posts/steam-2026-best-of","/posts/top10-fuel-car-retreat","/posts/denza-z-nurburgring","/posts/anthony-davis-warriors-trade","/posts/dram-spot-price-split","/posts/minicpm-o-55-duplex","/posts/beijing-9-streak-cba","/posts/cs75plus-hev-99900","/posts/gpt-6-3-astra-cost","/posts/mtt-s180-96gb","/posts/bucks-10-game-skid","/posts/byd-tianshen-c-visual-noa","/posts/neuromorphic-2w5-llm","/posts/furilabs-flx1x","/posts/switch2-key-card-pm-studios","/posts/vivo-y700-pro-max-durable","/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>

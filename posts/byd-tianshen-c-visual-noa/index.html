@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="12 月 27 日起，比亚迪为搭载天神之眼 C 的全系车型分批推送城市领航（视觉版），覆盖超 300 万用户，并承诺该平台软件与功能终身免费。支撑它的是同日发布的 MoE-B6 基座模型，纯视觉方案算力 100 TOPS。"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#157a3e"><link rel="icon" type="image/png" href="/favicon.png" sizes="180x180"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/favicon.png"><link rel="canonical" href="https://zhaojiale001016.github.io/posts/byd-tianshen-c-visual-noa/"><link rel="alternate" type="application/rss+xml" title="豆芽的技术博客" href="/rss.xml"><link href="/pagefind/pagefind-component-ui.css" rel="stylesheet"><script type="module" src="/pagefind/pagefind-component-ui.js"></script><script src="/pagefind/pagefind-highlight.js"></script><meta property="og:type" content="website"><meta property="og:title" content="300 万辆存量车免费升级城市领航：比亚迪这场 OTA，改的是责任边界 · 豆芽的技术博客"><meta property="og:description" content="12 月 27 日起，比亚迪为搭载天神之眼 C 的全系车型分批推送城市领航（视觉版），覆盖超 300 万用户，并承诺该平台软件与功能终身免费。支撑它的是同日发布的 MoE-B6 基座模型，纯视觉方案算力 100 TOPS。"><meta property="og:url" content="https://zhaojiale001016.github.io/posts/byd-tianshen-c-visual-noa/"><meta property="og:image" content="https://zhaojiale001016.github.io/img/inline/byd-tianshen-c-visual-noa-1.webp"><meta name="twitter:card" content="summary_large_image"><title>300 万辆存量车免费升级城市领航：比亚迪这场 OTA，改的是责任边界 · 豆芽的技术博客</title><style>.medium-zoom-overlay{opacity:0;will-change:opacity;transition:opacity .3s;position:fixed;inset:0}.medium-zoom--opened .medium-zoom-overlay{cursor:pointer;cursor:zoom-out;opacity:1}.medium-zoom-image{cursor:pointer;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,0,.2,1)!important}.medium-zoom-image--hidden{visibility:hidden}.medium-zoom-image--opened{cursor:pointer;cursor:zoom-out;will-change:transform;position:relative}@media(prefers-reduced-motion:reduce){.medium-zoom-image,.medium-zoom-overlay{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/_astro/about.CFfxUn7k.css">
+<link rel="stylesheet" href="/_astro/_slug_.DTk8__7j.css"></head> <body> <a class="skip" href="#content">跳到正文</a> <canvas id="site-bg" class="site-bg" aria-hidden="true"></canvas> <script>
+      (() => {
+        const canvas = document.getElementById('site-bg');
+        const ctx = canvas?.getContext('2d', { alpha: false });
+        if (!ctx) return;
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        let w = 0, h = 0;
+        const glyphs = ['.', '$', '>', '_', '#', '/', '~'];
+        const fit = () => {
+          w = innerWidth;
+          h = innerHeight;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        const paint = (sec) => {
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = '#f2efe6';
+          ctx.fillRect(0, 0, w, h);
+          ctx.font = '13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
+          ctx.fillStyle = 'rgba(21,122,62,0.16)';
+          const col = 16;
+          const row = 22;
+          const cols = Math.ceil(w / col);
+          const rows = Math.ceil(h / row);
+          const shift = reduce ? 0 : Math.floor(sec * 1.5);
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              if ((r * 3 + c) % 6 !== 0) continue;
+              ctx.fillText(glyphs[(r + c + shift) % glyphs.length], c * col, r * row + 14);
+            }
+          }
+          if (!reduce && Math.floor(sec * 2) % 2 === 0) {
+            ctx.fillStyle = 'rgba(21,122,62,0.38)';
+            ctx.fillRect((Math.floor(sec * 4) % cols) * col, (rows - 2) * row, 9, 14);
+          }
+        };
+        const frame = (now) => {
+          paint((now || 0) / 1000);
+          if (!reduce && document.visibilityState !== 'hidden') requestAnimationFrame(frame);
+        };
+        fit();
+        addEventListener('resize', () => { fit(); if (reduce) paint(0); });
+        document.addEventListener('visibilitychange', () => { if (!reduce && document.visibilityState === 'visible') requestAnimationFrame(frame); });
+        requestAnimationFrame(frame);
+      })();
+    </script> <header class="site-header"> <div class="wrap"> <a class="brand" href="/"> <span class="path">豆芽@blog:~$</span> whoami<span class="cursor"></span> </a> <div class="header-tools"> <pagefind-modal-trigger placeholder="find" shortcut="/"></pagefind-modal-trigger> <nav class="nav"> <a href="/" class>首页</a><a href="/archives" class>归档</a><a href="/tags" class>标签</a><a href="/stats" class>统计</a><a href="/subscribe" class>订阅</a><a href="/about" class>关于</a> </nav> </div> </div> </header> <main id="content" data-pagefind-body="true">  <div class="article-layout" data-astro-cid-egg7nqdx> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"300 万辆存量车免费升级城市领航：比亚迪这场 OTA，改的是责任边界","description":"12 月 27 日起，比亚迪为搭载天神之眼 C 的全系车型分批推送城市领航（视觉版），覆盖超 300 万用户，并承诺该平台软件与功能终身免费。支撑它的是同日发布的 MoE-B6 基座模型，纯视觉方案算力 100 TOPS。","image":"https://zhaojiale001016.github.io/img/inline/byd-tianshen-c-visual-noa-1.webp","datePublished":"2026-12-28T10:00:00.000Z","author":{"@type":"Person","name":"豆芽","url":"https://zhaojiale001016.github.io/about"},"publisher":{"@type":"Organization","name":"豆芽的技术博客","logo":{"@type":"ImageObject","url":"https://zhaojiale001016.github.io/icon-192.png"}}}</script> <article class="article" data-pagefind-filter="category:汽车资讯" data-astro-cid-egg7nqdx> <div class="article-head" data-astro-cid-egg7nqdx> <nav class="breadcrumb" aria-label="面包屑" data-astro-cid-egg7nqdx> <a href="/" data-astro-cid-egg7nqdx>首页</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <a href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a><span class="sep" data-astro-cid-egg7nqdx>/</span> <span class="cur" data-astro-cid-egg7nqdx>300 万辆存量车免费升级城市领航：比亚…</span> </nav> <span class="path" data-astro-cid-egg7nqdx>➜ ~/posts $ cat ./byd-tianshen-c-visual-noa.md</span> <h1 data-astro-cid-egg7nqdx>300 万辆存量车免费升级城市领航：比亚迪这场 OTA，改的是责任边界</h1> <div class="meta" style="margin-top: 16px; margin-bottom: 0;" data-astro-cid-egg7nqdx> <a class="cat" href="/categories/%E6%B1%BD%E8%BD%A6%E8%B5%84%E8%AE%AF" data-astro-cid-egg7nqdx>汽车资讯</a> <time data-astro-cid-egg7nqdx>2026-12-28</time> <span data-astro-cid-egg7nqdx>约 8 分钟读完</span> <span id="busuanzi_container_page_pv" data-astro-cid-egg7nqdx>· 阅读 <span id="busuanzi_value_page_pv" data-astro-cid-egg7nqdx>-</span> 次</span>  </div> </div> <img class="cover" src="/img/inline/byd-tianshen-c-visual-noa-1.webp" alt="300 万辆存量车免费升级城市领航：比亚迪这场 OTA，改的是责任边界" loading="lazy" data-astro-cid-egg7nqdx> <div class="prose" data-astro-cid-egg7nqdx> <p>12 月 27 日，比亚迪在合肥赛车场开了一场智能化发布会。会上宣布的事，规模是行业里没见过的：为搭载天神之眼 C 的全系车型分批推送城市领航（视觉版），覆盖超过 300 万用户。推送从当天开始，第二批 2027 年 1 月底，第三批 2 月底，涉及方程豹、腾势、王朝、海洋多个品牌的数十款车型。</p>
+<p>更关键的是下一句：天神之眼 C 的软件及功能终身免费。</p>
+<p>这不是一次常规的功能更新。它同时改了三件事——存量车的能力边界、智驾的收费逻辑，以及「谁在开车」这个责任问题的现实含义。</p>
+<p><img src="/img/inline/byd-tianshen-c-visual-noa-1.webp" alt="比亚迪智能化发布会现场，天神之眼 C 城市领航（视觉版）发布"></p>
+<p><em>图源：快科技（星岛环球网转载）《比亚迪史上最大规模 OTA！多款车型分批升级：天神之眼 C 城市领航（视觉版）发布》</em></p>
+<h2 id="纯视觉100-tops能干什么">纯视觉、100 TOPS，能干什么</h2>
+<p>先把参数摆清楚，因为这套方案和天神之眼 A、B 是两条不同的路线。</p>
+<p>天神之眼 A 是 600 TOPS 加激光雷达，B 是 300 TOPS，两者的云端模型参数量都是 30B。C 走的是纯视觉：车端 100 TOPS，云端 7B 模型，没有激光雷达。</p>
+<p>按官方描述，城市领航（视觉版）可以在任意城市道路使用，能完成路口和环岛通行、变道避障、礼让行人、多车道掉头，并对窄路会车、城中村、施工路段做了适配。支持 P 挡启动。</p>
+<p>支撑这次升级的是同日发布的 MoE-B6 基座模型。混合专家架构的好处是按任务调用不同专家模块，降低单次推理的算力需求。比亚迪的说法是：云端为 A/B 平台构建了总参数 30B 的教师模型，为 C 平台构建了 7B 教师模型，再通过 MoE 在车端完成推理部署。</p>
+<p><img src="/img/inline/byd-tianshen-c-visual-noa-2.webp" alt="发布会现场：看得准、反应快、会预判、懂博弈"></p>
+<p><em>图源：快科技（星岛环球网转载）《比亚迪史上最大规模 OTA》</em></p>
+<h2 id="100-tops-纯视觉的上限在哪">100 TOPS 纯视觉的上限在哪</h2>
+<p>这里得说点不客气的。</p>
+<p>纯视觉方案的天花板，不在算法，在物理。逆光、大雨、隧道口强对比、黑夜无路灯、前车溅起的泥水糊住摄像头——这些场景下，摄像头拿到的信息本来就少。激光雷达补的正是这块：它不依赖可见光，直接测距。所以你会看到，同样叫「城市领航」，A/B 平台的宣传口径和 C 平台是不一样的，这不是藏拙，是硬件决定的。</p>
+<p>100 TOPS 也是一个约束。城区 NOA 的难点是博弈：无保护左转、加塞、行人和电动车混行。这类场景需要模型在极短时间内做多次推演，算力越紧，策略就越保守——表现出来就是「犹犹豫豫」「该走走不动」。</p>
+<p>所以我预计真实体验会是：主干道、结构化路口表现不错；老城区窄路、复杂环岛、施工围挡区域，接管率会明显高于 A/B 平台。这不代表这套系统没用，相反，对每天通勤走固定路线的用户，它可能覆盖 80% 的疲劳场景。但把「任意城市道路可用」理解成「任何路况都能放手」，就是误会了。</p>
+<p><img src="/img/inline/byd-tianshen-c-visual-noa-3.webp" alt="发布会现场：2027 年第二季度起，天神之眼 A、B 车型陆续开启车位到车位、漫游模式"></p>
+<p><em>图源：快科技（星岛环球网转载）《比亚迪史上最大规模 OTA》</em></p>
+<h2 id="终身免费这四个字的分量">「终身免费」这四个字的分量</h2>
+<p>今年国内智驾的关键词之一是收费。买断、订阅、随车打包，各种模式都试过。车企的理由也站得住：云端训练、模型迭代是持续成本，不能出厂即定型。</p>
+<p>比亚迪在这个节点上说「终身免费」，对行业的冲击不在于它多大方，而在于它把「智驾是不是一项服务」这个问题重新摆到台面上。当保有量是 441 万辆、天神之眼 C 装车超 300 万辆的时候，摊到每台车的模型迭代成本，和一家年销二十万辆的新势力完全不是一个数量级。规模本身就是一种定价权。</p>
+<p>对消费者，这是好事；对同行，这是压力。接下来会有一批车企被迫解释：为什么同样的功能，你要按月收 199。</p>
+<p><img src="/img/inline/byd-tianshen-c-visual-noa-4.webp" alt="发布会现场：比亚迪天神之眼 C「终身免费」"></p>
+<p><em>图源：快科技（星岛环球网转载）《比亚迪史上最大规模 OTA》</em></p>
+<h2 id="别忘了-2027-年的那条线">别忘了 2027 年的那条线</h2>
+<p>最后说一个容易被忽略的背景。</p>
+<p>今年 12 月起，国内车企在智驾宣传上要执行新规：夸大、模糊的表述被列入禁用清单。L2 属于辅助驾驶，驾驶员全程负责；L3 才在预设场景内把责任转移给车企和供应商。2027 年 1 月 1 日，GB 47955—2026《智能网联汽车 组合驾驶辅助系统安全要求》强制实施；同年 7 月 1 日，面向 L3/L4 的 GB 44721—2026 落地。</p>
+<p>也就是说，这次 300 万辆的 OTA，恰好卡在「功能普及」和「规则收紧」的交叉点上。</p>
+<p>比亚迪在会上提到，它参与了 L3/L4 强制性国家标准编制，拿到全国首张 L3 测试牌照，并已开展 120 公里/小时速度下的 L3 级自动驾驶批量上路实测。这些信息放在一起看，逻辑是清楚的：先把 L2 的能力铺到最大的人群，同时为 L3 攒数据、攒合规经验。</p>
+<div class="callout" data-callout="caution" data-collapsible="false"><div class="callout-title"><div class="callout-title-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></div><div class="callout-title-text">Caution</div></div><div class="callout-content"><p>城市领航是辅助驾驶，不是自动驾驶。系统激活时你仍然要盯着路，双手别离开方向盘。遇到施工、事故现场、临时管制，立即接管。任何把「终身免费」理解成「出了事厂家负责」的想法，都和现行法规不符。</p></div></div>
+<p>我的判断是：这次 OTA 真正的意义，不在技术，在规模。300 万辆车上路跑城区 NOA，会产生国内最大的一份真实场景数据；这份数据反过来会决定比亚迪在 L3 阶段的起点。至于用户能不能用得爽，得等第三批推完、等第一批真实路测视频出来再说。发布会上的剪辑，从来不算数。</p>
+<h2 id="同品类快讯">同品类快讯</h2>
+<ul>
+<li>零跑 12 月 28 日宣布 2026 年全球交付超 100 万台，提前达成年度目标，成为新势力首个年销破百万品牌，2027 年目标 140 万台。<a href="https://www.cls.cn/searchPage?date=2026-12-24&#x26;keyword=%E6%A8%A1%E5%9E%8B&#x26;type=telegram" rel="noopener noreferrer" target="_blank">来源</a></li>
+<li>奇瑞全新艾瑞泽7 12 月 28 日上市，1.5T 燃油版预售 8.39 万元起，全系标配高通 8155 与 15.6 英寸 2.5K 屏。<a href="http://chejiahao.autohome.com.cn/info/27197303" rel="noopener noreferrer" target="_blank">来源</a></li>
+<li>腾势 Z 将于 12 月 29 日上市，三电机综合功率 1180kW，赛道版此前以 6 分 50 秒 964 刷新量产电车纽北圈速。<a href="http://chejiahao.autohome.com.cn/info/27197303" rel="noopener noreferrer" target="_blank">来源</a></li>
+</ul>
+<h2 id="参考来源">参考来源</h2>
+<ul>
+<li><a href="https://c.m.163.com/news/a/LF7ECI810556I485.html" rel="noopener noreferrer" target="_blank">比亚迪为超 300 万辆天神之眼 C 车型推送城市领航，同步发布 MoE-B6 基座模型 — 凤凰网科技</a></li>
+<li><a href="https://www.stnn.cc/detail/6b319cfc8f9d2b19ddea9720.html" rel="noopener noreferrer" target="_blank">比亚迪史上最大规模 OTA！多款车型分批升级：天神之眼 C 城市领航（视觉版）发布 — 星岛环球网（快科技）</a></li>
+<li><a href="https://auto.ifeng.com/c/8zDYZn5Iu5p" rel="noopener noreferrer" target="_blank">比亚迪追加投资地平线、发布天神之眼 C 城市领航 — 网通社（凤凰网汽车）</a></li>
+<li><a href="https://www.autoinfo.org.cn/index.html#/index/detail/newPolicyDetail/QBXSUZSD7zFEw__cmbImCopfvGl8nmJYGtSyoxIjZ2Y" rel="noopener noreferrer" target="_blank">多部门整治智能驾驶乱象 要求留存全流程 — 中国汽车工业信息网</a></li>
+</ul> </div> <div class="article-tags" data-astro-cid-egg7nqdx> <a href="/tags/%E6%AF%94%E4%BA%9A%E8%BF%AA" data-astro-cid-egg7nqdx>比亚迪</a><a href="/tags/%E5%A4%A9%E7%A5%9E%E4%B9%8B%E7%9C%BC" data-astro-cid-egg7nqdx>天神之眼</a><a href="/tags/%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA" data-astro-cid-egg7nqdx>城市领航</a><a href="/tags/%E7%BA%AF%E8%A7%86%E8%A7%89" data-astro-cid-egg7nqdx>纯视觉</a><a href="/tags/OTA" data-astro-cid-egg7nqdx>OTA</a> </div> <div class="author-box" data-astro-cid-egg7nqdx> <img src="/img/avatar.webp" alt="豆芽" class="author-avatar" data-astro-cid-egg7nqdx> <div class="author-info" data-astro-cid-egg7nqdx> <div class="author-name" data-astro-cid-egg7nqdx>豆芽</div> <div class="author-bio" data-astro-cid-egg7nqdx>写代码，也写代码背后的世界。技术圈的每一场变局都逃不过这个终端。</div> <a href="/about" class="author-link" data-astro-cid-egg7nqdx>更多关于我 →</a> </div> </div> <div class="share-bar" data-astro-cid-egg7nqdx> <span class="share-label" data-astro-cid-egg7nqdx>分享：</span> <a href="https://twitter.com/intent/tweet?text=300%20%E4%B8%87%E8%BE%86%E5%AD%98%E9%87%8F%E8%BD%A6%E5%85%8D%E8%B4%B9%E5%8D%87%E7%BA%A7%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA%EF%BC%9A%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%BF%99%E5%9C%BA%20OTA%EF%BC%8C%E6%94%B9%E7%9A%84%E6%98%AF%E8%B4%A3%E4%BB%BB%E8%BE%B9%E7%95%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fbyd-tianshen-c-visual-noa" target="_blank" rel="noopener" class="share-btn" title="分享到 X" data-astro-cid-egg7nqdx>x</a> <a href="https://service.weibo.com/share/share.php?title=300%20%E4%B8%87%E8%BE%86%E5%AD%98%E9%87%8F%E8%BD%A6%E5%85%8D%E8%B4%B9%E5%8D%87%E7%BA%A7%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA%EF%BC%9A%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%BF%99%E5%9C%BA%20OTA%EF%BC%8C%E6%94%B9%E7%9A%84%E6%98%AF%E8%B4%A3%E4%BB%BB%E8%BE%B9%E7%95%8C&url=https%3A%2F%2Fzhaojiale001016.github.io%2Fposts%2Fbyd-tianshen-c-visual-noa" target="_blank" rel="noopener" class="share-btn" title="分享到微博" data-astro-cid-egg7nqdx>weibo</a> <button class="share-btn copy-link" data-url="https://zhaojiale001016.github.io/posts/byd-tianshen-c-visual-noa" title="复制链接" data-astro-cid-egg7nqdx>copy</button> </div> <div class="edit-link" data-astro-cid-egg7nqdx> <a href="https://github.com/zhaojiale001016/zhaojiale001016.github.io/edit/source/src/content/blog/byd-tianshen-c-visual-noa.md" target="_blank" rel="noopener" data-astro-cid-egg7nqdx>$ git edit ./posts/byd-tianshen-c-visual-noa.md → 在 GitHub 上编辑此页</a> </div> <nav class="post-nav" data-astro-cid-egg7nqdx> <a class="pn" href="/posts/neuromorphic-2w5-llm" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>← 上一篇</span> <span class="t" data-astro-cid-egg7nqdx>2.5 瓦、每秒 100 个词：这台跑在类脑芯片上的模型，给推理算了一笔新账</span> </a> <a class="pn right" href="/posts/bucks-10-game-skid" data-astro-cid-egg7nqdx> <span class="dir" data-astro-cid-egg7nqdx>下一篇 →</span> <span class="t" data-astro-cid-egg7nqdx>10 连败、5 胜 28 负：雄鹿这场下滑不是手感问题，是账本问题</span> </a> </nav> <section class="related" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 16px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>相关阅读</h2> </div> <div class="related-grid" data-astro-cid-egg7nqdx> <a class="rel" href="/posts/denza-z-nurburgring" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>6 分 50 秒 964，和一台 2.2 吨的车：腾势 Z 想用圈速改写超跑的评价标准</span> <time data-astro-cid-egg7nqdx>2026-12-30</time> </a><a class="rel" href="/posts/ads-subscription-pricing-wave" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>智驾开始收费了：小鹏 2027 年二季度订阅、蔚来 380 元每月、问界 ADS Max 3.6 万，车企的算盘和用户的账本</span> <time data-astro-cid-egg7nqdx>2026-12-08</time> </a><a class="rel" href="/posts/carmakers-target-gap-2026" data-astro-cid-egg7nqdx> <span class="cat" data-astro-cid-egg7nqdx>汽车资讯</span> <span class="t" data-astro-cid-egg7nqdx>年底大考：零跑差 11.5 万辆就达标，长城只有 65.4%，小米还差 16 万多辆</span> <time data-astro-cid-egg7nqdx>2026-12-03</time> </a> </div> </section> <section class="评论" data-astro-cid-egg7nqdx> <div class="section-head" style="margin: 0 0 18px;" data-astro-cid-egg7nqdx> <h2 data-astro-cid-egg7nqdx>评论</h2> </div> <script src="https://giscus.app/client.js" data-repo="zhaojiale001016/zhaojiale001016.github.io" data-repo-id="R_kgDOVjsqow" data-category="General" data-category-id="DIC_kwDOVjsqo84DKcIg" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN" crossorigin="anonymous" async></script> </section> </article> <aside class="toc" data-astro-cid-egg7nqdx> <div class="toc-title" data-astro-cid-egg7nqdx>$ 目录</div> <nav id="toc-nav" data-astro-cid-egg7nqdx> <a href="#纯视觉100-tops能干什么" class data-slug="纯视觉100-tops能干什么" data-astro-cid-egg7nqdx>纯视觉、100 TOPS，能干什么</a><a href="#100-tops-纯视觉的上限在哪" class data-slug="100-tops-纯视觉的上限在哪" data-astro-cid-egg7nqdx>100 TOPS 纯视觉的上限在哪</a><a href="#终身免费这四个字的分量" class data-slug="终身免费这四个字的分量" data-astro-cid-egg7nqdx>「终身免费」这四个字的分量</a><a href="#别忘了-2027-年的那条线" class data-slug="别忘了-2027-年的那条线" data-astro-cid-egg7nqdx>别忘了 2027 年的那条线</a><a href="#同品类快讯" class data-slug="同品类快讯" data-astro-cid-egg7nqdx>同品类快讯</a><a href="#参考来源" class data-slug="参考来源" data-astro-cid-egg7nqdx>参考来源</a> </nav> </aside> </div> <div class="progress" id="progress" data-astro-cid-egg7nqdx></div> <button class="to-top" id="to-top" title="回到顶部" data-astro-cid-egg7nqdx>↑ top</button>  </main> <footer class="site-footer"> <div class="wrap"> <div class="copy">© 2027 豆芽 · exit 0 · build 9da65da <span id="busuanzi_container_site_pv" style="display:none"> · pv <span id="busuanzi_value_site_pv"></span></span> <span id="busuanzi_container_site_uv" style="display:none"> · uv <span id="busuanzi_value_site_uv"></span></span> </div> <div class="links"> <a href="https://github.com/zhaojiale001016" target="_blank" rel="noopener">github</a> <span class="dot">·</span> <a href="#" id="random-post">随机</a> <span class="dot">·</span> <a href="/rss.xml">rss</a> <span class="dot">·</span> <a href="/uses">工具</a> <span class="dot">·</span> <a href="/friends">友链</a> <span class="dot">·</span> <a href="/now">now</a> <span class="dot">·</span> <a href="/guestbook">留言板</a> </div> </div> </footer> <aside class="buddy" id="buddy"> <div class="buddy-bar"> <i></i><i></i><i></i> <span>sprout@blog</span> <button type="button" id="buddy-fold" aria-label="收起豆芽">_</button> </div> <div class="buddy-body"> <pre class="buddy-art" aria-hidden="true">   .
+  \|/
+ --*--
+   |
+  / \</pre> <p class="buddy-line"><span class="prompt">➜</span> status: active<span class="buddy-caret"></span></p> </div> </aside> <pagefind-config bundle-path="/pagefind/" lang="zh-cn" highlight-param="highlight"></pagefind-config> <pagefind-modal></pagefind-modal> <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script> <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.5DIOVgcp.js"></script> <script>(function(){const postHrefs = ["/posts/grok-5-spacexsi","/posts/nev-2026-delivery-score","/posts/wembanyama-gervin-record","/posts/celtics-13-streak","/posts/devs-vs-claude-mitnc","/posts/nova17-12100mah","/posts/steam-2026-best-of","/posts/top10-fuel-car-retreat","/posts/denza-z-nurburgring","/posts/anthony-davis-warriors-trade","/posts/dram-spot-price-split","/posts/minicpm-o-55-duplex","/posts/beijing-9-streak-cba","/posts/cs75plus-hev-99900","/posts/gpt-6-3-astra-cost","/posts/mtt-s180-96gb","/posts/bucks-10-game-skid","/posts/byd-tianshen-c-visual-noa","/posts/neuromorphic-2w5-llm","/posts/furilabs-flx1x","/posts/switch2-key-card-pm-studios","/posts/vivo-y700-pro-max-durable","/posts/hy41-flash-tencent","/posts/nuggets-lakers-dec24","/posts/oppo-a7-ultra-12000","/posts/tank700-gf-348-tons","/posts/door-handle-l2-gb-standard","/posts/nodejs27-annual-cadence","/posts/switch2-3a-port-quality","/posts/thunder-15-14-reality-check","/posts/unibox-local-ai-160gb","/posts/celtics-nine-streak","/posts/claude-opus-56-sonnet-56","/posts/redmi-note18-launch","/posts/switch2-mac-nxnative","/posts/aito-m7-new-launch","/posts/nba-dec15-sixers-fourth-loss","/posts/nintendo-eshop-eslop-rules","/posts/sensenova-69-flash-3d-video","/posts/vivo-s70-launch","/posts/memory-price-turning-point","/posts/nio-et5t-new-teaser","/posts/openai-china-supply-chain","/posts/tga-2026-china-double","/posts/wembanyama-46-clippers","/posts/huawei-pura-x-max-global","/posts/lynk-900l-launch","/posts/nba-dec13-sixers-slide","/posts/poe2-1-0-free-launch","/posts/huawei-trillion-ascend-million","/posts/nba-cup-final-celtics","/posts/gpt-6-3-astra","/posts/vw-100k-layoff-china","/posts/duskbloods-switch2-limited-edition","/posts/nba-dec11-jazz-stun-lakers","/posts/time-person-of-year-amodei","/posts/zhiji-ls9-2-presale","/posts/cba-round11-shanghai","/posts/geely-galaxy-m8-launch","/posts/switch2-ndsr-upscaler","/posts/meta-muse-ember-1-1","/posts/alibaba-enterprise-ai-unit","/posts/layton-steam-new-world-launch","/posts/nba-cup-final-spurs-celtics","/posts/nev-penetration-70-breakout","/posts/ads-subscription-pricing-wave","/posts/ali-happywan-video-model","/posts/nba-dec8-barnes-curry","/posts/netease-infinity-final-trailer","/posts/xiaomi18-launch-countdown","/posts/gpu-price-pullback-dec","/posts/guangzhou-autoshow-2026-wrapup","/posts/nba-dec7-lakers-thunder","/posts/cba-beijing-derby-nine-wins","/posts/december-auto-market","/posts/mh-wilds-switch2-review","/posts/nextjs-165-turbopack-go","/posts/pico-space-pro-presale","/posts/amazon-ergo-open-model","/posts/nba-cup-wemby-40-spurs","/posts/dec-new-cars-2026","/posts/minimax-m4-open-source","/posts/nba-kings-fire-coach","/posts/xiaomi18-dec-launch","/posts/carmakers-target-gap-2026","/posts/fujifilm-xt6-launch","/posts/mhw-wilds-switch2-launch","/posts/nba-suns-pelicans-trade","/posts/svelte-5-custom-renderer","/posts/kirby-world-beyond-switch2-release","/posts/nba-dec2-sixers-bulls","/posts/ai-frontier-brakes","/posts/nba-dec1-celtics-mavs","/posts/phantom-blade-zero-month","/posts/storage-price-phone-hike","/posts/xiaomi-yu7gt-price-hike","/posts/gpu-supply-cut-price-paradox","/posts/gta6-ps5-crash-refund","/posts/nba-nov30-wemby-celtics-lakers","/posts/openharmony-tech-conference-2026","/posts/wey-lanshan-launch-gz-autoshow","/posts/nvdriver-rust-nvidia-kernel","/posts/huawei-mate-x8-launch","/posts/nba-cup-mavs-nuggets-flagg","/posts/battery-cylinder-lfp-shift","/posts/byd-tang-gen3-launch","/posts/jensen-huang-nvidia-return","/posts/nba-nov24-blazers-76ers","/posts/game-industry-nov23","/posts/nba-nov23-jokic-gidde","/posts/week47-new-cars-launch","/posts/nba-nov22-wemby-herro-50","/posts/nvidia-crash-gpu-price","/posts/vercel-ui-sdk","/posts/byd-tai9-folding-cockpit","/posts/nba-nov21-cup-harden51","/posts/gpt62-qwen4max-launch","/posts/gta6-first-day-2458w","/posts/nba-nov20-lillard-milwaukee","/posts/osta-o1-pro-launch","/posts/xiangjie-v8-launch","/posts/gemini4-neon-anthropic-ipo","/posts/guangzhou-autoshow-2026-preview","/posts/nba-nov19-grizzlies-sixers-bulls","/posts/gta6-launch-day","/posts/huawei-mate90-air-thin","/posts/nba-streaks-break","/posts/gpu-bom-cost-hike-nov","/posts/mh-wilds-switch2-launch","/posts/nba-nov16-knicks-sixers","/posts/week46-new-cars-launch","/posts/storybook11-agent-skills","/posts/deepseek-fullstack-api","/posts/ev-battery-fullchain-shift","/posts/nba-nov14-record-night","/posts/baidu-world-2026","/posts/china-auto-export-global-car","/posts/nba-spurs-warriors-curry","/posts/codebuddy-fde-certification","/posts/nba-nov13-cunningham-52","/posts/valorant-mobile-xinpin","/posts/wenjie-new-m8-launch","/posts/anthropic-ipo-roadshow","/posts/huawei-osta-xingmang-debut","/posts/nba-nov12-lakers-warriors-spurs","/posts/china-auto-oct-sales","/posts/hsr-4-7-aha","/posts/kimi-k26-code-preview","/posts/nba-nov11-george-bucks","/posts/ai-job-policy-buffer","/posts/nba-nov10-wemby-warriors-mavericks","/posts/oppo-reno17-debut","/posts/codex-for-almost-everything","/posts/gpu-huaqiangbei-overseas-buyers","/posts/nba-bucks-worst-start","/posts/yangwang-dingyao-debut","/posts/byd-seal07-gen2-yunnian-m","/posts/meta-conductor-ai-coding-war","/posts/switch2-third-party-lineup-2027","/posts/llm-agent-shift-deepseek-longcat","/posts/rtx50-price-crash-analysis","/posts/programmer-job-market-2026","/posts/zelda-ocarina-remake-nintendo-report","/posts/github-universe-2026-recap","/posts/openai-acquires-pierre","/posts/ai-coding-review-cost"];
+
+      const randomPost = () => {
+        if (!postHrefs.length) return;
+        location.href = postHrefs[Math.floor(Math.random() * postHrefs.length)];
+      };
+      document.getElementById('random-post')?.addEventListener('click', (e) => { e.preventDefault(); randomPost(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === 'r') randomPost();
+        else if (e.key === 'ArrowLeft') document.querySelector('.post-nav .pn:not(.right)')?.click();
+        else if (e.key === 'ArrowRight') document.querySelector('.post-nav .pn.right')?.click();
+      });
+
+      const buddy = document.getElementById('buddy');
+      const foldBuddy = (folded, persist) => {
+        buddy?.classList.toggle('folded', folded);
+        const btn = document.getElementById('buddy-fold');
+        if (btn) btn.textContent = folded ? '+' : '_';
+        if (persist) {
+          try { localStorage.setItem('buddy-folded', folded ? '1' : '0'); } catch {}
+        }
+      };
+      let savedFold = null;
+      try { savedFold = localStorage.getItem('buddy-folded'); } catch {}
+      const roomy = matchMedia('(min-width: 1440px)').matches;
+      foldBuddy(savedFold === null ? !roomy : savedFold === '1', false);
+      document.getElementById('buddy-fold')?.addEventListener('click', () => {
+        if (!buddy) return;
+        foldBuddy(!buddy.classList.contains('folded'), true);
+      });
+    })();</script> <script>
+      // 不蒜子加载完成后显示统计数字
+      const t = setInterval(() => {
+        if (document.getElementById('busuanzi_value_site_pv')?.innerText) {
+          document.getElementById('busuanzi_container_site_pv')?.style.removeProperty('display');
+          document.getElementById('busuanzi_container_site_uv')?.style.removeProperty('display');
+          clearInterval(t);
+        }
+      }, 500);
+      setTimeout(() => clearInterval(t), 8000);
+
+
+    </script>  </body></html>  <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BYmNNy1y.js"></script> <script type="module">const i=document.querySelectorAll("#toc-nav a");if(i.length){const t=new Map;i.forEach(o=>{const c=document.getElementById(o.dataset.slug);c&&t.set(c,o)});const n=new IntersectionObserver(o=>{o.forEach(c=>{c.isIntersecting&&(i.forEach(s=>s.classList.remove("active")),t.get(c.target)?.classList.add("active"))})},{rootMargin:"-80px 0px -70% 0px"});t.forEach((o,c)=>n.observe(c))}const l=document.getElementById("progress"),a=document.getElementById("to-top"),d=()=>{const t=document.documentElement,n=t.scrollHeight-t.clientHeight;l&&(l.style.width=(n>0?t.scrollTop/n*100:0)+"%"),a?.classList.toggle("show",t.scrollTop>600)};document.addEventListener("scroll",d,{passive:!0});d();a?.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));let e;const m=()=>{e&&(e.hidden=!0)};document.addEventListener("mousedown",t=>{(!(t.target instanceof Element)||!t.target.closest(".quote-btn"))&&m()});document.addEventListener("mouseup",()=>{const t=window.getSelection();if(!t||t.isCollapsed||!t.toString().trim())return;const n=t.getRangeAt(0),o=n.commonAncestorContainer;if(!(o instanceof Element?o:o.parentElement)?.closest(".prose"))return;const s=t.toString().trim();if(s.length<10)return;const r=n.getBoundingClientRect();e||(e=document.createElement("button"),e.type="button",e.className="quote-btn",e.textContent="复制引用",document.body.appendChild(e)),e.hidden=!1,e.textContent="复制引用",e.style.top=Math.min(r.bottom+8,innerHeight-40)+"px",e.style.left=Math.max(12,Math.min(r.left,innerWidth-96))+"px",e.onclick=()=>{const u=`「${s}」
+
+—— 摘自《${document.title.replace(" · 豆芽的技术博客","")}》
+${location.href}`;navigator.clipboard?.writeText(u).then(()=>{e.textContent="已复制",setTimeout(m,800)})}});document.querySelector(".copy-link")?.addEventListener("click",t=>{const n=t.target.dataset.url;navigator.clipboard?.writeText(n).then(()=>{t.target.textContent="✓",setTimeout(()=>t.target.textContent="copy",1500)})});</script>
